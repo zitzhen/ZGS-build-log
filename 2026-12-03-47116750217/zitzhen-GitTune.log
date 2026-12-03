@@ -1,0 +1,1209 @@
+ZGS build log
+upstream : https://github.com/zitzhen/GitTune
+request  : (default branch)
+started  : 2026-12-03 13:33:04 UTC
+host     : Linux 7.0.0-1020-azure x86_64
+runner   : Linux/X64
+commit   : efa937ea35617b14d757476ebe4b4864a3dba7f6
+run      : https://github.com/zitzhen/ZGS/actions/runs/47116750217
+--------------------------------------------------------------------------
+Cloning https://github.com/zitzhen/GitTune
+Refreshing package indexes
+Installing build dependencies for https://github.com/zitzhen/GitTune
+dpkg-buildpackage: info: source package git-tune-build-deps
+dpkg-buildpackage: info: source version 1.6.2-3
+dpkg-buildpackage: info: source distribution unstable
+dpkg-buildpackage: info: source changed by Equivs Dummy Package Generator <root@runnervm3lb7s.odl0nq4qe51ujblrtv14npjbza.xx.internal.cloudapp.net>
+ dpkg-source --before-build .
+dpkg-buildpackage: info: host architecture amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   dh_auto_install --destdir=debian/git-tune-build-deps/
+   dh_install
+   dh_installdocs
+   dh_installchangelogs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'git-tune-build-deps' in '../git-tune-build-deps_1.6.2-3_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../git-tune-build-deps_1.6.2-3_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../git-tune-build-deps_1.6.2-3_amd64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+
+The package has been created.
+Attention, the package has been created in the current directory,
+not in ".." as indicated by the message above!
+Selecting previously unselected package git-tune-build-deps.
+(Reading database ... 221170 files and directories currently installed.)
+Preparing to unpack git-tune-build-deps_1.6.2-3_all.deb ...
+Unpacking git-tune-build-deps (1.6.2-3) ...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Correcting dependencies... Done
+Solving dependencies...
+The following additional packages will be installed:
+  bsdextrautils bsdutils build-essential cargo cargo-1.93 eject fdisk
+  libblkid1 libbrotli-dev libbz2-dev libfdisk1 libfontconfig-dev
+  libfreetype-dev libgit2-1.9 liblastlog2-2 libmount1 libpng-dev libsmartcols1
+  libstd-rust-1.93 libstd-rust-1.93-dev libuuid1 libwayland-bin libwayland-dev
+  libwayland-server0 libx11-dev libx11-xcb-dev libxau-dev libxcb-render0-dev
+  libxcb-shape0 libxcb-shape0-dev libxcb-xfixes0-dev libxcb1-dev libxdmcp-dev
+  libxkbcommon-dev login mount rustc rustc-1.93 util-linux util-linux-extra
+  uuid-dev uuid-runtime x11proto-dev xorg-sgml-doctools xtrans-dev
+Suggested packages:
+  cargo-1.93-doc cargo-auditable freetype2-doc libwayland-doc libx11-doc
+  libxcb-doc
+Recommended packages:
+  bzip2-doc libpng-tools
+The following NEW packages will be installed:
+  build-essential cargo cargo-1.93 libbrotli-dev libbz2-dev libfontconfig-dev
+  libfreetype-dev libgit2-1.9 libpng-dev libstd-rust-1.93 libstd-rust-1.93-dev
+  libwayland-bin libwayland-dev libwayland-server0 libx11-dev libx11-xcb-dev
+  libxau-dev libxcb-render0-dev libxcb-shape0 libxcb-shape0-dev
+  libxcb-xfixes0-dev libxcb1-dev libxdmcp-dev libxkbcommon-dev rustc
+  rustc-1.93 uuid-dev x11proto-dev xorg-sgml-doctools xtrans-dev
+The following packages will be upgraded:
+  bsdextrautils bsdutils eject fdisk libblkid1 libfdisk1 liblastlog2-2
+  libmount1 libsmartcols1 libuuid1 login mount util-linux util-linux-extra
+  uuid-runtime
+15 upgraded, 30 newly installed, 0 to remove and 64 not upgraded.
+1 not fully installed or removed.
+Need to get 89.0 MB of archives.
+After this operation, 346 MB of additional disk space will be used.
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Get:2 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 build-essential amd64 12.12ubuntu2.26.04.2 [5172 B]
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libstd-rust-1.93 amd64 1.93.1+dfsg-0ubuntu6 [22.5 MB]
+Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libstd-rust-1.93-dev amd64 1.93.1+dfsg-0ubuntu6 [46.3 MB]
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 rustc-1.93 amd64 1.93.1+dfsg-0ubuntu6 [6103 kB]
+Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 rustc amd64 1.93.1ubuntu1 [3826 B]
+Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgit2-1.9 amd64 1.9.1+ds-1ubuntu1.3 [589 kB]
+Get:8 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 cargo-1.93 amd64 1.93.1+dfsg-0ubuntu6 [7689 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 cargo amd64 1.93.1ubuntu1 [2260 B]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libbrotli-dev amd64 1.2.0-3ubuntu0.1 [371 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libbz2-dev amd64 1.0.8-6ubuntu0.1 [37.2 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libpng-dev amd64 1.6.57-1ubuntu0.1 [276 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libfreetype-dev amd64 2.14.2+dfsg-1ubuntu0.2 [591 kB]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 bsdextrautils amd64 2.41.3-3ubuntu2.4 [86.9 kB]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 util-linux-extra amd64 2.41.3-3ubuntu2.4 [348 kB]
+Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 liblastlog2-2 amd64 2.41.3-3ubuntu2.4 [27.7 kB]
+Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 eject amd64 2.41.3-3ubuntu2.4 [40.6 kB]
+Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 fdisk amd64 2.41.3-3ubuntu2.4 [140 kB]
+Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libblkid1 amd64 2.41.3-3ubuntu2.4 [127 kB]
+Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libmount1 amd64 2.41.3-3ubuntu2.4 [160 kB]
+Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsmartcols1 amd64 2.41.3-3ubuntu2.4 [85.4 kB]
+Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libuuid1 amd64 2.41.3-3ubuntu2.4 [36.9 kB]
+Get:23 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 util-linux amd64 2.41.3-3ubuntu2.4 [1073 kB]
+Get:24 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 uuid-runtime amd64 2.41.3-3ubuntu2.4 [48.9 kB]
+Get:25 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libfdisk1 amd64 2.41.3-3ubuntu2.4 [164 kB]
+Get:26 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 mount amd64 2.41.3-3ubuntu2.4 [136 kB]
+Get:27 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 uuid-dev amd64 2.41.3-3ubuntu2.4 [49.3 kB]
+Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libfontconfig-dev amd64 2.17.1-3ubuntu1 [167 kB]
+Get:29 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxkbcommon-dev amd64 1.13.1-1 [63.9 kB]
+Get:30 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-server0 amd64 1.24.0-2 [36.0 kB]
+Get:31 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-bin amd64 1.24.0-2 [22.0 kB]
+Get:32 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-dev amd64 1.24.0-2 [75.8 kB]
+Get:33 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xorg-sgml-doctools all 1:1.11-1.1build1 [10.3 kB]
+Get:34 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 x11proto-dev all 2025.1-1 [608 kB]
+Get:35 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxau-dev amd64 1:1.0.11-1build2 [9780 B]
+Get:36 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxdmcp-dev amd64 1:1.1.5-2 [25.7 kB]
+Get:37 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xtrans-dev all 1.6.0-1build1 [66.2 kB]
+Get:38 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb1-dev amd64 1.17.0-2ubuntu1 [86.4 kB]
+Get:39 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libx11-dev amd64 2:1.8.13-1ubuntu0.1 [743 kB]
+Get:40 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libx11-xcb-dev amd64 2:1.8.13-1ubuntu0.1 [9964 B]
+Get:41 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb-render0-dev amd64 1.17.0-2ubuntu1 [19.3 kB]
+Get:42 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb-shape0 amd64 1.17.0-2ubuntu1 [6196 B]
+Get:43 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb-shape0-dev amd64 1.17.0-2ubuntu1 [7324 B]
+Get:44 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb-xfixes0-dev amd64 1.17.0-2ubuntu1 [12.6 kB]
+Get:45 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 login amd64 1:4.16.0-2+really2.41.3-3ubuntu2.4 [86.1 kB]
+Get:46 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 bsdutils amd64 1:2.41.3-3ubuntu2.4 [81.3 kB]
+Fetched 89.0 MB in 3s (31.1 MB/s)
+Selecting previously unselected package build-essential.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221174 files and directories currently installed.)
+Preparing to unpack .../00-build-essential_12.12ubuntu2.26.04.2_amd64v3.deb ...
+Unpacking build-essential (12.12ubuntu2.26.04.2) ...
+Selecting previously unselected package libstd-rust-1.93:amd64.
+Preparing to unpack .../01-libstd-rust-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking libstd-rust-1.93:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package libstd-rust-1.93-dev:amd64.
+Preparing to unpack .../02-libstd-rust-1.93-dev_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking libstd-rust-1.93-dev:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package rustc-1.93.
+Preparing to unpack .../03-rustc-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking rustc-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package rustc.
+Preparing to unpack .../04-rustc_1.93.1ubuntu1_amd64v3.deb ...
+Unpacking rustc (1.93.1ubuntu1) ...
+Selecting previously unselected package libgit2-1.9:amd64.
+Preparing to unpack .../05-libgit2-1.9_1.9.1+ds-1ubuntu1.3_amd64v3.deb ...
+Unpacking libgit2-1.9:amd64 (1.9.1+ds-1ubuntu1.3) ...
+Selecting previously unselected package cargo-1.93.
+Preparing to unpack .../06-cargo-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking cargo-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package cargo.
+Preparing to unpack .../07-cargo_1.93.1ubuntu1_amd64v3.deb ...
+Unpacking cargo (1.93.1ubuntu1) ...
+Selecting previously unselected package libbrotli-dev:amd64.
+Preparing to unpack .../08-libbrotli-dev_1.2.0-3ubuntu0.1_amd64v3.deb ...
+Unpacking libbrotli-dev:amd64 (1.2.0-3ubuntu0.1) ...
+Selecting previously unselected package libbz2-dev:amd64.
+Preparing to unpack .../09-libbz2-dev_1.0.8-6ubuntu0.1_amd64v3.deb ...
+Unpacking libbz2-dev:amd64 (1.0.8-6ubuntu0.1) ...
+Selecting previously unselected package libpng-dev:amd64.
+Preparing to unpack .../10-libpng-dev_1.6.57-1ubuntu0.1_amd64v3.deb ...
+Unpacking libpng-dev:amd64 (1.6.57-1ubuntu0.1) ...
+Selecting previously unselected package libfreetype-dev:amd64.
+Preparing to unpack .../11-libfreetype-dev_2.14.2+dfsg-1ubuntu0.2_amd64v3.deb ...
+Unpacking libfreetype-dev:amd64 (2.14.2+dfsg-1ubuntu0.2) ...
+Preparing to unpack .../12-bsdextrautils_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking bsdextrautils (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../13-util-linux-extra_2.41.3-3ubuntu2.4_amd64v3.deb ...
+No diversion 'diversion of /sbin/ctrlaltdel to /sbin/ctrlaltdel.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/fsck.cramfs to /sbin/fsck.cramfs.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/fsck.minix to /sbin/fsck.minix.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/mkfs.bfs to /sbin/mkfs.bfs.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/mkfs.cramfs to /sbin/mkfs.cramfs.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/mkfs.minix to /sbin/mkfs.minix.usr-is-merged by util-linux-extra', none removed.
+Unpacking util-linux-extra (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../14-liblastlog2-2_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking liblastlog2-2:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../15-eject_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking eject (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../16-fdisk_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking fdisk (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../17-libblkid1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libblkid1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up libblkid1:amd64 (2.41.3-3ubuntu2.4) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221468 files and directories currently installed.)
+Preparing to unpack .../libmount1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libmount1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up libmount1:amd64 (2.41.3-3ubuntu2.4) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221468 files and directories currently installed.)
+Preparing to unpack .../libsmartcols1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libsmartcols1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up libsmartcols1:amd64 (2.41.3-3ubuntu2.4) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221468 files and directories currently installed.)
+Preparing to unpack .../libuuid1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libuuid1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up libuuid1:amd64 (2.41.3-3ubuntu2.4) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221468 files and directories currently installed.)
+Preparing to unpack .../util-linux_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking util-linux (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up util-linux (2.41.3-3ubuntu2.4) ...
+fstrim.service is a disabled or a static unit not running, not starting it.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221468 files and directories currently installed.)
+Preparing to unpack .../00-uuid-runtime_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking uuid-runtime (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../01-libfdisk1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libfdisk1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../02-mount_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking mount (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Selecting previously unselected package uuid-dev:amd64.
+Preparing to unpack .../03-uuid-dev_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking uuid-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Selecting previously unselected package libfontconfig-dev:amd64.
+Preparing to unpack .../04-libfontconfig-dev_2.17.1-3ubuntu1_amd64v3.deb ...
+Unpacking libfontconfig-dev:amd64 (2.17.1-3ubuntu1) ...
+Selecting previously unselected package libxkbcommon-dev:amd64.
+Preparing to unpack .../05-libxkbcommon-dev_1.13.1-1_amd64v3.deb ...
+Unpacking libxkbcommon-dev:amd64 (1.13.1-1) ...
+Selecting previously unselected package libwayland-server0:amd64.
+Preparing to unpack .../06-libwayland-server0_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-server0:amd64 (1.24.0-2) ...
+Selecting previously unselected package libwayland-bin.
+Preparing to unpack .../07-libwayland-bin_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-bin (1.24.0-2) ...
+Selecting previously unselected package libwayland-dev:amd64.
+Preparing to unpack .../08-libwayland-dev_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-dev:amd64 (1.24.0-2) ...
+Selecting previously unselected package xorg-sgml-doctools.
+Preparing to unpack .../09-xorg-sgml-doctools_1%3a1.11-1.1build1_all.deb ...
+Unpacking xorg-sgml-doctools (1:1.11-1.1build1) ...
+Selecting previously unselected package x11proto-dev.
+Preparing to unpack .../10-x11proto-dev_2025.1-1_all.deb ...
+Unpacking x11proto-dev (2025.1-1) ...
+Selecting previously unselected package libxau-dev:amd64.
+Preparing to unpack .../11-libxau-dev_1%3a1.0.11-1build2_amd64v3.deb ...
+Unpacking libxau-dev:amd64 (1:1.0.11-1build2) ...
+Selecting previously unselected package libxdmcp-dev:amd64.
+Preparing to unpack .../12-libxdmcp-dev_1%3a1.1.5-2_amd64v3.deb ...
+Unpacking libxdmcp-dev:amd64 (1:1.1.5-2) ...
+Selecting previously unselected package xtrans-dev.
+Preparing to unpack .../13-xtrans-dev_1.6.0-1build1_all.deb ...
+Unpacking xtrans-dev (1.6.0-1build1) ...
+Selecting previously unselected package libxcb1-dev:amd64.
+Preparing to unpack .../14-libxcb1-dev_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb1-dev:amd64 (1.17.0-2ubuntu1) ...
+Selecting previously unselected package libx11-dev:amd64.
+Preparing to unpack .../15-libx11-dev_2%3a1.8.13-1ubuntu0.1_amd64v3.deb ...
+Unpacking libx11-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Selecting previously unselected package libx11-xcb-dev:amd64.
+Preparing to unpack .../16-libx11-xcb-dev_2%3a1.8.13-1ubuntu0.1_amd64v3.deb ...
+Unpacking libx11-xcb-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Selecting previously unselected package libxcb-render0-dev:amd64.
+Preparing to unpack .../17-libxcb-render0-dev_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb-render0-dev:amd64 (1.17.0-2ubuntu1) ...
+Selecting previously unselected package libxcb-shape0:amd64.
+Preparing to unpack .../18-libxcb-shape0_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb-shape0:amd64 (1.17.0-2ubuntu1) ...
+Selecting previously unselected package libxcb-shape0-dev:amd64.
+Preparing to unpack .../19-libxcb-shape0-dev_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb-shape0-dev:amd64 (1.17.0-2ubuntu1) ...
+Selecting previously unselected package libxcb-xfixes0-dev:amd64.
+Preparing to unpack .../20-libxcb-xfixes0-dev_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb-xfixes0-dev:amd64 (1.17.0-2ubuntu1) ...
+Preparing to unpack .../21-login_1%3a4.16.0-2+really2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking login (1:4.16.0-2+really2.41.3-3ubuntu2.4) over (1:4.16.0-2+really2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../22-bsdutils_1%3a2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking bsdutils (1:2.41.3-3ubuntu2.4) over (1:2.41.3-3ubuntu2.2) ...
+Setting up libwayland-server0:amd64 (1.24.0-2) ...
+Setting up bsdextrautils (2.41.3-3ubuntu2.4) ...
+Setting up bsdutils (1:2.41.3-3ubuntu2.4) ...
+Setting up liblastlog2-2:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up libxkbcommon-dev:amd64 (1.13.1-1) ...
+Setting up libpng-dev:amd64 (1.6.57-1ubuntu0.1) ...
+Setting up libxcb-shape0:amd64 (1.17.0-2ubuntu1) ...
+Setting up eject (2.41.3-3ubuntu2.4) ...
+Setting up xtrans-dev (1.6.0-1build1) ...
+Setting up libwayland-bin (1.24.0-2) ...
+Setting up uuid-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up libgit2-1.9:amd64 (1.9.1+ds-1ubuntu1.3) ...
+Setting up libfdisk1:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up mount (2.41.3-3ubuntu2.4) ...
+Setting up uuid-runtime (2.41.3-3ubuntu2.4) ...
+uuidd.service is a disabled or a static unit not running, not starting it.
+Setting up build-essential (12.12ubuntu2.26.04.2) ...
+Setting up xorg-sgml-doctools (1:1.11-1.1build1) ...
+Setting up libstd-rust-1.93:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libstd-rust-1.93-dev:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libbrotli-dev:amd64 (1.2.0-3ubuntu0.1) ...
+Setting up util-linux-extra (2.41.3-3ubuntu2.4) ...
+Setting up libbz2-dev:amd64 (1.0.8-6ubuntu0.1) ...
+Setting up login (1:4.16.0-2+really2.41.3-3ubuntu2.4) ...
+Setting up libwayland-dev:amd64 (1.24.0-2) ...
+Setting up fdisk (2.41.3-3ubuntu2.4) ...
+Setting up libfreetype-dev:amd64 (2.14.2+dfsg-1ubuntu0.2) ...
+Setting up rustc-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libfontconfig-dev:amd64 (2.17.1-3ubuntu1) ...
+Setting up cargo-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Setting up rustc (1.93.1ubuntu1) ...
+Setting up cargo (1.93.1ubuntu1) ...
+Processing triggers for sgml-base (1.31+nmu1build1) ...
+Setting up x11proto-dev (2025.1-1) ...
+Setting up libxau-dev:amd64 (1:1.0.11-1build2) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Not building database; man-db/auto-update is not 'true'.
+Setting up libxdmcp-dev:amd64 (1:1.1.5-2) ...
+Setting up libxcb1-dev:amd64 (1.17.0-2ubuntu1) ...
+Setting up libx11-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Setting up libxcb-render0-dev:amd64 (1.17.0-2ubuntu1) ...
+Setting up libxcb-shape0-dev:amd64 (1.17.0-2ubuntu1) ...
+Setting up libxcb-xfixes0-dev:amd64 (1.17.0-2ubuntu1) ...
+Setting up libx11-xcb-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Setting up git-tune-build-deps (1.6.2-3) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ /etc/needrestart/restart.d/systemd-manager
+ /etc/needrestart/restart.d/systemd-user
+ systemctl restart multipathd.service packagekit.service polkit.service rsyslog.service systemd-networkd.service systemd-udevd.service udisks2.service
+
+Service restarts being deferred:
+ systemctl restart ModemManager.service
+ systemctl restart getty@tty1.service
+ systemctl restart hosted-compute-agent.service
+ systemctl restart networkd-dispatcher.service
+ systemctl restart serial-getty@ttyS0.service
+ systemctl restart walinuxagent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Running dpkg-buildpackage for https://github.com/zitzhen/GitTune
+dpkg-buildpackage: info: source package git-tune
+dpkg-buildpackage: info: source version 1.6.2-3
+dpkg-buildpackage: info: source distribution resolute
+dpkg-buildpackage: info: source changed by Oliver Lin <oliver@liuxiaozhen.dev>
+ dpkg-source --before-build .
+dpkg-buildpackage: info: host architecture amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   debian/rules override_dh_auto_configure
+make[1]: Entering directory '/tmp/tmp.pFthFuuiIT/source'
+:
+make[1]: Leaving directory '/tmp/tmp.pFthFuuiIT/source'
+   debian/rules override_dh_auto_build
+make[1]: Entering directory '/tmp/tmp.pFthFuuiIT/source'
+# PPA source packages ship a vendor/ directory plus a .cargo/config.toml
+# that replaces crates-io; build offline when it is present.
+if [ -d vendor ]; then \
+	cargo build --release --locked --offline; \
+else \
+	cargo build --release --locked; \
+fi
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded ab_glyph_rasterizer v0.1.10
+  Downloaded field-offset v0.3.6
+  Downloaded accesskit v0.24.1
+  Downloaded accesskit_atspi_common v0.19.1
+  Downloaded fastrand v2.5.0
+  Downloaded drm-fourcc v2.2.0
+  Downloaded float-cmp v0.9.0
+  Downloaded font-types v0.12.6
+  Downloaded foldhash v0.1.5
+  Downloaded foldhash v0.2.0
+  Downloaded flate2 v1.1.10
+  Downloaded lyon_extra v1.1.0
+  Downloaded find-msvc-tools v0.1.14
+  Downloaded miniz_oxide v0.8.9
+  Downloaded phf_generator v0.13.1
+  Downloaded proc-macro-crate v3.5.0
+  Downloaded percent-encoding v2.3.2
+  Downloaded phf_shared v0.13.1
+  Downloaded parley_data v0.11.1
+  Downloaded os_pipe v1.2.3
+  Downloaded ordered-stream v0.2.0
+  Downloaded lyon_path v1.0.19
+  Downloaded rustc-hash v2.1.3
+  Downloaded potential_utf v0.1.6
+  Downloaded raw-window-handle v0.6.2
+  Downloaded scoped-tls v1.0.1
+  Downloaded rustc-hash v1.1.0
+  Downloaded slotmap v1.1.1
+  Downloaded simd-adler32 v0.3.10
+  Downloaded strum v0.28.0
+  Downloaded spin_on v0.1.1
+  Downloaded parlance v0.1.0
+  Downloaded version_check v0.9.5
+  Downloaded wayland-csd-frame v0.3.0
+  Downloaded windows-interface v0.59.3
+  Downloaded windows-threading v0.2.1
+  Downloaded windows-result v0.4.1
+  Downloaded yeslogic-fontconfig-sys v6.0.1
+  Downloaded zbus-lockstep-macros v0.5.2
+  Downloaded zvariant_derive v5.15.0
+  Downloaded zvariant_utils v4.2.0
+  Downloaded zerovec-derive v0.11.6
+  Downloaded zune-core v0.5.3
+  Downloaded zune-jpeg v0.5.15
+  Downloaded zvariant v5.15.0
+  Downloaded zerotrie v0.2.5
+  Downloaded zerovec v0.11.8
+  Downloaded skrifa v0.44.0
+  Downloaded zerocopy-derive v0.8.59
+  Downloaded zlib-rs v0.6.8
+  Downloaded tiny-skia v0.12.0
+  Downloaded rustix v0.38.44
+  Downloaded i-slint-core v1.18.1
+  Downloaded syn v2.0.119
+  Downloaded unicode-width v0.2.2
+  Downloaded zerocopy v0.8.59
+  Downloaded wgpu-core v30.0.1
+  Downloaded tracing v0.1.44
+  Downloaded skia-safe v0.153.3
+  Downloaded rustix v1.1.5
+  Downloaded regex-syntax v0.8.11
+  Downloaded wgpu-hal v30.0.1
+  Downloaded read-fonts v0.41.0
+  Downloaded icu_normalizer v2.3.0
+  Downloaded regex-automata v0.4.18
+  Downloaded x11rb-protocol v0.13.2
+  Downloaded libc v0.2.190
+  Downloaded petgraph v0.8.3
+  Downloaded khronos_api v3.1.0
+  Downloaded winit v0.30.13
+  Downloaded image v0.25.10
+  Downloaded zbus v5.19.0
+  Downloaded x11rb v0.13.2
+  Downloaded naga v30.0.1
+  Downloaded wgpu v30.0.1
+  Downloaded syn v3.0.6
+  Downloaded harfrust v0.12.0
+  Downloaded input-sys v1.19.0
+  Downloaded winnow v1.0.4
+  Downloaded wayland-protocols v0.32.13
+  Downloaded pxfm v0.1.30
+  Downloaded i-slint-compiler v1.18.1
+  Downloaded swash v0.2.10
+  Downloaded skia-bindings v0.153.3
+  Downloaded ttf-parser v0.25.1
+  Downloaded tiny-skia v0.11.4
+  Downloaded usvg v0.48.1
+  Downloaded quick-xml v0.41.0
+  Downloaded pulldown-cmark v0.13.4
+  Downloaded xkeysym v0.2.1
+  Downloaded taffy v0.10.1
+  Downloaded kurbo v0.13.1
+  Downloaded itertools v0.15.0
+  Downloaded icu_properties_data v2.3.0
+  Downloaded xkbcommon v0.9.0
+  Downloaded url v2.5.8
+  Downloaded libm v0.2.16
+  Downloaded hashbrown v0.17.1
+  Downloaded hashbrown v0.16.1
+  Downloaded futures-util v0.3.34
+  Downloaded zmij v1.0.23
+  Downloaded zerofrom-derive v0.1.8
+  Downloaded zcheapstr v1.1.0
+  Downloaded zbus_xml v5.2.1
+  Downloaded yoke v0.8.3
+  Downloaded xml-rs v0.8.29
+  Downloaded x11-dl v2.21.0
+  Downloaded wgpu-types v30.0.1
+  Downloaded wayland-client v0.31.15
+  Downloaded unicode-segmentation v1.13.3
+  Downloaded smithay-client-toolkit v0.19.2
+  Downloaded ksni v0.3.6
+  Downloaded itertools v0.13.0
+  Downloaded indexmap v2.14.2
+  Downloaded i-slint-backend-winit v1.18.1
+  Downloaded hashbrown v0.14.5
+  Downloaded zerofrom v0.1.8
+  Downloaded zeno v0.3.3
+  Downloaded zbus_names v4.3.4
+  Downloaded zbus_macros v5.19.0
+  Downloaded wl-clipboard-rs v0.9.4
+  Downloaded windows-core v0.62.2
+  Downloaded webbrowser v1.2.4
+  Downloaded wayland-scanner v0.31.11
+  Downloaded wayland-protocols-plasma v0.3.12
+  Downloaded wayland-backend v0.3.17
+  Downloaded slint v1.18.1
+  Downloaded idna v1.1.0
+  Downloaded hashbrown v0.15.5
+  Downloaded zbus-lockstep v0.5.2
+  Downloaded yoke-derive v0.8.4
+  Downloaded yazi v0.2.1
+  Downloaded xattr v1.6.1
+  Downloaded windows-strings v0.5.1
+  Downloaded windows-numerics v0.3.1
+  Downloaded windows-link v0.2.1
+  Downloaded uuid v1.27.0
+  Downloaded toml v1.1.6+spec-1.1.0
+  Downloaded regex v1.13.1
+  Downloaded portable-atomic v1.15.0
+  Downloaded xmlwriter v0.1.0
+  Downloaded xkbcommon-dl v0.4.2
+  Downloaded xcursor v0.3.11
+  Downloaded writeable v0.6.4
+  Downloaded windows-collections v0.3.2
+  Downloaded wgpu-naga-bridge v30.0.1
+  Downloaded weezl v0.1.12
+  Downloaded vtable-macro v0.5.0
+  Downloaded unicode-script v0.5.8
+  Downloaded softbuffer v0.4.8
+  Downloaded linux-raw-sys v0.4.15
+  Downloaded serde v1.0.229
+  Downloaded rayon v1.12.0
+  Downloaded icu_properties v2.3.0
+  Downloaded i-slint-backend-testing v1.18.1
+  Downloaded windows-future v0.3.2
+  Downloaded wgpu-core-deps-windows-linux-android v30.0.1
+  Downloaded unicode-vo v0.1.0
+  Downloaded unicode-bidi v0.3.18
+  Downloaded tracing-core v0.1.36
+  Downloaded linux-raw-sys v0.9.4
+  Downloaded tinyvec v1.13.3
+  Downloaded tar v0.4.46
+  Downloaded serde_core v1.0.229
+  Downloaded icu_normalizer_data v2.3.0
+  Downloaded windows-implement v0.60.2
+  Downloaded wayland-protocols-wlr v0.3.12
+  Downloaded vtable v0.5.0
+  Downloaded unicode-linebreak v0.1.5
+  Downloaded udev v0.9.3
+  Downloaded typed-index-collections v3.5.0
+  Downloaded tracing-attributes v0.1.31
+  Downloaded toml_parser v1.1.3+spec-1.1.0
+  Downloaded toml_edit v0.25.15+spec-1.1.0
+  Downloaded tiny-skia-path v0.12.0
+  Downloaded svgtypes v0.16.1
+  Downloaded snafu-derive v0.8.9
+  Downloaded snafu v0.8.9
+  Downloaded smallvec v1.16.2
+  Downloaded shlex v1.3.0
+  Downloaded serde_json v1.0.151
+  Downloaded serde_derive v1.0.229
+  Downloaded semver v1.0.28
+  Downloaded rspolib v0.1.2
+  Downloaded moxcms v0.8.1
+  Downloaded icu_locale_core v2.3.0
+  Downloaded i-slint-renderer-software v1.18.1
+  Downloaded glow v0.18.0
+  Downloaded wayland-sys v0.31.11
+  Downloaded wayland-cursor v0.31.14
+  Downloaded unty v0.0.4
+  Downloaded linux-raw-sys v0.12.1
+  Downloaded unicode-xid v0.2.6
+  Downloaded unicode-ident v1.0.26
+  Downloaded unicase v2.9.0
+  Downloaded toml_writer v1.1.2+spec-1.1.0
+  Downloaded tiny-skia-path v0.11.4
+  Downloaded task-local v0.1.1
+  Downloaded synstructure v0.14.0
+  Downloaded strum_macros v0.28.0
+  Downloaded spirv v0.4.0+sdk-1.4.341.0
+  Downloaded smol_str v0.3.6
+  Downloaded slint-macros v1.18.1
+  Downloaded slint-build v1.18.1
+  Downloaded slab v0.4.12
+  Downloaded simplecss v0.2.2
+  Downloaded signal-hook-registry v1.4.8
+  Downloaded shlex v2.0.1
+  Downloaded rustversion v1.0.23
+  Downloaded rgb v0.8.53
+  Downloaded resvg v0.48.1
+  Downloaded rayon-core v1.13.0
+  Downloaded pin-project v1.1.13
+  Downloaded icu_plurals v2.3.0
+  Downloaded half v2.7.1
+  Downloaded icu_segmenter_data v2.3.0
+  Downloaded tree_magic_mini v3.2.2
+  Downloaded toml_datetime v1.1.1+spec-1.1.0
+  Downloaded text-size v1.1.1
+  Downloaded sys-locale v0.3.2
+  Downloaded smol_str v0.2.2
+  Downloaded siphasher v1.0.4
+  Downloaded serde_spanned v1.1.1
+  Downloaded serde_repr v0.1.21
+  Downloaded rustc_version v0.4.1
+  Downloaded input v0.10.0
+  Downloaded icu_provider v2.3.1
+  Downloaded i-slint-backend-selector v1.18.1
+  Downloaded utf8_iter v1.0.4
+  Downloaded tinystr v0.8.4
+  Downloaded tiny-xlib v0.2.5
+  Downloaded thiserror-impl v2.0.21
+  Downloaded thiserror-impl v1.0.69
+  Downloaded thiserror v2.0.21
+  Downloaded thiserror v1.0.69
+  Downloaded static_assertions v1.1.0
+  Downloaded png v0.18.1
+  Downloaded phf_macros v0.13.1
+  Downloaded parking_lot_core v0.9.12
+  Downloaded litrs v1.0.0
+  Downloaded litemap v0.8.3
+  Downloaded io-lifetimes v1.0.11
+  Downloaded htmlparser v0.2.1
+  Downloaded futures-lite v2.6.1
+  Downloaded idna_adapter v1.2.2
+  Downloaded i-slint-renderer-skia v1.18.1
+  Downloaded gl_generator v0.14.0
+  Downloaded getrandom v0.3.4
+  Downloaded strict-num v0.1.1
+  Downloaded stable_deref_trait v1.2.1
+  Downloaded nom v8.0.0
+  Downloaded imgref v1.12.3
+  Downloaded icu_decimal_data v2.3.0
+  Downloaded sctk-adwaita v0.10.1
+  Downloaded scopeguard v1.2.0
+  Downloaded rowan v0.17.0
+  Downloaded quote v1.0.47
+  Downloaded parley v0.11.1
+  Downloaded jobserver v0.1.35
+  Downloaded imagesize v0.15.0
+  Downloaded icu_segmenter v2.3.0
+  Downloaded icu_locale_fallback v2.3.0
+  Downloaded scoped-tls-hkt v0.1.5
+  Downloaded renderdoc-sys v1.1.0
+  Downloaded quick-error v2.0.1
+  Downloaded profiling v1.0.18
+  Downloaded pico-args v0.5.0
+  Downloaded parking v2.2.1
+  Downloaded nom v7.1.3
+  Downloaded lock_api v0.4.14
+  Downloaded libudev-sys v0.1.4
+  Downloaded prettyplease v0.2.37
+  Downloaded polling v3.11.0
+  Downloaded minimal-lexical v0.2.1
+  Downloaded memchr v2.8.3
+  Downloaded icu_plurals_data v2.3.0
+  Downloaded i-slint-core-macros v1.18.1
+  Downloaded gbm v0.18.0
+  Downloaded roxmltree v0.21.1
+  Downloaded proc-macro2 v1.0.107
+  Downloaded polycool v0.4.0
+  Downloaded pkg-config v0.3.34
+  Downloaded piper v0.2.5
+  Downloaded pin-project-lite v0.2.17
+  Downloaded pin-project-internal v1.1.13
+  Downloaded miniz_oxide v0.9.1
+  Downloaded linebender_resource_handle v0.1.1
+  Downloaded libseat v0.2.4
+  Downloaded lazy_static v1.5.1
+  Downloaded itoa v1.0.18
+  Downloaded icu_locale_fallback_data v2.3.0
+  Downloaded heck v0.5.0
+  Downloaded gethostname v1.1.0
+  Downloaded gbm-sys v0.4.0
+  Downloaded presser v0.3.1
+  Downloaded pin-weak v1.1.0
+  Downloaded pin-utils v0.1.1
+  Downloaded phf v0.13.1
+  Downloaded ordered-float v5.5.0
+  Downloaded num_enum v0.7.6
+  Downloaded num-traits v0.2.19
+  Downloaded libseat-sys v0.2.0
+  Downloaded glutin_glx_sys v0.6.1
+  Downloaded glutin_egl_sys v0.7.1
+  Downloaded pastey v0.2.3
+  Downloaded once_cell v1.21.4
+  Downloaded futures-executor v0.3.34
+  Downloaded num_enum_derive v0.7.6
+  Downloaded glutin-winit v0.5.0
+  Downloaded parking_lot v0.12.5
+  Downloaded owned_ttf_parser v0.25.1
+  Downloaded nix v0.31.3
+  Downloaded natord v1.0.9
+  Downloaded naga-types v30.0.1
+  Downloaded memoffset v0.9.1
+  Downloaded icu_collections v2.3.0
+  Downloaded i-slint-renderer-femtovg v1.18.1
+  Downloaded grid v1.0.1
+  Downloaded gpu-allocator v0.28.0
+  Downloaded glutin v0.32.3
+  Downloaded gif v0.14.2
+  Downloaded futures-task v0.3.34
+  Downloaded futures-macro v0.3.34
+  Downloaded futures-io v0.3.34
+  Downloaded futures v0.3.34
+  Downloaded form_urlencoded v1.2.2
+  Downloaded fontique v0.11.1
+  Downloaded fontdb v0.24.0
+  Downloaded femtovg v0.27.0
+  Downloaded chrono v0.4.45
+  Downloaded bindgen v0.72.1
+  Downloaded ash v0.38.0+1.3.281
+  Downloaded memmap2 v0.9.11
+  Downloaded lyon_geom v1.0.19
+  Downloaded lyon_algorithms v1.0.21
+  Downloaded log v0.4.34
+  Downloaded libloading v0.8.9
+  Downloaded image-webp v0.2.4
+  Downloaded i-slint-common v1.18.1
+  Downloaded i-slint-backend-linuxkms v1.18.1
+  Downloaded hex v0.4.3
+  Downloaded glob v0.3.4
+  Downloaded futures-channel v0.3.34
+  Downloaded fixed_decimal v0.7.2
+  Downloaded drm v0.14.1
+  Downloaded derive_more-impl v2.1.1
+  Downloaded derive_more v2.1.1
+  Downloaded crossbeam-utils v0.8.23
+  Downloaded crc32fast v1.5.2
+  Downloaded const-field-offset v0.2.1
+  Downloaded cc v1.6.0
+  Downloaded calloop v0.14.5
+  Downloaded calloop v0.13.0
+  Downloaded bytes v1.12.1
+  Downloaded bytemuck_derive v1.12.1
+  Downloaded bytemuck v1.25.2
+  Downloaded borsh v1.8.1
+  Downloaded bincode v2.0.1
+  Downloaded base64 v0.23.1
+  Downloaded atspi-common v0.13.0
+  Downloaded async-lock v3.4.2
+  Downloaded async-io v2.6.0
+  Downloaded annotate-snippets v0.12.16
+  Downloaded aho-corasick v1.1.5
+  Downloaded ahash v0.8.12
+  Downloaded filetime v0.2.29
+  Downloaded euclid v0.22.14
+  Downloaded enumflags2 v0.7.12
+  Downloaded either v1.18.0
+  Downloaded drm-ffi v0.9.1
+  Downloaded displaydoc v0.2.7
+  Downloaded data-url v0.3.2
+  Downloaded ctor v0.10.1
+  Downloaded countme v3.0.1
+  Downloaded concurrent-queue v2.5.0
+  Downloaded codespan-reporting v0.13.1
+  Downloaded cexpr v0.6.0
+  Downloaded calloop-wayland-source v0.3.0
+  Downloaded by_address v1.2.1
+  Downloaded blocking v1.7.0
+  Downloaded bit-vec v0.9.1
+  Downloaded bit-set v0.10.0
+  Downloaded atspi-proxies v0.13.0
+  Downloaded async-executor v1.14.0
+  Downloaded as-raw-xcb-connection v1.0.1
+  Downloaded arrayvec v0.7.8
+  Downloaded anstyle v1.0.14
+  Downloaded allocator-api2 v0.2.21
+  Downloaded adler2 v2.0.1
+  Downloaded icu_decimal v2.3.0
+  Downloaded iana-time-zone v0.1.65
+  Downloaded futures-sink v0.3.34
+  Downloaded futures-core v0.3.34
+  Downloaded event-listener-strategy v0.5.4
+  Downloaded event-listener v5.4.2
+  Downloaded equivalent v1.0.2
+  Downloaded enumflags2_derive v0.7.12
+  Downloaded dtor v0.8.1
+  Downloaded downcast-rs v1.2.1
+  Downloaded document-features v0.2.12
+  Downloaded crossbeam-deque v0.8.8
+  Downloaded critical-section v1.2.0
+  Downloaded convert_case v0.10.0
+  Downloaded color_quant v1.1.0
+  Downloaded clang-sys v1.9.1
+  Downloaded cfg_aliases v0.2.2
+  Downloaded byteorder-lite v0.1.0
+  Downloaded accesskit_winit v0.33.2
+  Downloaded fixedbitset v0.5.7
+  Downloaded fdeflate v0.3.7
+  Downloaded dlib v0.5.3
+  Downloaded crossbeam-epoch v0.9.21
+  Downloaded const-field-offset-macro v0.2.1
+  Downloaded bitflags v2.13.2
+  Downloaded async-channel v2.5.0
+  Downloaded fnv v1.0.7
+  Downloaded arrayref v0.3.9
+  Downloaded errno v0.3.14
+  Downloaded endi v1.1.1
+  Downloaded drm-sys v0.8.1
+  Downloaded cursor-icon v1.2.0
+  Downloaded cfg-if v1.0.5
+  Downloaded async-trait v0.1.92
+  Downloaded async-task v4.7.1
+  Downloaded async-recursion v1.2.0
+  Downloaded arboard v3.6.1
+  Downloaded dpi v0.1.2
+  Downloaded atspi v0.29.0
+  Downloaded accesskit_unix v0.22.1
+  Downloaded accesskit_consumer v0.38.0
+  Downloaded ab_glyph v0.2.32
+  Downloaded clru v0.6.3
+  Downloaded autocfg v1.5.1
+  Downloaded atomic-waker v1.1.2
+  Downloaded async-signal v0.2.14
+  Downloaded async-process v2.5.0
+  Downloaded async-broadcast v0.7.2
+  Downloaded windows v0.62.2
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.26
+   Compiling cfg-if v1.0.5
+   Compiling portable-atomic v1.15.0
+   Compiling critical-section v1.2.0
+   Compiling autocfg v1.5.1
+   Compiling libc v0.2.190
+   Compiling pkg-config v0.3.34
+   Compiling bitflags v2.13.2
+   Compiling serde_core v1.0.229
+   Compiling once_cell v1.21.4
+   Compiling syn v3.0.6
+   Compiling syn v2.0.119
+   Compiling smallvec v1.16.2
+   Compiling foldhash v0.2.0
+   Compiling hashbrown v0.17.1
+   Compiling rustix v1.1.5
+   Compiling linux-raw-sys v0.12.1
+   Compiling winnow v1.0.4
+   Compiling memchr v2.8.3
+   Compiling version_check v0.9.5
+   Compiling synstructure v0.14.0
+   Compiling equivalent v1.0.2
+   Compiling pin-project-lite v0.2.17
+   Compiling serde v1.0.229
+   Compiling log v0.4.34
+   Compiling indexmap v2.14.2
+   Compiling toml_parser v1.1.3+spec-1.1.0
+   Compiling zerofrom-derive v0.1.8
+   Compiling bytemuck_derive v1.12.1
+   Compiling yoke-derive v0.8.4
+   Compiling displaydoc v0.2.7
+   Compiling zerovec-derive v0.11.6
+   Compiling toml_writer v1.1.2+spec-1.1.0
+   Compiling toml_datetime v1.1.1+spec-1.1.0
+   Compiling toml_edit v0.25.15+spec-1.1.0
+   Compiling serde_derive v1.0.229
+   Compiling libloading v0.8.9
+   Compiling proc-macro-crate v3.5.0
+   Compiling libm v0.2.16
+   Compiling crc32fast v1.5.2
+   Compiling dlib v0.5.3
+   Compiling num-traits v0.2.19
+   Compiling bytemuck v1.25.2
+   Compiling futures-core v0.3.34
+   Compiling stable_deref_trait v1.2.1
+   Compiling slab v0.4.12
+   Compiling zerofrom v0.1.8
+   Compiling enumflags2_derive v0.7.12
+   Compiling icu_properties_data v2.3.0
+   Compiling zvariant_utils v4.2.0
+   Compiling yoke v0.8.3
+   Compiling icu_normalizer_data v2.3.0
+   Compiling parking v2.2.1
+   Compiling icu_locale_fallback_data v2.3.0
+   Compiling futures-io v0.3.34
+   Compiling zerovec v0.11.8
+   Compiling polling v3.11.0
+   Compiling zvariant_derive v5.15.0
+   Compiling writeable v0.6.4
+   Compiling crossbeam-utils v0.8.23
+   Compiling arrayvec v0.7.8
+   Compiling wayland-sys v0.31.11
+   Compiling fastrand v2.5.0
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.14
+   Compiling cc v1.6.0
+   Compiling icu_decimal_data v2.3.0
+   Compiling siphasher v1.0.4
+   Compiling wayland-backend v0.3.17
+   Compiling concurrent-queue v2.5.0
+   Compiling tinystr v0.8.4
+   Compiling event-listener v5.4.2
+   Compiling enumflags2 v0.7.12
+   Compiling zcheapstr v1.1.0
+   Compiling endi v1.1.1
+   Compiling litemap v0.8.3
+   Compiling zvariant v5.15.0
+   Compiling event-listener-strategy v0.5.4
+   Compiling icu_locale_core v2.3.0
+   Compiling futures-lite v2.6.1
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling tracing-attributes v0.1.31
+   Compiling tracing-core v0.1.36
+   Compiling memoffset v0.9.1
+   Compiling simd-adler32 v0.3.10
+   Compiling unicode-segmentation v1.13.3
+   Compiling downcast-rs v1.2.1
+   Compiling pulldown-cmark v0.13.4
+   Compiling scoped-tls v1.0.1
+   Compiling convert_case v0.10.0
+   Compiling tracing v0.1.44
+   Compiling zbus_names v4.3.4
+   Compiling icu_provider v2.3.1
+   Compiling quick-xml v0.41.0
+   Compiling async-io v2.6.0
+   Compiling wayland-client v0.31.15
+   Compiling float-cmp v0.9.0
+   Compiling adler2 v2.0.1
+   Compiling unicode-xid v0.2.6
+   Compiling derive_more-impl v2.1.1
+   Compiling wayland-scanner v0.31.11
+   Compiling strict-num v0.1.1
+   Compiling font-types v0.12.6
+   Compiling uuid v1.27.0
+   Compiling thiserror-impl v2.0.21
+   Compiling errno v0.3.14
+   Compiling heck v0.5.0
+   Compiling async-task v4.7.1
+   Compiling arrayref v0.3.9
+   Compiling cfg_aliases v0.2.2
+   Compiling signal-hook-registry v1.4.8
+   Compiling read-fonts v0.41.0
+   Compiling miniz_oxide v0.9.1
+   Compiling async-channel v2.5.0
+   Compiling atomic-waker v1.1.2
+   Compiling utf8_iter v1.0.4
+   Compiling icu_collections v2.3.0
+   Compiling piper v0.2.5
+   Compiling flate2 v1.1.10
+   Compiling async-signal v0.2.14
+   Compiling async-lock v3.4.2
+   Compiling slotmap v1.1.1
+   Compiling memmap2 v0.9.11
+   Compiling async-process v2.5.0
+   Compiling blocking v1.7.0
+   Compiling async-executor v1.14.0
+   Compiling miniz_oxide v0.8.9
+   Compiling zbus_macros v5.19.0
+   Compiling polycool v0.4.0
+   Compiling fdeflate v0.3.7
+   Compiling async-broadcast v0.7.2
+   Compiling ordered-stream v0.2.0
+   Compiling async-trait v0.1.92
+   Compiling serde_repr v0.1.21
+   Compiling async-recursion v1.2.0
+   Compiling khronos_api v3.1.0
+   Compiling hex v0.4.3
+   Compiling tiny-skia-path v0.12.0
+   Compiling zbus v5.19.0
+   Compiling png v0.18.1
+   Compiling kurbo v0.13.1
+   Compiling skrifa v0.44.0
+   Compiling strum_macros v0.28.0
+   Compiling yeslogic-fontconfig-sys v6.0.1
+   Compiling futures-sink v0.3.34
+   Compiling zune-core v0.5.3
+   Compiling tinyvec v1.13.3
+   Compiling byteorder-lite v0.1.0
+   Compiling fontdb v0.24.0
+   Compiling zune-jpeg v0.5.15
+   Compiling futures-channel v0.3.34
+   Compiling svgtypes v0.16.1
+   Compiling icu_properties v2.3.0
+   Compiling harfrust v0.12.0
+   Compiling wayland-protocols v0.32.13
+   Compiling simplecss v0.2.2
+   Compiling futures-macro v0.3.34
+   Compiling roxmltree v0.21.1
+   Compiling xmlwriter v0.1.0
+   Compiling weezl v0.1.12
+   Compiling base64 v0.23.1
+   Compiling data-url v0.3.2
+   Compiling thiserror v1.0.69
+   Compiling semver v1.0.28
+   Compiling color_quant v1.1.0
+   Compiling unicode-bidi v0.3.18
+   Compiling allocator-api2 v0.2.21
+   Compiling pico-args v0.5.0
+   Compiling unicode-vo v0.1.0
+   Compiling xml-rs v0.8.29
+   Compiling quick-error v2.0.1
+   Compiling futures-task v0.3.34
+   Compiling unicode-script v0.5.8
+   Compiling imagesize v0.15.0
+   Compiling rustix v0.38.44
+   Compiling usvg v0.48.1
+   Compiling futures-util v0.3.34
+   Compiling image-webp v0.2.4
+   Compiling gl_generator v0.14.0
+   Compiling hashbrown v0.16.1
+   Compiling gif v0.14.2
+   Compiling rustc_version v0.4.1
+   Compiling icu_locale_fallback v2.3.0
+   Compiling icu_normalizer v2.3.0
+   Compiling tiny-skia v0.12.0
+   Compiling accesskit v0.24.1
+   Compiling zbus_xml v5.2.1
+   Compiling fixed_decimal v0.7.2
+   Compiling rgb v0.8.53
+   Compiling thiserror-impl v1.0.69
+   Compiling linux-raw-sys v0.4.15
+   Compiling unicase v2.9.0
+   Compiling parlance v0.1.0
+   Compiling linebender_resource_handle v0.1.1
+   Compiling crossbeam-epoch v0.9.21
+   Compiling thiserror v2.0.21
+   Compiling fontique v0.11.1
+   Compiling resvg v0.48.1
+   Compiling zbus-lockstep v0.5.2
+   Compiling icu_decimal v2.3.0
+   Compiling field-offset v0.3.6
+   Compiling wayland-protocols-wlr v0.3.12
+   Compiling euclid v0.22.14
+   Compiling derive_more v2.1.1
+   Compiling x11-dl v2.21.0
+   Compiling as-raw-xcb-connection v1.0.1
+   Compiling htmlparser v0.2.1
+   Compiling zmij v1.0.23
+   Compiling crossbeam-deque v0.8.8
+   Compiling percent-encoding v2.3.2
+   Compiling icu_segmenter_data v2.3.0
+   Compiling i-slint-common v1.18.1
+   Compiling lyon_geom v1.0.19
+   Compiling calloop v0.13.0
+   Compiling zbus-lockstep-macros v0.5.2
+   Compiling phf_shared v0.13.1
+   Compiling gethostname v1.1.0
+   Compiling scopeguard v1.2.0
+   Compiling rayon-core v1.13.0
+   Compiling xcursor v0.3.11
+   Compiling static_assertions v1.1.0
+   Compiling smithay-client-toolkit v0.19.2
+   Compiling zerocopy v0.8.59
+   Compiling x11rb-protocol v0.13.2
+   Compiling cursor-icon v1.2.0
+   Compiling ttf-parser v0.25.1
+   Compiling serde_json v1.0.151
+   Compiling rustversion v1.0.23
+   Compiling getrandom v0.3.4
+   Compiling xkeysym v0.2.1
+   Compiling owned_ttf_parser v0.25.1
+   Compiling wayland-csd-frame v0.3.0
+   Compiling wayland-cursor v0.31.14
+   Compiling atspi-common v0.13.0
+   Compiling phf_generator v0.13.1
+   Compiling x11rb v0.13.2
+   Compiling idna_adapter v1.2.2
+   Compiling calloop-wayland-source v0.3.0
+   Compiling lyon_path v1.0.19
+   Compiling tiny-skia-path v0.11.4
+   Compiling snafu-derive v0.8.9
+   Compiling const-field-offset-macro v0.2.1
+   Compiling ahash v0.8.12
+   Compiling either v1.18.0
+   Compiling zeno v0.3.3
+   Compiling pxfm v0.1.30
+   Compiling ab_glyph_rasterizer v0.1.10
+   Compiling yazi v0.2.1
+   Compiling foldhash v0.1.5
+   Compiling raw-window-handle v0.6.2
+   Compiling itoa v1.0.18
+   Compiling rspolib v0.1.2
+   Compiling unicode-width v0.2.2
+   Compiling form_urlencoded v1.2.2
+   Compiling moxcms v0.8.1
+   Compiling hashbrown v0.15.5
+   Compiling swash v0.2.10
+   Compiling ab_glyph v0.2.32
+   Compiling const-field-offset v0.2.1
+   Compiling snafu v0.8.9
+   Compiling tiny-skia v0.11.4
+   Compiling icu_segmenter v2.3.0
+   Compiling idna v1.1.0
+   Compiling phf_macros v0.13.1
+   Compiling glutin_glx_sys v0.6.1
+   Compiling glutin_egl_sys v0.7.1
+   Compiling parley_data v0.11.1
+   Compiling winit v0.30.13
+   Compiling num_enum_derive v0.7.6
+   Compiling vtable-macro v0.5.0
+   Compiling pin-project-internal v1.1.13
+   Compiling task-local v0.1.1
+   Compiling natord v1.0.9
+   Compiling i-slint-compiler v1.18.1
+   Compiling rustc-hash v1.1.0
+   Compiling anstyle v1.0.14
+   Compiling text-size v1.1.1
+   Compiling fixedbitset v0.5.7
+   Compiling iana-time-zone v0.1.65
+   Compiling pastey v0.2.3
+   Compiling lazy_static v1.5.1
+   Compiling hashbrown v0.14.5
+   Compiling parking_lot_core v0.9.12
+   Compiling countme v3.0.1
+   Compiling unicode-linebreak v0.1.5
+   Compiling rowan v0.17.0
+   Compiling ksni v0.3.6
+   Compiling petgraph v0.8.3
+   Compiling chrono v0.4.45
+   Compiling annotate-snippets v0.12.16
+   Compiling pin-project v1.1.13
+   Compiling num_enum v0.7.6
+   Compiling vtable v0.5.0
+   Compiling phf v0.13.1
+   Compiling parley v0.11.1
+   Compiling lyon_extra v1.1.0
+   Compiling url v2.5.8
+   Compiling sctk-adwaita v0.10.1
+   Compiling rayon v1.12.0
+   Compiling image v0.25.10
+   Compiling i-slint-core-macros v1.18.1
+   Compiling itertools v0.15.0
+   Compiling lyon_algorithms v1.0.21
+   Compiling atspi-proxies v0.13.0
+   Compiling xkbcommon-dl v0.4.2
+   Compiling accesskit_consumer v0.38.0
+   Compiling clru v0.6.3
+   Compiling wayland-protocols-plasma v0.3.12
+   Compiling taffy v0.10.1
+   Compiling strum v0.28.0
+   Compiling glutin v0.32.3
+   Compiling nom v8.0.0
+   Compiling tiny-xlib v0.2.5
+   Compiling sys-locale v0.3.2
+   Compiling typed-index-collections v3.5.0
+   Compiling pin-weak v1.1.0
+   Compiling smol_str v0.2.2
+   Compiling dpi v0.1.2
+   Compiling smol_str v0.3.6
+   Compiling pin-utils v0.1.1
+   Compiling by_address v1.2.1
+   Compiling i-slint-core v1.18.1
+   Compiling spin_on v0.1.1
+   Compiling tree_magic_mini v3.2.2
+   Compiling atspi v0.29.0
+   Compiling accesskit_atspi_common v0.19.1
+   Compiling lock_api v0.4.14
+   Compiling glutin-winit v0.5.0
+   Compiling os_pipe v1.2.3
+   Compiling imgref v1.12.3
+   Compiling fnv v1.0.7
+   Compiling ctor v0.10.1
+   Compiling glow v0.18.0
+   Compiling femtovg v0.27.0
+   Compiling wl-clipboard-rs v0.9.4
+   Compiling parking_lot v0.12.5
+   Compiling accesskit_unix v0.22.1
+   Compiling futures-executor v0.3.34
+   Compiling i-slint-backend-winit v1.18.1
+   Compiling accesskit_winit v0.33.2
+   Compiling futures v0.3.34
+   Compiling arboard v3.6.1
+   Compiling webbrowser v1.2.4
+   Compiling i-slint-renderer-femtovg v1.18.1
+   Compiling softbuffer v0.4.8
+   Compiling i-slint-renderer-software v1.18.1
+   Compiling i-slint-backend-selector v1.18.1
+   Compiling scoped-tls-hkt v0.1.5
+   Compiling slint-build v1.18.1
+   Compiling GitTune v1.6.2 (/tmp/tmp.pFthFuuiIT/source)
+   Compiling slint-macros v1.18.1
+   Compiling slint v1.18.1
+    Finished `release` profile [optimized] target(s) in 6m 27s
+make[1]: Leaving directory '/tmp/tmp.pFthFuuiIT/source'
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   debian/rules override_dh_auto_install
+make[1]: Entering directory '/tmp/tmp.pFthFuuiIT/source'
+install -D -m 0755 target/release/GitTune \
+	debian/tmp/usr/bin/git-tune
+make[1]: Leaving directory '/tmp/tmp.pFthFuuiIT/source'
+   dh_install
+   dh_installdocs
+   dh_installchangelogs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_dwz -a
+dwz: debian/git-tune/usr/bin/git-tune: .debug_info section not present
+   dh_strip -a
+972a2ec635455408c634eccdb4c10f1204e4a543
+   dh_makeshlibs -a
+   dh_shlibdeps -a
+dpkg-shlibdeps: warning: diversions involved - output may be incorrect
+ diversion by libc6 from: /lib64/ld-linux-x86-64.so.2
+dpkg-shlibdeps: warning: diversions involved - output may be incorrect
+ diversion by libc6 to: /lib64/ld-linux-x86-64.so.2.usr-is-merged
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'git-tune' in '../git-tune_1.6.2-3_amd64.deb'.
+dpkg-deb: building package 'git-tune-dbgsym' in 'debian/.debhelper/scratch-space/build-git-tune/git-tune-dbgsym_1.6.2-3_amd64.deb'.
+	Renaming git-tune-dbgsym_1.6.2-3_amd64.deb to git-tune-dbgsym_1.6.2-3_amd64.ddeb
+ dpkg-genbuildinfo --build=binary -O../git-tune_1.6.2-3_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../git-tune_1.6.2-3_amd64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+Built git-tune_1.6.2-3_amd64.deb
+--------------------------------------------------------------------------
+ref      : (default branch)
+source   : 0cec2fce36b817c7a6ddf644b6b92ad9f1d2c070
+finished : 2026-12-03 13:41:29 UTC
+exit     : 0

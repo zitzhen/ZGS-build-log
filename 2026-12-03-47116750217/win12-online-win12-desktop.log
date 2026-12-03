@@ -1,0 +1,2085 @@
+ZGS build log
+upstream : https://github.com/win12-online/win12-desktop
+request  : (default branch)
+started  : 2026-12-03 13:32:56 UTC
+host     : Linux 7.0.0-1020-azure x86_64
+runner   : Linux/X64
+commit   : efa937ea35617b14d757476ebe4b4864a3dba7f6
+run      : https://github.com/zitzhen/ZGS/actions/runs/47116750217
+--------------------------------------------------------------------------
+Cloning https://github.com/win12-online/win12-desktop
+Refreshing package indexes
+Installing build dependencies for https://github.com/win12-online/win12-desktop
+dpkg-buildpackage: info: source package win12-desktop-build-deps
+dpkg-buildpackage: info: source version 0.3.4-1~ubuntu26.04.1
+dpkg-buildpackage: info: source distribution unstable
+dpkg-buildpackage: info: source changed by Equivs Dummy Package Generator <root@runnervm3lb7s.e4rohicrvsgedbk0bn3dkhftab.gx.internal.cloudapp.net>
+ dpkg-source --before-build .
+dpkg-buildpackage: info: host architecture amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   dh_auto_install --destdir=debian/win12-desktop-build-deps/
+   dh_install
+   dh_installdocs
+   dh_installchangelogs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'win12-desktop-build-deps' in '../win12-desktop-build-deps_0.3.4-1~ubuntu26.04.1_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../win12-desktop-build-deps_0.3.4-1~ubuntu26.04.1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../win12-desktop-build-deps_0.3.4-1~ubuntu26.04.1_amd64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+
+The package has been created.
+Attention, the package has been created in the current directory,
+not in ".." as indicated by the message above!
+Selecting previously unselected package win12-desktop-build-deps.
+(Reading database ... 221170 files and directories currently installed.)
+Preparing to unpack win12-desktop-build-deps_0.3.4-1~ubuntu26.04.1_all.deb ...
+Unpacking win12-desktop-build-deps (0.3.4-1~ubuntu26.04.1) ...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Correcting dependencies... Done
+Solving dependencies...
+The following additional packages will be installed:
+  bsdextrautils bsdutils build-essential cargo cargo-1.93 comerr-dev eject
+  fdisk gir1.2-atk-1.0 gir1.2-atspi-2.0 gir1.2-ayatanaappindicator3-0.1
+  gir1.2-ayatanaido3-0.4 gir1.2-dbusmenu-glib-0.4 gir1.2-freedesktop
+  gir1.2-freedesktop-dev gir1.2-gdkpixbuf-2.0 gir1.2-glib-2.0-dev gir1.2-gly-2
+  gir1.2-gtk-3.0 gir1.2-harfbuzz-0.0 gir1.2-javascriptcoregtk-4.1
+  gir1.2-pango-1.0 gir1.2-rsvg-2.0 gir1.2-soup-3.0 gir1.2-webkit2-4.1
+  girepository-tools glib-networking glib-networking-common
+  glib-networking-services gsettings-desktop-schemas gstreamer1.0-plugins-base
+  gstreamer1.0-plugins-good krb5-locales krb5-multidev libaa1 libasyncns0
+  libatk-bridge2.0-dev libatk1.0-dev libatspi2.0-dev libavc1394-0
+  libayatana-appindicator3-1 libayatana-appindicator3-dev
+  libayatana-ido3-0.4-0 libayatana-ido3-dev libayatana-indicator3-7
+  libayatana-indicator3-dev libblkid-dev libblkid1 libbrotli-dev libbz2-dev
+  libcaca0 libcairo-script-interpreter2 libcairo2-dev libcdparanoia0
+  libdatrie-dev libdbus-1-dev libdbusmenu-glib-dev libdrm-amdgpu1
+  libdrm-common libdrm-intel1 libdrm2 libdv4t64 libegl-dev libegl-mesa0
+  libegl1 libegl1-mesa-dev libepoxy-dev libfdisk1 libflac14 libfontconfig-dev
+  libfreetype-dev libfribidi-dev libgbm1 libgdk-pixbuf-2.0-dev
+  libgdk-pixbuf2.0-bin libgio-2.0-dev libgio-2.0-dev-bin libgit2-1.9 libgl-dev
+  libgl1-mesa-dri libgles-dev libgles1 libgles2 libglib2.0-dev
+  libglib2.0-dev-bin libglvnd-core-dev libglvnd-dev libglx-dev libglx-mesa0
+  libglycin-2-dev libgraphite2-dev libgssapi-krb5-2 libgssrpc4t64
+  libgstreamer-gl1.0-0 libgstreamer-plugins-base1.0-0 libgtk-3-dev
+  libharfbuzz-cairo0 libharfbuzz-dev libharfbuzz-gobject0 libharfbuzz-icu0
+  libharfbuzz-subset0 libhyphen0 libice-dev libiec61883-0
+  libjavascriptcoregtk-4.1-0 libjavascriptcoregtk-4.1-dev libk5crypto3
+  libkadm5clnt-mit12 libkadm5srv-mit12 libkdb5-10t64 libkrb5-3 libkrb5-dev
+  libkrb5support0 liblastlog2-2 liblcms2-dev libmount-dev libmount1
+  libmp3lame0 libmpg123-0t64 libnghttp2-14 libnghttp2-dev libopengl-dev
+  libopengl0 libopus0 liborc-0.4-0t64 libpango1.0-dev libpangoxft-1.0-0
+  libpixman-1-dev libpng-dev libproxy1v5 libpsl-dev libpulse0 libraw1394-11
+  librsvg2-common librsvg2-dev libseccomp-dev libsecret-1-0 libsecret-common
+  libselinux-dev libsepol-dev libshout3 libsm-dev libsmartcols1 libsndfile1
+  libsoup-3.0-0 libsoup-3.0-common libsoup-3.0-dev libspeex1 libstd-rust-1.93
+  libstd-rust-1.93-dev libsysprof-capture-4-dev libsystemd-dev libtag2
+  libthai-dev libtheora1 libtheoradec2 libtheoraenc2 libtwolame0 libuuid1
+  libv4l-0t64 libv4lconvert0t64 libvisual-0.4-0 libvorbisenc2 libvpx12
+  libwavpack1 libwayland-bin libwayland-dev libwayland-server0
+  libwebkit2gtk-4.1-0 libwebkit2gtk-4.1-dev libx11-dev libxau-dev
+  libxcb-render0-dev libxcb-shm0-dev libxcb1-dev libxcomposite-dev
+  libxcursor-dev libxdamage-dev libxdmcp-dev libxdo-dev libxdo3 libxext-dev
+  libxfixes-dev libxft-dev libxi-dev libxi6 libxinerama-dev libxkbcommon-dev
+  libxrandr-dev libxrender-dev libxrender1 libxres-dev libxtst-dev login
+  mesa-libgallium mount native-architecture pango1.0-tools rustc rustc-1.93
+  user-session-migration util-linux util-linux-extra uuid-dev uuid-runtime
+  wayland-protocols x11proto-dev xdg-dbus-proxy xorg-sgml-doctools xtrans-dev
+Suggested packages:
+  cargo-1.93-doc cargo-auditable doc-base gvfs krb5-doc libglu1-mesa | libglu1
+  libglut3.12 libcairo2-doc libdatrie-doc libdv-bin oss-compat freetype2-doc
+  libglib2.0-doc libxml2-utils libgraphite2-utils krb5-user
+  libvisual-0.4-plugins libgtk-3-doc libice-doc libnghttp2-doc opus-tools
+  libpango1.0-doc pulseaudio libraw1394-doc librsvg2-doc seccomp libsm-doc
+  libsoup-3.0-doc speex libthai-doc libwayland-doc gstreamer1.0-libav
+  gstreamer1.0-plugins-bad gstreamer1.0-alsa libx11-doc libxcb-doc libxext-doc
+  graphicsmagick
+Recommended packages:
+  gstreamer1.0-x bzip2-doc gstreamer1.0-gl libpng-tools xdg-desktop-portal-gtk
+The following NEW packages will be installed:
+  build-essential cargo cargo-1.93 comerr-dev gir1.2-atk-1.0 gir1.2-atspi-2.0
+  gir1.2-ayatanaappindicator3-0.1 gir1.2-ayatanaido3-0.4
+  gir1.2-dbusmenu-glib-0.4 gir1.2-freedesktop gir1.2-freedesktop-dev
+  gir1.2-gdkpixbuf-2.0 gir1.2-glib-2.0-dev gir1.2-gly-2 gir1.2-gtk-3.0
+  gir1.2-harfbuzz-0.0 gir1.2-javascriptcoregtk-4.1 gir1.2-pango-1.0
+  gir1.2-rsvg-2.0 gir1.2-soup-3.0 gir1.2-webkit2-4.1 girepository-tools
+  glib-networking glib-networking-common glib-networking-services
+  gsettings-desktop-schemas gstreamer1.0-plugins-base
+  gstreamer1.0-plugins-good krb5-multidev libaa1 libasyncns0
+  libatk-bridge2.0-dev libatk1.0-dev libatspi2.0-dev libavc1394-0
+  libayatana-appindicator3-1 libayatana-appindicator3-dev
+  libayatana-ido3-0.4-0 libayatana-ido3-dev libayatana-indicator3-7
+  libayatana-indicator3-dev libblkid-dev libbrotli-dev libbz2-dev libcaca0
+  libcairo-script-interpreter2 libcairo2-dev libcdparanoia0 libdatrie-dev
+  libdbus-1-dev libdbusmenu-glib-dev libdv4t64 libegl-dev libegl-mesa0 libegl1
+  libegl1-mesa-dev libepoxy-dev libflac14 libfontconfig-dev libfreetype-dev
+  libfribidi-dev libgdk-pixbuf-2.0-dev libgdk-pixbuf2.0-bin libgio-2.0-dev
+  libgio-2.0-dev-bin libgit2-1.9 libgl-dev libgles-dev libgles1 libgles2
+  libglib2.0-dev libglib2.0-dev-bin libglvnd-core-dev libglvnd-dev libglx-dev
+  libglycin-2-dev libgraphite2-dev libgssrpc4t64 libgstreamer-gl1.0-0
+  libgstreamer-plugins-base1.0-0 libgtk-3-dev libharfbuzz-cairo0
+  libharfbuzz-dev libharfbuzz-gobject0 libharfbuzz-icu0 libharfbuzz-subset0
+  libhyphen0 libice-dev libiec61883-0 libjavascriptcoregtk-4.1-0
+  libjavascriptcoregtk-4.1-dev libkadm5clnt-mit12 libkadm5srv-mit12
+  libkdb5-10t64 libkrb5-dev liblcms2-dev libmount-dev libmp3lame0
+  libmpg123-0t64 libnghttp2-dev libopengl-dev libopengl0 libopus0
+  liborc-0.4-0t64 libpango1.0-dev libpangoxft-1.0-0 libpixman-1-dev libpng-dev
+  libproxy1v5 libpsl-dev libpulse0 libraw1394-11 librsvg2-common librsvg2-dev
+  libseccomp-dev libsecret-1-0 libsecret-common libselinux-dev libsepol-dev
+  libshout3 libsm-dev libsndfile1 libsoup-3.0-0 libsoup-3.0-common
+  libsoup-3.0-dev libspeex1 libstd-rust-1.93 libstd-rust-1.93-dev
+  libsysprof-capture-4-dev libsystemd-dev libtag2 libthai-dev libtheora1
+  libtheoradec2 libtheoraenc2 libtwolame0 libv4l-0t64 libv4lconvert0t64
+  libvisual-0.4-0 libvorbisenc2 libvpx12 libwavpack1 libwayland-bin
+  libwayland-dev libwayland-server0 libwebkit2gtk-4.1-0 libwebkit2gtk-4.1-dev
+  libx11-dev libxau-dev libxcb-render0-dev libxcb-shm0-dev libxcb1-dev
+  libxcomposite-dev libxcursor-dev libxdamage-dev libxdmcp-dev libxdo-dev
+  libxdo3 libxext-dev libxfixes-dev libxft-dev libxi-dev libxinerama-dev
+  libxkbcommon-dev libxrandr-dev libxrender-dev libxres-dev libxtst-dev
+  native-architecture pango1.0-tools rustc rustc-1.93 user-session-migration
+  uuid-dev wayland-protocols x11proto-dev xdg-dbus-proxy xorg-sgml-doctools
+  xtrans-dev
+The following packages will be upgraded:
+  bsdextrautils bsdutils eject fdisk krb5-locales libblkid1 libdrm-amdgpu1
+  libdrm-common libdrm-intel1 libdrm2 libfdisk1 libgbm1 libgl1-mesa-dri
+  libglx-mesa0 libgssapi-krb5-2 libk5crypto3 libkrb5-3 libkrb5support0
+  liblastlog2-2 libmount1 libnghttp2-14 libsmartcols1 libuuid1 libxi6
+  libxrender1 login mesa-libgallium mount util-linux util-linux-extra
+  uuid-runtime
+31 upgraded, 179 newly installed, 0 to remove and 48 not upgraded.
+1 not fully installed or removed.
+Need to get 163 MB of archives.
+After this operation, 602 MB of additional disk space will be used.
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Get:2 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 build-essential amd64 12.12ubuntu2.26.04.2 [5172 B]
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libstd-rust-1.93 amd64 1.93.1+dfsg-0ubuntu6 [22.5 MB]
+Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libstd-rust-1.93-dev amd64 1.93.1+dfsg-0ubuntu6 [46.3 MB]
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 rustc-1.93 amd64 1.93.1+dfsg-0ubuntu6 [6103 kB]
+Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 rustc amd64 1.93.1ubuntu1 [3826 B]
+Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libk5crypto3 amd64 1.22.1-2ubuntu4.3 [83.2 kB]
+Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgssapi-krb5-2 amd64 1.22.1-2ubuntu4.3 [148 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libkrb5support0 amd64 1.22.1-2ubuntu4.3 [34.9 kB]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libkrb5-3 amd64 1.22.1-2ubuntu4.3 [362 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgit2-1.9 amd64 1.9.1+ds-1ubuntu1.3 [589 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 cargo-1.93 amd64 1.93.1+dfsg-0ubuntu6 [7689 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 cargo amd64 1.93.1ubuntu1 [2260 B]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libjavascriptcoregtk-4.1-0 amd64 2.52.6-0ubuntu0.26.04.2 [8126 kB]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libcdparanoia0 amd64 3.10.2+debian-14ubuntu2 [48.7 kB]
+Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-common all 2.4.134-3~ubuntu0.26.04.1 [8438 B]
+Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm2 amd64 2.4.134-3~ubuntu0.26.04.1 [41.1 kB]
+Get:18 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 liborc-0.4-0t64 amd64 1:0.4.42-2 [285 kB]
+Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgstreamer-plugins-base1.0-0 amd64 1.28.2-1ubuntu0.3 [926 kB]
+Get:20 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libopus0 amd64 1.6.1-1 [3557 kB]
+Get:21 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libtheoradec2 amd64 1.2.0+dfsg-6 [56.5 kB]
+Get:22 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libtheoraenc2 amd64 1.2.0+dfsg-6 [108 kB]
+Get:23 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libvisual-0.4-0 amd64 0.4.2-4 [118 kB]
+Get:24 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libvorbisenc2 amd64 1.3.7-3build2 [79.9 kB]
+Get:25 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gstreamer1.0-plugins-base amd64 1.28.2-1ubuntu0.3 [753 kB]
+Get:26 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libaa1 amd64 1.4p5-51.1build1 [50.7 kB]
+Get:27 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libraw1394-11 amd64 2.1.2-2build4 [26.3 kB]
+Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libavc1394-0 amd64 0.5.4-5build4 [15.9 kB]
+Get:29 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libcaca0 amd64 0.99.beta20-6ubuntu2.1 [205 kB]
+Get:30 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libdv4t64 amd64 1.0.0-17.1build2 [64.5 kB]
+Get:31 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libflac14 amd64 1.5.0+ds-5 [172 kB]
+Get:32 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libiec61883-0 amd64 1.2.0-8 [26.0 kB]
+Get:33 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libmpg123-0t64 amd64 1.33.3-2 [180 kB]
+Get:34 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libmp3lame0 amd64 3.101~svn6525+dfsg-2ubuntu0.1 [123 kB]
+Get:35 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libasyncns0 amd64 0.8-7 [12.5 kB]
+Get:36 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsndfile1 amd64 1.2.2-4ubuntu0.26.04.1 [227 kB]
+Get:37 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpulse0 amd64 1:17.0+dfsg1-2ubuntu4 [295 kB]
+Get:38 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libspeex1 amd64 1.2.1-3ubuntu0.26.04.1 [64.1 kB]
+Get:39 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libtheora1 amd64 1.2.0+dfsg-6 [142 kB]
+Get:40 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libshout3 amd64 2.4.6-1build3 [51.2 kB]
+Get:41 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libtag2 amd64 2.2.1-3 [427 kB]
+Get:42 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libtwolame0 amd64 0.4.0-2build4 [53.3 kB]
+Get:43 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libv4lconvert0t64 amd64 1.32.0-2ubuntu1 [90.8 kB]
+Get:44 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libv4l-0t64 amd64 1.32.0-2ubuntu1 [159 kB]
+Get:45 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libvpx12 amd64 1.16.0-3 [1257 kB]
+Get:46 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwavpack1 amd64 5.9.0-1 [94.2 kB]
+Get:47 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libproxy1v5 amd64 0.5.12-1 [28.3 kB]
+Get:48 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 glib-networking-common all 2.80.1-1build2 [6834 B]
+Get:49 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 glib-networking-services amd64 2.80.1-1build2 [13.1 kB]
+Get:50 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 user-session-migration amd64 0.5.1 [10.7 kB]
+Get:51 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gsettings-desktop-schemas all 50.0-1ubuntu2 [37.8 kB]
+Get:52 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 glib-networking amd64 2.80.1-1build2 [65.1 kB]
+Get:53 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsoup-3.0-common all 3.6.6-1ubuntu0.3 [9690 B]
+Get:54 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libnghttp2-14 amd64 1.68.0-2ubuntu0.3 [72.2 kB]
+Get:55 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsoup-3.0-0 amd64 3.6.6-1ubuntu0.3 [295 kB]
+Get:56 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gstreamer1.0-plugins-good amd64 1.28.2-2ubuntu0.6 [2322 kB]
+Get:57 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libgles2 amd64 1.7.0-3 [17.5 kB]
+Get:58 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xdg-dbus-proxy amd64 0.1.7-1 [26.1 kB]
+Get:59 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgl1-mesa-dri amd64 26.2.4-1ubuntu1~26.04.1 [31.5 kB]
+Get:60 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libglx-mesa0 amd64 26.2.4-1ubuntu1~26.04.1 [127 kB]
+Get:61 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-amdgpu1 amd64 2.4.134-3~ubuntu0.26.04.1 [23.6 kB]
+Get:62 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-intel1 amd64 2.4.134-3~ubuntu0.26.04.1 [67.5 kB]
+Get:63 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgbm1 amd64 26.2.4-1ubuntu1~26.04.1 [50.4 kB]
+Get:64 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 mesa-libgallium amd64 26.2.4-1ubuntu1~26.04.1 [12.4 MB]
+Get:65 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libegl-mesa0 amd64 26.2.4-1ubuntu1~26.04.1 [135 kB]
+Get:66 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libegl1 amd64 1.7.0-3 [29.8 kB]
+Get:67 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgstreamer-gl1.0-0 amd64 1.28.2-1ubuntu0.3 [231 kB]
+Get:68 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libharfbuzz-icu0 amd64 12.3.2-2 [11.8 kB]
+Get:69 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libhyphen0 amd64 2.8.8-7build4 [26.7 kB]
+Get:70 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libsecret-common all 0.21.7-2build1 [5608 B]
+Get:71 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libsecret-1-0 amd64 0.21.7-2build1 [119 kB]
+Get:72 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-server0 amd64 1.24.0-2 [36.0 kB]
+Get:73 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libwebkit2gtk-4.1-0 amd64 2.52.6-0ubuntu0.26.04.2 [25.7 MB]
+Get:74 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-atk-1.0 amd64 2.60.4-0ubuntu0.1 [23.2 kB]
+Get:75 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-glib-2.0-dev amd64 2.88.0-1ubuntu0.1 [867 kB]
+Get:76 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 native-architecture all 0.2.6build1 [2256 B]
+Get:77 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 girepository-tools amd64 2.88.0-1ubuntu0.1 [111 kB]
+Get:78 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 bsdextrautils amd64 2.41.3-3ubuntu2.4 [86.9 kB]
+Get:79 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 util-linux-extra amd64 2.41.3-3ubuntu2.4 [348 kB]
+Get:80 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 liblastlog2-2 amd64 2.41.3-3ubuntu2.4 [27.7 kB]
+Get:81 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 eject amd64 2.41.3-3ubuntu2.4 [40.6 kB]
+Get:82 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 fdisk amd64 2.41.3-3ubuntu2.4 [140 kB]
+Get:83 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libblkid1 amd64 2.41.3-3ubuntu2.4 [127 kB]
+Get:84 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libmount1 amd64 2.41.3-3ubuntu2.4 [160 kB]
+Get:85 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsmartcols1 amd64 2.41.3-3ubuntu2.4 [85.4 kB]
+Get:86 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libuuid1 amd64 2.41.3-3ubuntu2.4 [36.9 kB]
+Get:87 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 util-linux amd64 2.41.3-3ubuntu2.4 [1073 kB]
+Get:88 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 uuid-runtime amd64 2.41.3-3ubuntu2.4 [48.9 kB]
+Get:89 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libfdisk1 amd64 2.41.3-3ubuntu2.4 [164 kB]
+Get:90 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 mount amd64 2.41.3-3ubuntu2.4 [136 kB]
+Get:91 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 uuid-dev amd64 2.41.3-3ubuntu2.4 [49.3 kB]
+Get:92 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libblkid-dev amd64 2.41.3-3ubuntu2.4 [227 kB]
+Get:93 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libsepol-dev amd64 3.9-2 [410 kB]
+Get:94 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libselinux-dev amd64 3.9-4build1 [177 kB]
+Get:95 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libmount-dev amd64 2.41.3-3ubuntu2.4 [29.5 kB]
+Get:96 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libsysprof-capture-4-dev amd64 50.0-1 [52.1 kB]
+Get:97 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgio-2.0-dev amd64 2.88.0-1ubuntu0.1 [1830 kB]
+Get:98 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgio-2.0-dev-bin amd64 2.88.0-1ubuntu0.1 [130 kB]
+Get:99 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libglib2.0-dev-bin amd64 2.88.0-1ubuntu0.1 [18.1 kB]
+Get:100 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libglib2.0-dev amd64 2.88.0-1ubuntu0.1 [18.8 kB]
+Get:101 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libatk1.0-dev amd64 2.60.4-0ubuntu0.1 [100 kB]
+Get:102 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-freedesktop amd64 1.86.0-6build1 [66.0 kB]
+Get:103 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-atspi-2.0 amd64 2.60.4-0ubuntu0.1 [22.6 kB]
+Get:104 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-freedesktop-dev amd64 1.86.0-6build1 [37.0 kB]
+Get:105 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsystemd-dev amd64 259.9-0ubuntu0.1 [1370 kB]
+Get:106 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libdbus-1-dev amd64 1.16.2-2ubuntu4 [190 kB]
+Get:107 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xorg-sgml-doctools all 1:1.11-1.1build1 [10.3 kB]
+Get:108 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 x11proto-dev all 2025.1-1 [608 kB]
+Get:109 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxau-dev amd64 1:1.0.11-1build2 [9780 B]
+Get:110 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxdmcp-dev amd64 1:1.1.5-2 [25.7 kB]
+Get:111 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xtrans-dev all 1.6.0-1build1 [66.2 kB]
+Get:112 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb1-dev amd64 1.17.0-2ubuntu1 [86.4 kB]
+Get:113 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libx11-dev amd64 2:1.8.13-1ubuntu0.1 [743 kB]
+Get:114 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxext-dev amd64 2:1.3.4-1build3 [84.0 kB]
+Get:115 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libxi6 amd64 2:1.8.2-2ubuntu0.26.04.1 [34.2 kB]
+Get:116 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxfixes-dev amd64 1:6.0.0-2build2 [12.5 kB]
+Get:117 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libxi-dev amd64 2:1.8.2-2ubuntu0.26.04.1 [196 kB]
+Get:118 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libxtst-dev amd64 2:1.2.5-1ubuntu0.1 [16.1 kB]
+Get:119 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxres-dev amd64 2:1.2.1-1build2 [8600 B]
+Get:120 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libatspi2.0-dev amd64 2.60.4-0ubuntu0.1 [80.2 kB]
+Get:121 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libatk-bridge2.0-dev amd64 2.60.4-0ubuntu0.1 [4426 B]
+Get:122 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libcairo-script-interpreter2 amd64 1.18.4-3 [61.4 kB]
+Get:123 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libbrotli-dev amd64 1.2.0-3ubuntu0.1 [371 kB]
+Get:124 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libbz2-dev amd64 1.0.8-6ubuntu0.1 [37.2 kB]
+Get:125 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libpng-dev amd64 1.6.57-1ubuntu0.1 [276 kB]
+Get:126 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libfreetype-dev amd64 2.14.2+dfsg-1ubuntu0.2 [591 kB]
+Get:127 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libfontconfig-dev amd64 2.17.1-3ubuntu1 [167 kB]
+Get:128 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpixman-1-dev amd64 0.46.4-1 [11.2 kB]
+Get:129 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libice-dev amd64 2:1.1.1-1build1 [53.7 kB]
+Get:130 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libsm-dev amd64 2:1.2.6-1build1 [18.8 kB]
+Get:131 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb-render0-dev amd64 1.17.0-2ubuntu1 [19.3 kB]
+Get:132 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb-shm0-dev amd64 1.17.0-2ubuntu1 [8242 B]
+Get:133 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libxrender1 amd64 1:0.9.12-1ubuntu0.26.04.1 [19.7 kB]
+Get:134 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libxrender-dev amd64 1:0.9.12-1ubuntu0.26.04.1 [29.7 kB]
+Get:135 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libcairo2-dev amd64 1.18.4-3 [41.2 kB]
+Get:136 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libglx-dev amd64 1.7.0-3 [14.1 kB]
+Get:137 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libgl-dev amd64 1.7.0-3 [103 kB]
+Get:138 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libegl-dev amd64 1.7.0-3 [18.2 kB]
+Get:139 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libglvnd-core-dev amd64 1.7.0-3 [13.7 kB]
+Get:140 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libgles1 amd64 1.7.0-3 [11.5 kB]
+Get:141 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libgles-dev amd64 1.7.0-3 [50.6 kB]
+Get:142 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libopengl0 amd64 1.7.0-3 [32.8 kB]
+Get:143 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libopengl-dev amd64 1.7.0-3 [3408 B]
+Get:144 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libglvnd-dev amd64 1.7.0-3 [3156 B]
+Get:145 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libegl1-mesa-dev amd64 26.2.4-1ubuntu1~26.04.1 [21.1 kB]
+Get:146 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libepoxy-dev amd64 1.5.10-2build1 [131 kB]
+Get:147 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libfribidi-dev amd64 1.0.16-5 [64.6 kB]
+Get:148 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-gdkpixbuf-2.0 amd64 2.44.5+dfsg-4ubuntu1 [9326 B]
+Get:149 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libgdk-pixbuf2.0-bin amd64 2.44.5+dfsg-4ubuntu1 [11.2 kB]
+Get:150 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 liblcms2-dev amd64 2.17-1ubuntu0.2 [2231 kB]
+Get:151 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libseccomp-dev amd64 2.6.0-2ubuntu5 [99.7 kB]
+Get:152 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-gly-2 amd64 2.1.5+ds-0ubuntu0.2 [12.5 kB]
+Get:153 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libglycin-2-dev amd64 2.1.5+ds-0ubuntu0.2 [22.2 kB]
+Get:154 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libgdk-pixbuf-2.0-dev amd64 2.44.5+dfsg-4ubuntu1 [48.0 kB]
+Get:155 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libharfbuzz-gobject0 amd64 12.3.2-2 [33.3 kB]
+Get:156 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-harfbuzz-0.0 amd64 12.3.2-2 [44.6 kB]
+Get:157 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libharfbuzz-subset0 amd64 12.3.2-2 [497 kB]
+Get:158 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libharfbuzz-cairo0 amd64 12.3.2-2 [25.6 kB]
+Get:159 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgraphite2-dev amd64 1.3.14-11ubuntu1.1 [14.7 kB]
+Get:160 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libharfbuzz-dev amd64 12.3.2-2 [147 kB]
+Get:161 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpangoxft-1.0-0 amd64 1.57.0-1 [20.6 kB]
+Get:162 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libdatrie-dev amd64 0.2.14-1 [20.0 kB]
+Get:163 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libthai-dev amd64 0.1.30-1 [26.6 kB]
+Get:164 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxft-dev amd64 2.3.6-1build2 [65.2 kB]
+Get:165 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 pango1.0-tools amd64 1.57.0-1 [38.7 kB]
+Get:166 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-pango-1.0 amd64 1.57.0-1 [34.9 kB]
+Get:167 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpango1.0-dev amd64 1.57.0-1 [149 kB]
+Get:168 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-bin amd64 1.24.0-2 [22.0 kB]
+Get:169 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-dev amd64 1.24.0-2 [75.8 kB]
+Get:170 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcomposite-dev amd64 1:0.4.6-1build1 [9540 B]
+Get:171 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcursor-dev amd64 1:1.2.3-1build1 [33.3 kB]
+Get:172 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxdamage-dev amd64 1:1.1.7-1 [5464 B]
+Get:173 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxinerama-dev amd64 2:1.1.4-3build2 [8036 B]
+Get:174 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxkbcommon-dev amd64 1.13.1-1 [63.9 kB]
+Get:175 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxrandr-dev amd64 2:1.5.4-1build1 [26.6 kB]
+Get:176 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 wayland-protocols all 1.47-1 [131 kB]
+Get:177 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-gtk-3.0 amd64 3.24.52-0ubuntu1 [241 kB]
+Get:178 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libgtk-3-dev amd64 3.24.52-0ubuntu1 [1093 kB]
+Get:179 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 comerr-dev amd64 2.1-1.47.2-3ubuntu4 [44.6 kB]
+Get:180 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgssrpc4t64 amd64 1.22.1-2ubuntu4.3 [58.6 kB]
+Get:181 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libkadm5clnt-mit12 amd64 1.22.1-2ubuntu4.3 [40.1 kB]
+Get:182 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libkdb5-10t64 amd64 1.22.1-2ubuntu4.3 [42.2 kB]
+Get:183 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libkadm5srv-mit12 amd64 1.22.1-2ubuntu4.3 [55.6 kB]
+Get:184 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 krb5-multidev amd64 1.22.1-2ubuntu4.3 [126 kB]
+Get:185 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libkrb5-dev amd64 1.22.1-2ubuntu4.3 [11.9 kB]
+Get:186 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libnghttp2-dev amd64 1.68.0-2ubuntu0.3 [115 kB]
+Get:187 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpsl-dev amd64 0.21.2-1.1build2 [78.7 kB]
+Get:188 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-soup-3.0 amd64 3.6.6-1ubuntu0.3 [22.6 kB]
+Get:189 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsoup-3.0-dev amd64 3.6.6-1ubuntu0.3 [105 kB]
+Get:190 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-javascriptcoregtk-4.1 amd64 2.52.6-0ubuntu0.26.04.2 [39.0 kB]
+Get:191 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libjavascriptcoregtk-4.1-dev amd64 2.52.6-0ubuntu0.26.04.2 [70.2 kB]
+Get:192 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-webkit2-4.1 amd64 2.52.6-0ubuntu0.26.04.2 [105 kB]
+Get:193 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libwebkit2gtk-4.1-dev amd64 2.52.6-0ubuntu0.26.04.2 [290 kB]
+Get:194 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libayatana-ido3-0.4-0 amd64 0.10.4-1build1 [57.8 kB]
+Get:195 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-ayatanaido3-0.4 amd64 0.10.4-1build1 [6406 B]
+Get:196 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libayatana-ido3-dev amd64 0.10.4-1build1 [14.3 kB]
+Get:197 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libayatana-indicator3-7 amd64 0.9.4-2 [32.1 kB]
+Get:198 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libayatana-indicator3-dev amd64 0.9.4-2 [6962 B]
+Get:199 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-dbusmenu-glib-0.4 amd64 18.10.20180917~bzr492+repack1-4build1 [7062 B]
+Get:200 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libdbusmenu-glib-dev amd64 18.10.20180917~bzr492+repack1-4build1 [70.4 kB]
+Get:201 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libayatana-appindicator3-1 amd64 0.5.94-1build1 [24.9 kB]
+Get:202 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-ayatanaappindicator3-0.1 amd64 0.5.94-1build1 [5878 B]
+Get:203 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libayatana-appindicator3-dev amd64 0.5.94-1build1 [15.3 kB]
+Get:204 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-rsvg-2.0 amd64 2.61.3+dfsg-3ubuntu0.1 [11.1 kB]
+Get:205 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 librsvg2-common amd64 2.61.3+dfsg-3ubuntu0.1 [153 kB]
+Get:206 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 librsvg2-dev amd64 2.61.3+dfsg-3ubuntu0.1 [34.2 kB]
+Get:207 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libxdo3 amd64 1:3.20160805.1-5.1build1 [22.6 kB]
+Get:208 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libxdo-dev amd64 1:3.20160805.1-5.1build1 [64.9 kB]
+Get:209 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 login amd64 1:4.16.0-2+really2.41.3-3ubuntu2.4 [86.1 kB]
+Get:210 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 bsdutils amd64 1:2.41.3-3ubuntu2.4 [81.3 kB]
+Get:211 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 krb5-locales all 1.22.1-2ubuntu4.3 [14.9 kB]
+Fetched 163 MB in 25s (6484 kB/s)
+Selecting previously unselected package build-essential.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221174 files and directories currently installed.)
+Preparing to unpack .../00-build-essential_12.12ubuntu2.26.04.2_amd64v3.deb ...
+Unpacking build-essential (12.12ubuntu2.26.04.2) ...
+Selecting previously unselected package libstd-rust-1.93:amd64.
+Preparing to unpack .../01-libstd-rust-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking libstd-rust-1.93:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package libstd-rust-1.93-dev:amd64.
+Preparing to unpack .../02-libstd-rust-1.93-dev_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking libstd-rust-1.93-dev:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package rustc-1.93.
+Preparing to unpack .../03-rustc-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking rustc-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package rustc.
+Preparing to unpack .../04-rustc_1.93.1ubuntu1_amd64v3.deb ...
+Unpacking rustc (1.93.1ubuntu1) ...
+Preparing to unpack .../05-libk5crypto3_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libk5crypto3:amd64 (1.22.1-2ubuntu4.3) over (1.22.1-2ubuntu4.1) ...
+Preparing to unpack .../06-libgssapi-krb5-2_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.22.1-2ubuntu4.3) over (1.22.1-2ubuntu4.1) ...
+Preparing to unpack .../07-libkrb5support0_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libkrb5support0:amd64 (1.22.1-2ubuntu4.3) over (1.22.1-2ubuntu4.1) ...
+Preparing to unpack .../08-libkrb5-3_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libkrb5-3:amd64 (1.22.1-2ubuntu4.3) over (1.22.1-2ubuntu4.1) ...
+Selecting previously unselected package libgit2-1.9:amd64.
+Preparing to unpack .../09-libgit2-1.9_1.9.1+ds-1ubuntu1.3_amd64v3.deb ...
+Unpacking libgit2-1.9:amd64 (1.9.1+ds-1ubuntu1.3) ...
+Selecting previously unselected package cargo-1.93.
+Preparing to unpack .../10-cargo-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking cargo-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package cargo.
+Preparing to unpack .../11-cargo_1.93.1ubuntu1_amd64v3.deb ...
+Unpacking cargo (1.93.1ubuntu1) ...
+Selecting previously unselected package libjavascriptcoregtk-4.1-0:amd64.
+Preparing to unpack .../12-libjavascriptcoregtk-4.1-0_2.52.6-0ubuntu0.26.04.2_amd64v3.deb ...
+Unpacking libjavascriptcoregtk-4.1-0:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Selecting previously unselected package libcdparanoia0:amd64.
+Preparing to unpack .../13-libcdparanoia0_3.10.2+debian-14ubuntu2_amd64v3.deb ...
+Unpacking libcdparanoia0:amd64 (3.10.2+debian-14ubuntu2) ...
+Preparing to unpack .../14-libdrm-common_2.4.134-3~ubuntu0.26.04.1_all.deb ...
+Unpacking libdrm-common (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
+Preparing to unpack .../15-libdrm2_2.4.134-3~ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libdrm2:amd64 (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
+Selecting previously unselected package liborc-0.4-0t64:amd64.
+Preparing to unpack .../16-liborc-0.4-0t64_1%3a0.4.42-2_amd64v3.deb ...
+Unpacking liborc-0.4-0t64:amd64 (1:0.4.42-2) ...
+Selecting previously unselected package libgstreamer-plugins-base1.0-0:amd64.
+Preparing to unpack .../17-libgstreamer-plugins-base1.0-0_1.28.2-1ubuntu0.3_amd64v3.deb ...
+Unpacking libgstreamer-plugins-base1.0-0:amd64 (1.28.2-1ubuntu0.3) ...
+Selecting previously unselected package libopus0:amd64.
+Preparing to unpack .../18-libopus0_1.6.1-1_amd64v3.deb ...
+Unpacking libopus0:amd64 (1.6.1-1) ...
+Selecting previously unselected package libtheoradec2:amd64.
+Preparing to unpack .../19-libtheoradec2_1.2.0+dfsg-6_amd64v3.deb ...
+Unpacking libtheoradec2:amd64 (1.2.0+dfsg-6) ...
+Selecting previously unselected package libtheoraenc2:amd64.
+Preparing to unpack .../20-libtheoraenc2_1.2.0+dfsg-6_amd64v3.deb ...
+Unpacking libtheoraenc2:amd64 (1.2.0+dfsg-6) ...
+Selecting previously unselected package libvisual-0.4-0:amd64.
+Preparing to unpack .../21-libvisual-0.4-0_0.4.2-4_amd64v3.deb ...
+Unpacking libvisual-0.4-0:amd64 (0.4.2-4) ...
+Selecting previously unselected package libvorbisenc2:amd64.
+Preparing to unpack .../22-libvorbisenc2_1.3.7-3build2_amd64v3.deb ...
+Unpacking libvorbisenc2:amd64 (1.3.7-3build2) ...
+Selecting previously unselected package gstreamer1.0-plugins-base:amd64.
+Preparing to unpack .../23-gstreamer1.0-plugins-base_1.28.2-1ubuntu0.3_amd64v3.deb ...
+Unpacking gstreamer1.0-plugins-base:amd64 (1.28.2-1ubuntu0.3) ...
+Selecting previously unselected package libaa1:amd64.
+Preparing to unpack .../24-libaa1_1.4p5-51.1build1_amd64v3.deb ...
+Unpacking libaa1:amd64 (1.4p5-51.1build1) ...
+Selecting previously unselected package libraw1394-11:amd64.
+Preparing to unpack .../25-libraw1394-11_2.1.2-2build4_amd64v3.deb ...
+Unpacking libraw1394-11:amd64 (2.1.2-2build4) ...
+Selecting previously unselected package libavc1394-0:amd64.
+Preparing to unpack .../26-libavc1394-0_0.5.4-5build4_amd64v3.deb ...
+Unpacking libavc1394-0:amd64 (0.5.4-5build4) ...
+Selecting previously unselected package libcaca0:amd64.
+Preparing to unpack .../27-libcaca0_0.99.beta20-6ubuntu2.1_amd64v3.deb ...
+Unpacking libcaca0:amd64 (0.99.beta20-6ubuntu2.1) ...
+Selecting previously unselected package libdv4t64:amd64.
+Preparing to unpack .../28-libdv4t64_1.0.0-17.1build2_amd64v3.deb ...
+Unpacking libdv4t64:amd64 (1.0.0-17.1build2) ...
+Selecting previously unselected package libflac14:amd64.
+Preparing to unpack .../29-libflac14_1.5.0+ds-5_amd64v3.deb ...
+Unpacking libflac14:amd64 (1.5.0+ds-5) ...
+Selecting previously unselected package libiec61883-0:amd64.
+Preparing to unpack .../30-libiec61883-0_1.2.0-8_amd64v3.deb ...
+Unpacking libiec61883-0:amd64 (1.2.0-8) ...
+Selecting previously unselected package libmpg123-0t64:amd64.
+Preparing to unpack .../31-libmpg123-0t64_1.33.3-2_amd64v3.deb ...
+Unpacking libmpg123-0t64:amd64 (1.33.3-2) ...
+Selecting previously unselected package libmp3lame0:amd64.
+Preparing to unpack .../32-libmp3lame0_3.101~svn6525+dfsg-2ubuntu0.1_amd64v3.deb ...
+Unpacking libmp3lame0:amd64 (3.101~svn6525+dfsg-2ubuntu0.1) ...
+Selecting previously unselected package libasyncns0:amd64.
+Preparing to unpack .../33-libasyncns0_0.8-7_amd64v3.deb ...
+Unpacking libasyncns0:amd64 (0.8-7) ...
+Selecting previously unselected package libsndfile1:amd64.
+Preparing to unpack .../34-libsndfile1_1.2.2-4ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.1) ...
+Selecting previously unselected package libpulse0:amd64.
+Preparing to unpack .../35-libpulse0_1%3a17.0+dfsg1-2ubuntu4_amd64v3.deb ...
+Unpacking libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
+Selecting previously unselected package libspeex1:amd64.
+Preparing to unpack .../36-libspeex1_1.2.1-3ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libspeex1:amd64 (1.2.1-3ubuntu0.26.04.1) ...
+Selecting previously unselected package libtheora1:amd64.
+Preparing to unpack .../37-libtheora1_1.2.0+dfsg-6_amd64v3.deb ...
+Unpacking libtheora1:amd64 (1.2.0+dfsg-6) ...
+Selecting previously unselected package libshout3:amd64.
+Preparing to unpack .../38-libshout3_2.4.6-1build3_amd64v3.deb ...
+Unpacking libshout3:amd64 (2.4.6-1build3) ...
+Selecting previously unselected package libtag2:amd64.
+Preparing to unpack .../39-libtag2_2.2.1-3_amd64v3.deb ...
+Unpacking libtag2:amd64 (2.2.1-3) ...
+Selecting previously unselected package libtwolame0:amd64.
+Preparing to unpack .../40-libtwolame0_0.4.0-2build4_amd64v3.deb ...
+Unpacking libtwolame0:amd64 (0.4.0-2build4) ...
+Selecting previously unselected package libv4lconvert0t64:amd64.
+Preparing to unpack .../41-libv4lconvert0t64_1.32.0-2ubuntu1_amd64v3.deb ...
+Unpacking libv4lconvert0t64:amd64 (1.32.0-2ubuntu1) ...
+Selecting previously unselected package libv4l-0t64:amd64.
+Preparing to unpack .../42-libv4l-0t64_1.32.0-2ubuntu1_amd64v3.deb ...
+Unpacking libv4l-0t64:amd64 (1.32.0-2ubuntu1) ...
+Selecting previously unselected package libvpx12:amd64.
+Preparing to unpack .../43-libvpx12_1.16.0-3_amd64v3.deb ...
+Unpacking libvpx12:amd64 (1.16.0-3) ...
+Selecting previously unselected package libwavpack1:amd64.
+Preparing to unpack .../44-libwavpack1_5.9.0-1_amd64v3.deb ...
+Unpacking libwavpack1:amd64 (5.9.0-1) ...
+Selecting previously unselected package libproxy1v5:amd64.
+Preparing to unpack .../45-libproxy1v5_0.5.12-1_amd64v3.deb ...
+Unpacking libproxy1v5:amd64 (0.5.12-1) ...
+Selecting previously unselected package glib-networking-common.
+Preparing to unpack .../46-glib-networking-common_2.80.1-1build2_all.deb ...
+Unpacking glib-networking-common (2.80.1-1build2) ...
+Selecting previously unselected package glib-networking-services.
+Preparing to unpack .../47-glib-networking-services_2.80.1-1build2_amd64v3.deb ...
+Unpacking glib-networking-services (2.80.1-1build2) ...
+Selecting previously unselected package user-session-migration.
+Preparing to unpack .../48-user-session-migration_0.5.1_amd64v3.deb ...
+Unpacking user-session-migration (0.5.1) ...
+Selecting previously unselected package gsettings-desktop-schemas.
+Preparing to unpack .../49-gsettings-desktop-schemas_50.0-1ubuntu2_all.deb ...
+Unpacking gsettings-desktop-schemas (50.0-1ubuntu2) ...
+Selecting previously unselected package glib-networking:amd64.
+Preparing to unpack .../50-glib-networking_2.80.1-1build2_amd64v3.deb ...
+Unpacking glib-networking:amd64 (2.80.1-1build2) ...
+Selecting previously unselected package libsoup-3.0-common.
+Preparing to unpack .../51-libsoup-3.0-common_3.6.6-1ubuntu0.3_all.deb ...
+Unpacking libsoup-3.0-common (3.6.6-1ubuntu0.3) ...
+Preparing to unpack .../52-libnghttp2-14_1.68.0-2ubuntu0.3_amd64v3.deb ...
+Unpacking libnghttp2-14:amd64 (1.68.0-2ubuntu0.3) over (1.68.0-2ubuntu0.2) ...
+Selecting previously unselected package libsoup-3.0-0:amd64.
+Preparing to unpack .../53-libsoup-3.0-0_3.6.6-1ubuntu0.3_amd64v3.deb ...
+Unpacking libsoup-3.0-0:amd64 (3.6.6-1ubuntu0.3) ...
+Selecting previously unselected package gstreamer1.0-plugins-good:amd64.
+Preparing to unpack .../54-gstreamer1.0-plugins-good_1.28.2-2ubuntu0.6_amd64v3.deb ...
+Unpacking gstreamer1.0-plugins-good:amd64 (1.28.2-2ubuntu0.6) ...
+Selecting previously unselected package libgles2:amd64.
+Preparing to unpack .../55-libgles2_1.7.0-3_amd64v3.deb ...
+Unpacking libgles2:amd64 (1.7.0-3) ...
+Selecting previously unselected package xdg-dbus-proxy.
+Preparing to unpack .../56-xdg-dbus-proxy_0.1.7-1_amd64v3.deb ...
+Unpacking xdg-dbus-proxy (0.1.7-1) ...
+Preparing to unpack .../57-libgl1-mesa-dri_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+Unpacking libgl1-mesa-dri:amd64 (26.2.4-1ubuntu1~26.04.1) over (26.0.8-1ubuntu0.3) ...
+Preparing to unpack .../58-libglx-mesa0_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+Unpacking libglx-mesa0:amd64 (26.2.4-1ubuntu1~26.04.1) over (26.0.8-1ubuntu0.3) ...
+Preparing to unpack .../59-libdrm-amdgpu1_2.4.134-3~ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libdrm-amdgpu1:amd64 (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
+Preparing to unpack .../60-libdrm-intel1_2.4.134-3~ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libdrm-intel1:amd64 (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
+Preparing to unpack .../61-libgbm1_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+Unpacking libgbm1:amd64 (26.2.4-1ubuntu1~26.04.1) over (26.0.8-1ubuntu0.3) ...
+Preparing to unpack .../62-mesa-libgallium_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+Unpacking mesa-libgallium:amd64 (26.2.4-1ubuntu1~26.04.1) over (26.0.8-1ubuntu0.3) ...
+Selecting previously unselected package libegl-mesa0:amd64.
+Preparing to unpack .../63-libegl-mesa0_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+Unpacking libegl-mesa0:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+Selecting previously unselected package libegl1:amd64.
+Preparing to unpack .../64-libegl1_1.7.0-3_amd64v3.deb ...
+Unpacking libegl1:amd64 (1.7.0-3) ...
+Selecting previously unselected package libgstreamer-gl1.0-0:amd64.
+Preparing to unpack .../65-libgstreamer-gl1.0-0_1.28.2-1ubuntu0.3_amd64v3.deb ...
+Unpacking libgstreamer-gl1.0-0:amd64 (1.28.2-1ubuntu0.3) ...
+Selecting previously unselected package libharfbuzz-icu0:amd64.
+Preparing to unpack .../66-libharfbuzz-icu0_12.3.2-2_amd64v3.deb ...
+Unpacking libharfbuzz-icu0:amd64 (12.3.2-2) ...
+Selecting previously unselected package libhyphen0:amd64.
+Preparing to unpack .../67-libhyphen0_2.8.8-7build4_amd64v3.deb ...
+Unpacking libhyphen0:amd64 (2.8.8-7build4) ...
+Selecting previously unselected package libsecret-common.
+Preparing to unpack .../68-libsecret-common_0.21.7-2build1_all.deb ...
+Unpacking libsecret-common (0.21.7-2build1) ...
+Selecting previously unselected package libsecret-1-0:amd64.
+Preparing to unpack .../69-libsecret-1-0_0.21.7-2build1_amd64v3.deb ...
+Unpacking libsecret-1-0:amd64 (0.21.7-2build1) ...
+Selecting previously unselected package libwayland-server0:amd64.
+Preparing to unpack .../70-libwayland-server0_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-server0:amd64 (1.24.0-2) ...
+Selecting previously unselected package libwebkit2gtk-4.1-0:amd64.
+Preparing to unpack .../71-libwebkit2gtk-4.1-0_2.52.6-0ubuntu0.26.04.2_amd64v3.deb ...
+Unpacking libwebkit2gtk-4.1-0:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Selecting previously unselected package gir1.2-atk-1.0:amd64.
+Preparing to unpack .../72-gir1.2-atk-1.0_2.60.4-0ubuntu0.1_amd64v3.deb ...
+Unpacking gir1.2-atk-1.0:amd64 (2.60.4-0ubuntu0.1) ...
+Selecting previously unselected package gir1.2-glib-2.0-dev:amd64.
+Preparing to unpack .../73-gir1.2-glib-2.0-dev_2.88.0-1ubuntu0.1_amd64v3.deb ...
+Unpacking gir1.2-glib-2.0-dev:amd64 (2.88.0-1ubuntu0.1) ...
+Selecting previously unselected package native-architecture.
+Preparing to unpack .../74-native-architecture_0.2.6build1_all.deb ...
+Unpacking native-architecture (0.2.6build1) ...
+Selecting previously unselected package girepository-tools:amd64.
+Preparing to unpack .../75-girepository-tools_2.88.0-1ubuntu0.1_amd64v3.deb ...
+Unpacking girepository-tools:amd64 (2.88.0-1ubuntu0.1) ...
+Preparing to unpack .../76-bsdextrautils_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking bsdextrautils (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../77-util-linux-extra_2.41.3-3ubuntu2.4_amd64v3.deb ...
+No diversion 'diversion of /sbin/ctrlaltdel to /sbin/ctrlaltdel.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/fsck.cramfs to /sbin/fsck.cramfs.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/fsck.minix to /sbin/fsck.minix.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/mkfs.bfs to /sbin/mkfs.bfs.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/mkfs.cramfs to /sbin/mkfs.cramfs.usr-is-merged by util-linux-extra', none removed.
+No diversion 'diversion of /sbin/mkfs.minix to /sbin/mkfs.minix.usr-is-merged by util-linux-extra', none removed.
+Unpacking util-linux-extra (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../78-liblastlog2-2_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking liblastlog2-2:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../79-eject_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking eject (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../80-fdisk_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking fdisk (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../81-libblkid1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libblkid1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up libblkid1:amd64 (2.41.3-3ubuntu2.4) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221965 files and directories currently installed.)
+Preparing to unpack .../libmount1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libmount1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up libmount1:amd64 (2.41.3-3ubuntu2.4) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221965 files and directories currently installed.)
+Preparing to unpack .../libsmartcols1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libsmartcols1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up libsmartcols1:amd64 (2.41.3-3ubuntu2.4) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221965 files and directories currently installed.)
+Preparing to unpack .../libuuid1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libuuid1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up libuuid1:amd64 (2.41.3-3ubuntu2.4) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221965 files and directories currently installed.)
+Preparing to unpack .../util-linux_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking util-linux (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Setting up util-linux (2.41.3-3ubuntu2.4) ...
+fstrim.service is a disabled or a static unit not running, not starting it.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221965 files and directories currently installed.)
+Preparing to unpack .../000-uuid-runtime_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking uuid-runtime (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../001-libfdisk1_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libfdisk1:amd64 (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../002-mount_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking mount (2.41.3-3ubuntu2.4) over (2.41.3-3ubuntu2.2) ...
+Selecting previously unselected package uuid-dev:amd64.
+Preparing to unpack .../003-uuid-dev_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking uuid-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Selecting previously unselected package libblkid-dev:amd64.
+Preparing to unpack .../004-libblkid-dev_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libblkid-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Selecting previously unselected package libsepol-dev:amd64.
+Preparing to unpack .../005-libsepol-dev_3.9-2_amd64v3.deb ...
+Unpacking libsepol-dev:amd64 (3.9-2) ...
+Selecting previously unselected package libselinux-dev:amd64.
+Preparing to unpack .../006-libselinux-dev_3.9-4build1_amd64v3.deb ...
+Unpacking libselinux-dev:amd64 (3.9-4build1) ...
+Selecting previously unselected package libmount-dev:amd64.
+Preparing to unpack .../007-libmount-dev_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking libmount-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Selecting previously unselected package libsysprof-capture-4-dev:amd64.
+Preparing to unpack .../008-libsysprof-capture-4-dev_50.0-1_amd64v3.deb ...
+Unpacking libsysprof-capture-4-dev:amd64 (50.0-1) ...
+Selecting previously unselected package libgio-2.0-dev:amd64.
+Preparing to unpack .../009-libgio-2.0-dev_2.88.0-1ubuntu0.1_amd64v3.deb ...
+Unpacking libgio-2.0-dev:amd64 (2.88.0-1ubuntu0.1) ...
+Selecting previously unselected package libgio-2.0-dev-bin.
+Preparing to unpack .../010-libgio-2.0-dev-bin_2.88.0-1ubuntu0.1_amd64v3.deb ...
+Unpacking libgio-2.0-dev-bin (2.88.0-1ubuntu0.1) ...
+Selecting previously unselected package libglib2.0-dev-bin.
+Preparing to unpack .../011-libglib2.0-dev-bin_2.88.0-1ubuntu0.1_amd64v3.deb ...
+Unpacking libglib2.0-dev-bin (2.88.0-1ubuntu0.1) ...
+Selecting previously unselected package libglib2.0-dev:amd64.
+Preparing to unpack .../012-libglib2.0-dev_2.88.0-1ubuntu0.1_amd64v3.deb ...
+Unpacking libglib2.0-dev:amd64 (2.88.0-1ubuntu0.1) ...
+Selecting previously unselected package libatk1.0-dev:amd64.
+Preparing to unpack .../013-libatk1.0-dev_2.60.4-0ubuntu0.1_amd64v3.deb ...
+Unpacking libatk1.0-dev:amd64 (2.60.4-0ubuntu0.1) ...
+Selecting previously unselected package gir1.2-freedesktop:amd64.
+Preparing to unpack .../014-gir1.2-freedesktop_1.86.0-6build1_amd64v3.deb ...
+Unpacking gir1.2-freedesktop:amd64 (1.86.0-6build1) ...
+Selecting previously unselected package gir1.2-atspi-2.0:amd64.
+Preparing to unpack .../015-gir1.2-atspi-2.0_2.60.4-0ubuntu0.1_amd64v3.deb ...
+Unpacking gir1.2-atspi-2.0:amd64 (2.60.4-0ubuntu0.1) ...
+Selecting previously unselected package gir1.2-freedesktop-dev:amd64.
+Preparing to unpack .../016-gir1.2-freedesktop-dev_1.86.0-6build1_amd64v3.deb ...
+Unpacking gir1.2-freedesktop-dev:amd64 (1.86.0-6build1) ...
+Selecting previously unselected package libsystemd-dev:amd64.
+Preparing to unpack .../017-libsystemd-dev_259.9-0ubuntu0.1_amd64v3.deb ...
+Unpacking libsystemd-dev:amd64 (259.9-0ubuntu0.1) ...
+Selecting previously unselected package libdbus-1-dev:amd64.
+Preparing to unpack .../018-libdbus-1-dev_1.16.2-2ubuntu4_amd64v3.deb ...
+Unpacking libdbus-1-dev:amd64 (1.16.2-2ubuntu4) ...
+Selecting previously unselected package xorg-sgml-doctools.
+Preparing to unpack .../019-xorg-sgml-doctools_1%3a1.11-1.1build1_all.deb ...
+Unpacking xorg-sgml-doctools (1:1.11-1.1build1) ...
+Selecting previously unselected package x11proto-dev.
+Preparing to unpack .../020-x11proto-dev_2025.1-1_all.deb ...
+Unpacking x11proto-dev (2025.1-1) ...
+Selecting previously unselected package libxau-dev:amd64.
+Preparing to unpack .../021-libxau-dev_1%3a1.0.11-1build2_amd64v3.deb ...
+Unpacking libxau-dev:amd64 (1:1.0.11-1build2) ...
+Selecting previously unselected package libxdmcp-dev:amd64.
+Preparing to unpack .../022-libxdmcp-dev_1%3a1.1.5-2_amd64v3.deb ...
+Unpacking libxdmcp-dev:amd64 (1:1.1.5-2) ...
+Selecting previously unselected package xtrans-dev.
+Preparing to unpack .../023-xtrans-dev_1.6.0-1build1_all.deb ...
+Unpacking xtrans-dev (1.6.0-1build1) ...
+Selecting previously unselected package libxcb1-dev:amd64.
+Preparing to unpack .../024-libxcb1-dev_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb1-dev:amd64 (1.17.0-2ubuntu1) ...
+Selecting previously unselected package libx11-dev:amd64.
+Preparing to unpack .../025-libx11-dev_2%3a1.8.13-1ubuntu0.1_amd64v3.deb ...
+Unpacking libx11-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Selecting previously unselected package libxext-dev:amd64.
+Preparing to unpack .../026-libxext-dev_2%3a1.3.4-1build3_amd64v3.deb ...
+Unpacking libxext-dev:amd64 (2:1.3.4-1build3) ...
+Preparing to unpack .../027-libxi6_2%3a1.8.2-2ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libxi6:amd64 (2:1.8.2-2ubuntu0.26.04.1) over (2:1.8.2-2) ...
+Selecting previously unselected package libxfixes-dev:amd64.
+Preparing to unpack .../028-libxfixes-dev_1%3a6.0.0-2build2_amd64v3.deb ...
+Unpacking libxfixes-dev:amd64 (1:6.0.0-2build2) ...
+Selecting previously unselected package libxi-dev:amd64.
+Preparing to unpack .../029-libxi-dev_2%3a1.8.2-2ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libxi-dev:amd64 (2:1.8.2-2ubuntu0.26.04.1) ...
+Selecting previously unselected package libxtst-dev:amd64.
+Preparing to unpack .../030-libxtst-dev_2%3a1.2.5-1ubuntu0.1_amd64v3.deb ...
+Unpacking libxtst-dev:amd64 (2:1.2.5-1ubuntu0.1) ...
+Selecting previously unselected package libxres-dev:amd64.
+Preparing to unpack .../031-libxres-dev_2%3a1.2.1-1build2_amd64v3.deb ...
+Unpacking libxres-dev:amd64 (2:1.2.1-1build2) ...
+Selecting previously unselected package libatspi2.0-dev:amd64.
+Preparing to unpack .../032-libatspi2.0-dev_2.60.4-0ubuntu0.1_amd64v3.deb ...
+Unpacking libatspi2.0-dev:amd64 (2.60.4-0ubuntu0.1) ...
+Selecting previously unselected package libatk-bridge2.0-dev:amd64.
+Preparing to unpack .../033-libatk-bridge2.0-dev_2.60.4-0ubuntu0.1_amd64v3.deb ...
+Unpacking libatk-bridge2.0-dev:amd64 (2.60.4-0ubuntu0.1) ...
+Selecting previously unselected package libcairo-script-interpreter2:amd64.
+Preparing to unpack .../034-libcairo-script-interpreter2_1.18.4-3_amd64v3.deb ...
+Unpacking libcairo-script-interpreter2:amd64 (1.18.4-3) ...
+Selecting previously unselected package libbrotli-dev:amd64.
+Preparing to unpack .../035-libbrotli-dev_1.2.0-3ubuntu0.1_amd64v3.deb ...
+Unpacking libbrotli-dev:amd64 (1.2.0-3ubuntu0.1) ...
+Selecting previously unselected package libbz2-dev:amd64.
+Preparing to unpack .../036-libbz2-dev_1.0.8-6ubuntu0.1_amd64v3.deb ...
+Unpacking libbz2-dev:amd64 (1.0.8-6ubuntu0.1) ...
+Selecting previously unselected package libpng-dev:amd64.
+Preparing to unpack .../037-libpng-dev_1.6.57-1ubuntu0.1_amd64v3.deb ...
+Unpacking libpng-dev:amd64 (1.6.57-1ubuntu0.1) ...
+Selecting previously unselected package libfreetype-dev:amd64.
+Preparing to unpack .../038-libfreetype-dev_2.14.2+dfsg-1ubuntu0.2_amd64v3.deb ...
+Unpacking libfreetype-dev:amd64 (2.14.2+dfsg-1ubuntu0.2) ...
+Selecting previously unselected package libfontconfig-dev:amd64.
+Preparing to unpack .../039-libfontconfig-dev_2.17.1-3ubuntu1_amd64v3.deb ...
+Unpacking libfontconfig-dev:amd64 (2.17.1-3ubuntu1) ...
+Selecting previously unselected package libpixman-1-dev:amd64.
+Preparing to unpack .../040-libpixman-1-dev_0.46.4-1_amd64v3.deb ...
+Unpacking libpixman-1-dev:amd64 (0.46.4-1) ...
+Selecting previously unselected package libice-dev:amd64.
+Preparing to unpack .../041-libice-dev_2%3a1.1.1-1build1_amd64v3.deb ...
+Unpacking libice-dev:amd64 (2:1.1.1-1build1) ...
+Selecting previously unselected package libsm-dev:amd64.
+Preparing to unpack .../042-libsm-dev_2%3a1.2.6-1build1_amd64v3.deb ...
+Unpacking libsm-dev:amd64 (2:1.2.6-1build1) ...
+Selecting previously unselected package libxcb-render0-dev:amd64.
+Preparing to unpack .../043-libxcb-render0-dev_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb-render0-dev:amd64 (1.17.0-2ubuntu1) ...
+Selecting previously unselected package libxcb-shm0-dev:amd64.
+Preparing to unpack .../044-libxcb-shm0-dev_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb-shm0-dev:amd64 (1.17.0-2ubuntu1) ...
+Preparing to unpack .../045-libxrender1_1%3a0.9.12-1ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libxrender1:amd64 (1:0.9.12-1ubuntu0.26.04.1) over (1:0.9.12-1build1) ...
+Selecting previously unselected package libxrender-dev:amd64.
+Preparing to unpack .../046-libxrender-dev_1%3a0.9.12-1ubuntu0.26.04.1_amd64v3.deb ...
+Unpacking libxrender-dev:amd64 (1:0.9.12-1ubuntu0.26.04.1) ...
+Selecting previously unselected package libcairo2-dev:amd64.
+Preparing to unpack .../047-libcairo2-dev_1.18.4-3_amd64v3.deb ...
+Unpacking libcairo2-dev:amd64 (1.18.4-3) ...
+Selecting previously unselected package libglx-dev:amd64.
+Preparing to unpack .../048-libglx-dev_1.7.0-3_amd64v3.deb ...
+Unpacking libglx-dev:amd64 (1.7.0-3) ...
+Selecting previously unselected package libgl-dev:amd64.
+Preparing to unpack .../049-libgl-dev_1.7.0-3_amd64v3.deb ...
+Unpacking libgl-dev:amd64 (1.7.0-3) ...
+Selecting previously unselected package libegl-dev:amd64.
+Preparing to unpack .../050-libegl-dev_1.7.0-3_amd64v3.deb ...
+Unpacking libegl-dev:amd64 (1.7.0-3) ...
+Selecting previously unselected package libglvnd-core-dev:amd64.
+Preparing to unpack .../051-libglvnd-core-dev_1.7.0-3_amd64v3.deb ...
+Unpacking libglvnd-core-dev:amd64 (1.7.0-3) ...
+Selecting previously unselected package libgles1:amd64.
+Preparing to unpack .../052-libgles1_1.7.0-3_amd64v3.deb ...
+Unpacking libgles1:amd64 (1.7.0-3) ...
+Selecting previously unselected package libgles-dev:amd64.
+Preparing to unpack .../053-libgles-dev_1.7.0-3_amd64v3.deb ...
+Unpacking libgles-dev:amd64 (1.7.0-3) ...
+Selecting previously unselected package libopengl0:amd64.
+Preparing to unpack .../054-libopengl0_1.7.0-3_amd64v3.deb ...
+Unpacking libopengl0:amd64 (1.7.0-3) ...
+Selecting previously unselected package libopengl-dev:amd64.
+Preparing to unpack .../055-libopengl-dev_1.7.0-3_amd64v3.deb ...
+Unpacking libopengl-dev:amd64 (1.7.0-3) ...
+Selecting previously unselected package libglvnd-dev:amd64.
+Preparing to unpack .../056-libglvnd-dev_1.7.0-3_amd64v3.deb ...
+Unpacking libglvnd-dev:amd64 (1.7.0-3) ...
+Selecting previously unselected package libegl1-mesa-dev:amd64.
+Preparing to unpack .../057-libegl1-mesa-dev_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+Unpacking libegl1-mesa-dev:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+Selecting previously unselected package libepoxy-dev:amd64.
+Preparing to unpack .../058-libepoxy-dev_1.5.10-2build1_amd64v3.deb ...
+Unpacking libepoxy-dev:amd64 (1.5.10-2build1) ...
+Selecting previously unselected package libfribidi-dev:amd64.
+Preparing to unpack .../059-libfribidi-dev_1.0.16-5_amd64v3.deb ...
+Unpacking libfribidi-dev:amd64 (1.0.16-5) ...
+Selecting previously unselected package gir1.2-gdkpixbuf-2.0:amd64.
+Preparing to unpack .../060-gir1.2-gdkpixbuf-2.0_2.44.5+dfsg-4ubuntu1_amd64v3.deb ...
+Unpacking gir1.2-gdkpixbuf-2.0:amd64 (2.44.5+dfsg-4ubuntu1) ...
+Selecting previously unselected package libgdk-pixbuf2.0-bin.
+Preparing to unpack .../061-libgdk-pixbuf2.0-bin_2.44.5+dfsg-4ubuntu1_amd64v3.deb ...
+Unpacking libgdk-pixbuf2.0-bin (2.44.5+dfsg-4ubuntu1) ...
+Selecting previously unselected package liblcms2-dev:amd64.
+Preparing to unpack .../062-liblcms2-dev_2.17-1ubuntu0.2_amd64v3.deb ...
+Unpacking liblcms2-dev:amd64 (2.17-1ubuntu0.2) ...
+Selecting previously unselected package libseccomp-dev:amd64.
+Preparing to unpack .../063-libseccomp-dev_2.6.0-2ubuntu5_amd64v3.deb ...
+Unpacking libseccomp-dev:amd64 (2.6.0-2ubuntu5) ...
+Selecting previously unselected package gir1.2-gly-2:amd64.
+Preparing to unpack .../064-gir1.2-gly-2_2.1.5+ds-0ubuntu0.2_amd64v3.deb ...
+Unpacking gir1.2-gly-2:amd64 (2.1.5+ds-0ubuntu0.2) ...
+Selecting previously unselected package libglycin-2-dev:amd64.
+Preparing to unpack .../065-libglycin-2-dev_2.1.5+ds-0ubuntu0.2_amd64v3.deb ...
+Unpacking libglycin-2-dev:amd64 (2.1.5+ds-0ubuntu0.2) ...
+Selecting previously unselected package libgdk-pixbuf-2.0-dev:amd64.
+Preparing to unpack .../066-libgdk-pixbuf-2.0-dev_2.44.5+dfsg-4ubuntu1_amd64v3.deb ...
+Unpacking libgdk-pixbuf-2.0-dev:amd64 (2.44.5+dfsg-4ubuntu1) ...
+Selecting previously unselected package libharfbuzz-gobject0:amd64.
+Preparing to unpack .../067-libharfbuzz-gobject0_12.3.2-2_amd64v3.deb ...
+Unpacking libharfbuzz-gobject0:amd64 (12.3.2-2) ...
+Selecting previously unselected package gir1.2-harfbuzz-0.0:amd64.
+Preparing to unpack .../068-gir1.2-harfbuzz-0.0_12.3.2-2_amd64v3.deb ...
+Unpacking gir1.2-harfbuzz-0.0:amd64 (12.3.2-2) ...
+Selecting previously unselected package libharfbuzz-subset0:amd64.
+Preparing to unpack .../069-libharfbuzz-subset0_12.3.2-2_amd64v3.deb ...
+Unpacking libharfbuzz-subset0:amd64 (12.3.2-2) ...
+Selecting previously unselected package libharfbuzz-cairo0:amd64.
+Preparing to unpack .../070-libharfbuzz-cairo0_12.3.2-2_amd64v3.deb ...
+Unpacking libharfbuzz-cairo0:amd64 (12.3.2-2) ...
+Selecting previously unselected package libgraphite2-dev:amd64.
+Preparing to unpack .../071-libgraphite2-dev_1.3.14-11ubuntu1.1_amd64v3.deb ...
+Unpacking libgraphite2-dev:amd64 (1.3.14-11ubuntu1.1) ...
+Selecting previously unselected package libharfbuzz-dev:amd64.
+Preparing to unpack .../072-libharfbuzz-dev_12.3.2-2_amd64v3.deb ...
+Unpacking libharfbuzz-dev:amd64 (12.3.2-2) ...
+Selecting previously unselected package libpangoxft-1.0-0:amd64.
+Preparing to unpack .../073-libpangoxft-1.0-0_1.57.0-1_amd64v3.deb ...
+Unpacking libpangoxft-1.0-0:amd64 (1.57.0-1) ...
+Selecting previously unselected package libdatrie-dev:amd64.
+Preparing to unpack .../074-libdatrie-dev_0.2.14-1_amd64v3.deb ...
+Unpacking libdatrie-dev:amd64 (0.2.14-1) ...
+Selecting previously unselected package libthai-dev:amd64.
+Preparing to unpack .../075-libthai-dev_0.1.30-1_amd64v3.deb ...
+Unpacking libthai-dev:amd64 (0.1.30-1) ...
+Selecting previously unselected package libxft-dev:amd64.
+Preparing to unpack .../076-libxft-dev_2.3.6-1build2_amd64v3.deb ...
+Unpacking libxft-dev:amd64 (2.3.6-1build2) ...
+Selecting previously unselected package pango1.0-tools.
+Preparing to unpack .../077-pango1.0-tools_1.57.0-1_amd64v3.deb ...
+Unpacking pango1.0-tools (1.57.0-1) ...
+Selecting previously unselected package gir1.2-pango-1.0:amd64.
+Preparing to unpack .../078-gir1.2-pango-1.0_1.57.0-1_amd64v3.deb ...
+Unpacking gir1.2-pango-1.0:amd64 (1.57.0-1) ...
+Selecting previously unselected package libpango1.0-dev:amd64.
+Preparing to unpack .../079-libpango1.0-dev_1.57.0-1_amd64v3.deb ...
+Unpacking libpango1.0-dev:amd64 (1.57.0-1) ...
+Selecting previously unselected package libwayland-bin.
+Preparing to unpack .../080-libwayland-bin_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-bin (1.24.0-2) ...
+Selecting previously unselected package libwayland-dev:amd64.
+Preparing to unpack .../081-libwayland-dev_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-dev:amd64 (1.24.0-2) ...
+Selecting previously unselected package libxcomposite-dev:amd64.
+Preparing to unpack .../082-libxcomposite-dev_1%3a0.4.6-1build1_amd64v3.deb ...
+Unpacking libxcomposite-dev:amd64 (1:0.4.6-1build1) ...
+Selecting previously unselected package libxcursor-dev:amd64.
+Preparing to unpack .../083-libxcursor-dev_1%3a1.2.3-1build1_amd64v3.deb ...
+Unpacking libxcursor-dev:amd64 (1:1.2.3-1build1) ...
+Selecting previously unselected package libxdamage-dev:amd64.
+Preparing to unpack .../084-libxdamage-dev_1%3a1.1.7-1_amd64v3.deb ...
+Unpacking libxdamage-dev:amd64 (1:1.1.7-1) ...
+Selecting previously unselected package libxinerama-dev:amd64.
+Preparing to unpack .../085-libxinerama-dev_2%3a1.1.4-3build2_amd64v3.deb ...
+Unpacking libxinerama-dev:amd64 (2:1.1.4-3build2) ...
+Selecting previously unselected package libxkbcommon-dev:amd64.
+Preparing to unpack .../086-libxkbcommon-dev_1.13.1-1_amd64v3.deb ...
+Unpacking libxkbcommon-dev:amd64 (1.13.1-1) ...
+Selecting previously unselected package libxrandr-dev:amd64.
+Preparing to unpack .../087-libxrandr-dev_2%3a1.5.4-1build1_amd64v3.deb ...
+Unpacking libxrandr-dev:amd64 (2:1.5.4-1build1) ...
+Selecting previously unselected package wayland-protocols.
+Preparing to unpack .../088-wayland-protocols_1.47-1_all.deb ...
+Unpacking wayland-protocols (1.47-1) ...
+Selecting previously unselected package gir1.2-gtk-3.0:amd64.
+Preparing to unpack .../089-gir1.2-gtk-3.0_3.24.52-0ubuntu1_amd64v3.deb ...
+Unpacking gir1.2-gtk-3.0:amd64 (3.24.52-0ubuntu1) ...
+Selecting previously unselected package libgtk-3-dev:amd64.
+Preparing to unpack .../090-libgtk-3-dev_3.24.52-0ubuntu1_amd64v3.deb ...
+Unpacking libgtk-3-dev:amd64 (3.24.52-0ubuntu1) ...
+Selecting previously unselected package comerr-dev:amd64.
+Preparing to unpack .../091-comerr-dev_2.1-1.47.2-3ubuntu4_amd64v3.deb ...
+Unpacking comerr-dev:amd64 (2.1-1.47.2-3ubuntu4) ...
+Selecting previously unselected package libgssrpc4t64:amd64.
+Preparing to unpack .../092-libgssrpc4t64_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libgssrpc4t64:amd64 (1.22.1-2ubuntu4.3) ...
+Selecting previously unselected package libkadm5clnt-mit12:amd64.
+Preparing to unpack .../093-libkadm5clnt-mit12_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libkadm5clnt-mit12:amd64 (1.22.1-2ubuntu4.3) ...
+Selecting previously unselected package libkdb5-10t64:amd64.
+Preparing to unpack .../094-libkdb5-10t64_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libkdb5-10t64:amd64 (1.22.1-2ubuntu4.3) ...
+Selecting previously unselected package libkadm5srv-mit12:amd64.
+Preparing to unpack .../095-libkadm5srv-mit12_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libkadm5srv-mit12:amd64 (1.22.1-2ubuntu4.3) ...
+Selecting previously unselected package krb5-multidev:amd64.
+Preparing to unpack .../096-krb5-multidev_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking krb5-multidev:amd64 (1.22.1-2ubuntu4.3) ...
+Selecting previously unselected package libkrb5-dev:amd64.
+Preparing to unpack .../097-libkrb5-dev_1.22.1-2ubuntu4.3_amd64v3.deb ...
+Unpacking libkrb5-dev:amd64 (1.22.1-2ubuntu4.3) ...
+Selecting previously unselected package libnghttp2-dev:amd64.
+Preparing to unpack .../098-libnghttp2-dev_1.68.0-2ubuntu0.3_amd64v3.deb ...
+Unpacking libnghttp2-dev:amd64 (1.68.0-2ubuntu0.3) ...
+Selecting previously unselected package libpsl-dev:amd64.
+Preparing to unpack .../099-libpsl-dev_0.21.2-1.1build2_amd64v3.deb ...
+Unpacking libpsl-dev:amd64 (0.21.2-1.1build2) ...
+Selecting previously unselected package gir1.2-soup-3.0:amd64.
+Preparing to unpack .../100-gir1.2-soup-3.0_3.6.6-1ubuntu0.3_amd64v3.deb ...
+Unpacking gir1.2-soup-3.0:amd64 (3.6.6-1ubuntu0.3) ...
+Selecting previously unselected package libsoup-3.0-dev:amd64.
+Preparing to unpack .../101-libsoup-3.0-dev_3.6.6-1ubuntu0.3_amd64v3.deb ...
+Unpacking libsoup-3.0-dev:amd64 (3.6.6-1ubuntu0.3) ...
+Selecting previously unselected package gir1.2-javascriptcoregtk-4.1:amd64.
+Preparing to unpack .../102-gir1.2-javascriptcoregtk-4.1_2.52.6-0ubuntu0.26.04.2_amd64v3.deb ...
+Unpacking gir1.2-javascriptcoregtk-4.1:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Selecting previously unselected package libjavascriptcoregtk-4.1-dev:amd64.
+Preparing to unpack .../103-libjavascriptcoregtk-4.1-dev_2.52.6-0ubuntu0.26.04.2_amd64v3.deb ...
+Unpacking libjavascriptcoregtk-4.1-dev:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Selecting previously unselected package gir1.2-webkit2-4.1:amd64.
+Preparing to unpack .../104-gir1.2-webkit2-4.1_2.52.6-0ubuntu0.26.04.2_amd64v3.deb ...
+Unpacking gir1.2-webkit2-4.1:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Selecting previously unselected package libwebkit2gtk-4.1-dev.
+Preparing to unpack .../105-libwebkit2gtk-4.1-dev_2.52.6-0ubuntu0.26.04.2_amd64v3.deb ...
+Unpacking libwebkit2gtk-4.1-dev (2.52.6-0ubuntu0.26.04.2) ...
+Selecting previously unselected package libayatana-ido3-0.4-0:amd64.
+Preparing to unpack .../106-libayatana-ido3-0.4-0_0.10.4-1build1_amd64v3.deb ...
+Unpacking libayatana-ido3-0.4-0:amd64 (0.10.4-1build1) ...
+Selecting previously unselected package gir1.2-ayatanaido3-0.4:amd64.
+Preparing to unpack .../107-gir1.2-ayatanaido3-0.4_0.10.4-1build1_amd64v3.deb ...
+Unpacking gir1.2-ayatanaido3-0.4:amd64 (0.10.4-1build1) ...
+Selecting previously unselected package libayatana-ido3-dev.
+Preparing to unpack .../108-libayatana-ido3-dev_0.10.4-1build1_amd64v3.deb ...
+Unpacking libayatana-ido3-dev (0.10.4-1build1) ...
+Selecting previously unselected package libayatana-indicator3-7:amd64.
+Preparing to unpack .../109-libayatana-indicator3-7_0.9.4-2_amd64v3.deb ...
+Unpacking libayatana-indicator3-7:amd64 (0.9.4-2) ...
+Selecting previously unselected package libayatana-indicator3-dev.
+Preparing to unpack .../110-libayatana-indicator3-dev_0.9.4-2_amd64v3.deb ...
+Unpacking libayatana-indicator3-dev (0.9.4-2) ...
+Selecting previously unselected package gir1.2-dbusmenu-glib-0.4:amd64.
+Preparing to unpack .../111-gir1.2-dbusmenu-glib-0.4_18.10.20180917~bzr492+repack1-4build1_amd64v3.deb ...
+Unpacking gir1.2-dbusmenu-glib-0.4:amd64 (18.10.20180917~bzr492+repack1-4build1) ...
+Selecting previously unselected package libdbusmenu-glib-dev:amd64.
+Preparing to unpack .../112-libdbusmenu-glib-dev_18.10.20180917~bzr492+repack1-4build1_amd64v3.deb ...
+Unpacking libdbusmenu-glib-dev:amd64 (18.10.20180917~bzr492+repack1-4build1) ...
+Selecting previously unselected package libayatana-appindicator3-1.
+Preparing to unpack .../113-libayatana-appindicator3-1_0.5.94-1build1_amd64v3.deb ...
+Unpacking libayatana-appindicator3-1 (0.5.94-1build1) ...
+Selecting previously unselected package gir1.2-ayatanaappindicator3-0.1.
+Preparing to unpack .../114-gir1.2-ayatanaappindicator3-0.1_0.5.94-1build1_amd64v3.deb ...
+Unpacking gir1.2-ayatanaappindicator3-0.1 (0.5.94-1build1) ...
+Selecting previously unselected package libayatana-appindicator3-dev.
+Preparing to unpack .../115-libayatana-appindicator3-dev_0.5.94-1build1_amd64v3.deb ...
+Unpacking libayatana-appindicator3-dev (0.5.94-1build1) ...
+Selecting previously unselected package gir1.2-rsvg-2.0:amd64.
+Preparing to unpack .../116-gir1.2-rsvg-2.0_2.61.3+dfsg-3ubuntu0.1_amd64v3.deb ...
+Unpacking gir1.2-rsvg-2.0:amd64 (2.61.3+dfsg-3ubuntu0.1) ...
+Selecting previously unselected package librsvg2-common:amd64.
+Preparing to unpack .../117-librsvg2-common_2.61.3+dfsg-3ubuntu0.1_amd64v3.deb ...
+Unpacking librsvg2-common:amd64 (2.61.3+dfsg-3ubuntu0.1) ...
+Selecting previously unselected package librsvg2-dev:amd64.
+Preparing to unpack .../118-librsvg2-dev_2.61.3+dfsg-3ubuntu0.1_amd64v3.deb ...
+Unpacking librsvg2-dev:amd64 (2.61.3+dfsg-3ubuntu0.1) ...
+Selecting previously unselected package libxdo3:amd64.
+Preparing to unpack .../119-libxdo3_1%3a3.20160805.1-5.1build1_amd64v3.deb ...
+Unpacking libxdo3:amd64 (1:3.20160805.1-5.1build1) ...
+Selecting previously unselected package libxdo-dev.
+Preparing to unpack .../120-libxdo-dev_1%3a3.20160805.1-5.1build1_amd64v3.deb ...
+Unpacking libxdo-dev (1:3.20160805.1-5.1build1) ...
+Preparing to unpack .../121-login_1%3a4.16.0-2+really2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking login (1:4.16.0-2+really2.41.3-3ubuntu2.4) over (1:4.16.0-2+really2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../122-bsdutils_1%3a2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking bsdutils (1:2.41.3-3ubuntu2.4) over (1:2.41.3-3ubuntu2.2) ...
+Preparing to unpack .../123-krb5-locales_1.22.1-2ubuntu4.3_all.deb ...
+Unpacking krb5-locales (1.22.1-2ubuntu4.3) over (1.22.1-2ubuntu4.1) ...
+Setting up gir1.2-gly-2:amd64 (2.1.5+ds-0ubuntu0.2) ...
+Setting up libcairo-script-interpreter2:amd64 (1.18.4-3) ...
+Setting up libcdparanoia0:amd64 (3.10.2+debian-14ubuntu2) ...
+Setting up libwayland-server0:amd64 (1.24.0-2) ...
+Setting up libseccomp-dev:amd64 (2.6.0-2ubuntu5) ...
+Setting up libraw1394-11:amd64 (2.1.2-2build4) ...
+Setting up libgio-2.0-dev-bin (2.88.0-1ubuntu0.1) ...
+Setting up libproxy1v5:amd64 (0.5.12-1) ...
+Setting up gir1.2-freedesktop:amd64 (1.86.0-6build1) ...
+Setting up libharfbuzz-icu0:amd64 (12.3.2-2) ...
+Setting up libpixman-1-dev:amd64 (0.46.4-1) ...
+Setting up native-architecture (0.2.6build1) ...
+Setting up libspeex1:amd64 (1.2.1-3ubuntu0.26.04.1) ...
+Setting up bsdextrautils (2.41.3-3ubuntu2.4) ...
+Setting up libcaca0:amd64 (0.99.beta20-6ubuntu2.1) ...
+Setting up user-session-migration (0.5.1) ...
+Created symlink '/etc/systemd/user/graphical-session-pre.target.wants/user-session-migration.service' → '/usr/lib/systemd/user/user-session-migration.service'.
+Setting up libv4lconvert0t64:amd64 (1.32.0-2ubuntu1) ...
+Setting up gir1.2-dbusmenu-glib-0.4:amd64 (18.10.20180917~bzr492+repack1-4build1) ...
+Setting up libglvnd-core-dev:amd64 (1.7.0-3) ...
+Setting up libxi6:amd64 (2:1.8.2-2ubuntu0.26.04.1) ...
+Setting up bsdutils (1:2.41.3-3ubuntu2.4) ...
+Setting up libtwolame0:amd64 (0.4.0-2build4) ...
+Setting up libxrender1:amd64 (1:0.9.12-1ubuntu0.26.04.1) ...
+Setting up gir1.2-gdkpixbuf-2.0:amd64 (2.44.5+dfsg-4ubuntu1) ...
+Setting up libhyphen0:amd64 (2.8.8-7build4) ...
+Setting up libvisual-0.4-0:amd64 (0.4.2-4) ...
+Setting up gir1.2-atk-1.0:amd64 (2.60.4-0ubuntu0.1) ...
+Setting up liblastlog2-2:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up libtag2:amd64 (2.2.1-3) ...
+Setting up libfribidi-dev:amd64 (1.0.16-5) ...
+Setting up libxkbcommon-dev:amd64 (1.13.1-1) ...
+Setting up libpng-dev:amd64 (1.6.57-1ubuntu0.1) ...
+Setting up libnghttp2-14:amd64 (1.68.0-2ubuntu0.3) ...
+Setting up krb5-locales (1.22.1-2ubuntu4.3) ...
+Setting up libharfbuzz-gobject0:amd64 (12.3.2-2) ...
+Setting up gir1.2-atspi-2.0:amd64 (2.60.4-0ubuntu0.1) ...
+Setting up libsoup-3.0-common (3.6.6-1ubuntu0.3) ...
+Setting up libmpg123-0t64:amd64 (1.33.3-2) ...
+Setting up libayatana-ido3-0.4-0:amd64 (0.10.4-1build1) ...
+Setting up gir1.2-harfbuzz-0.0:amd64 (12.3.2-2) ...
+Setting up libopengl0:amd64 (1.7.0-3) ...
+Setting up libtheoraenc2:amd64 (1.2.0+dfsg-6) ...
+Setting up libpsl-dev:amd64 (0.21.2-1.1build2) ...
+Setting up liborc-0.4-0t64:amd64 (1:0.4.42-2) ...
+Setting up libkrb5support0:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up eject (2.41.3-3ubuntu2.4) ...
+Setting up libsysprof-capture-4-dev:amd64 (50.0-1) ...
+Setting up libxdo3:amd64 (1:3.20160805.1-5.1build1) ...
+Setting up libtheoradec2:amd64 (1.2.0+dfsg-6) ...
+Setting up libvpx12:amd64 (1.16.0-3) ...
+Setting up xtrans-dev (1.6.0-1build1) ...
+Setting up libwayland-bin (1.24.0-2) ...
+Setting up libgraphite2-dev:amd64 (1.3.14-11ubuntu1.1) ...
+Setting up libjavascriptcoregtk-4.1-0:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Setting up libgles2:amd64 (1.7.0-3) ...
+Setting up libharfbuzz-cairo0:amd64 (12.3.2-2) ...
+Setting up uuid-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up libgles1:amd64 (1.7.0-3) ...
+Setting up libopus0:amd64 (1.6.1-1) ...
+Setting up comerr-dev:amd64 (2.1-1.47.2-3ubuntu4) ...
+Setting up libflac14:amd64 (1.5.0+ds-5) ...
+Setting up libdv4t64:amd64 (1.0.0-17.1build2) ...
+Setting up libsepol-dev:amd64 (3.9-2) ...
+Setting up librsvg2-common:amd64 (2.61.3+dfsg-3ubuntu0.1) ...
+Setting up libdbusmenu-glib-dev:amd64 (18.10.20180917~bzr492+repack1-4build1) ...
+Setting up libk5crypto3:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up libfdisk1:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up liblcms2-dev:amd64 (2.17-1ubuntu0.2) ...
+Setting up libv4l-0t64:amd64 (1.32.0-2ubuntu1) ...
+Setting up gir1.2-ayatanaido3-0.4:amd64 (0.10.4-1build1) ...
+Setting up libtheora1:amd64 (1.2.0+dfsg-6) ...
+Setting up xdg-dbus-proxy (0.1.7-1) ...
+Setting up wayland-protocols (1.47-1) ...
+Setting up mount (2.41.3-3ubuntu2.4) ...
+Setting up libdatrie-dev:amd64 (0.2.14-1) ...
+Setting up gir1.2-glib-2.0-dev:amd64 (2.88.0-1ubuntu0.1) ...
+Setting up uuid-runtime (2.41.3-3ubuntu2.4) ...
+uuidd.service is a disabled or a static unit not running, not starting it.
+Setting up libasyncns0:amd64 (0.8-7) ...
+Setting up libgdk-pixbuf2.0-bin (2.44.5+dfsg-4ubuntu1) ...
+Setting up libwavpack1:amd64 (5.9.0-1) ...
+Setting up libharfbuzz-subset0:amd64 (12.3.2-2) ...
+Setting up build-essential (12.12ubuntu2.26.04.2) ...
+Setting up xorg-sgml-doctools (1:1.11-1.1build1) ...
+Setting up libkrb5-3:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up libopengl-dev:amd64 (1.7.0-3) ...
+Setting up glib-networking-common (2.80.1-1build2) ...
+Setting up libstd-rust-1.93:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Setting up gir1.2-rsvg-2.0:amd64 (2.61.3+dfsg-3ubuntu0.1) ...
+Setting up libselinux-dev:amd64 (3.9-4build1) ...
+Setting up libayatana-indicator3-7:amd64 (0.9.4-2) ...
+Setting up libstd-rust-1.93-dev:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libdrm-common (2.4.134-3~ubuntu0.26.04.1) ...
+Setting up libsystemd-dev:amd64 (259.9-0ubuntu0.1) ...
+Setting up libbrotli-dev:amd64 (1.2.0-3ubuntu0.1) ...
+Setting up libsecret-common (0.21.7-2build1) ...
+Setting up libmp3lame0:amd64 (3.101~svn6525+dfsg-2ubuntu0.1) ...
+Setting up util-linux-extra (2.41.3-3ubuntu2.4) ...
+Setting up libvorbisenc2:amd64 (1.3.7-3build2) ...
+Setting up libaa1:amd64 (1.4p5-51.1build1) ...
+Setting up libiec61883-0:amd64 (1.2.0-8) ...
+Setting up libbz2-dev:amd64 (1.0.8-6ubuntu0.1) ...
+Setting up login (1:4.16.0-2+really2.41.3-3ubuntu2.4) ...
+Setting up libavc1394-0:amd64 (0.5.4-5build4) ...
+Setting up gsettings-desktop-schemas (50.0-1ubuntu2) ...
+Setting up glib-networking-services (2.80.1-1build2) ...
+Setting up libblkid-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up libnghttp2-dev:amd64 (1.68.0-2ubuntu0.3) ...
+Setting up girepository-tools:amd64 (2.88.0-1ubuntu0.1) ...
+Setting up libpangoxft-1.0-0:amd64 (1.57.0-1) ...
+Setting up pango1.0-tools (1.57.0-1) ...
+Setting up libwayland-dev:amd64 (1.24.0-2) ...
+Setting up fdisk (2.41.3-3ubuntu2.4) ...
+Setting up gir1.2-javascriptcoregtk-4.1:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Setting up libfreetype-dev:amd64 (2.14.2+dfsg-1ubuntu0.2) ...
+Setting up gir1.2-pango-1.0:amd64 (1.57.0-1) ...
+Setting up libsecret-1-0:amd64 (0.21.7-2build1) ...
+Setting up libdbus-1-dev:amd64 (1.16.2-2ubuntu4) ...
+Setting up libayatana-appindicator3-1 (0.5.94-1build1) ...
+Setting up gir1.2-freedesktop-dev:amd64 (1.86.0-6build1) ...
+Setting up libshout3:amd64 (2.4.6-1build3) ...
+Setting up libgssapi-krb5-2:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up libgit2-1.9:amd64 (1.9.1+ds-1ubuntu1.3) ...
+Setting up libthai-dev:amd64 (0.1.30-1) ...
+Setting up libdrm2:amd64 (2.4.134-3~ubuntu0.26.04.1) ...
+Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.1) ...
+Setting up rustc-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libmount-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up libdrm-amdgpu1:amd64 (2.4.134-3~ubuntu0.26.04.1) ...
+Setting up libglib2.0-dev-bin (2.88.0-1ubuntu0.1) ...
+Setting up libgio-2.0-dev:amd64 (2.88.0-1ubuntu0.1) ...
+Setting up libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
+Setting up libfontconfig-dev:amd64 (2.17.1-3ubuntu1) ...
+Setting up libdrm-intel1:amd64 (2.4.134-3~ubuntu0.26.04.1) ...
+Setting up gir1.2-gtk-3.0:amd64 (3.24.52-0ubuntu1) ...
+Setting up libgstreamer-plugins-base1.0-0:amd64 (1.28.2-1ubuntu0.3) ...
+Setting up cargo-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Setting up gstreamer1.0-plugins-base:amd64 (1.28.2-1ubuntu0.3) ...
+Setting up libgssrpc4t64:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up rustc (1.93.1ubuntu1) ...
+Setting up gir1.2-ayatanaappindicator3-0.1 (0.5.94-1build1) ...
+Setting up libkadm5clnt-mit12:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up mesa-libgallium:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+Setting up libkdb5-10t64:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up libgbm1:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+Setting up libgl1-mesa-dri:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+Setting up cargo (1.93.1ubuntu1) ...
+Setting up libegl-mesa0:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+Setting up libkadm5srv-mit12:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up libegl1:amd64 (1.7.0-3) ...
+Setting up krb5-multidev:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up libglx-mesa0:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+Setting up libkrb5-dev:amd64 (1.22.1-2ubuntu4.3) ...
+Setting up libgstreamer-gl1.0-0:amd64 (1.28.2-1ubuntu0.3) ...
+Processing triggers for libgdk-pixbuf-2.0-0:amd64 (2.44.5+dfsg-4ubuntu1) ...
+Processing triggers for sgml-base (1.31+nmu1build1) ...
+Processing triggers for install-info (7.2-5ubuntu2) ...
+Setting up x11proto-dev (2025.1-1) ...
+Setting up libxau-dev:amd64 (1:1.0.11-1build2) ...
+Setting up libice-dev:amd64 (2:1.1.1-1build1) ...
+Setting up libsm-dev:amd64 (2:1.2.6-1build1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Not building database; man-db/auto-update is not 'true'.
+Setting up libxdmcp-dev:amd64 (1:1.1.5-2) ...
+Processing triggers for libglib2.0-0t64:amd64 (2.88.0-1ubuntu0.1) ...
+Setting up libglib2.0-dev:amd64 (2.88.0-1ubuntu0.1) ...
+Setting up glib-networking:amd64 (2.80.1-1build2) ...
+Setting up libjavascriptcoregtk-4.1-dev:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Setting up libatk1.0-dev:amd64 (2.60.4-0ubuntu0.1) ...
+Setting up libharfbuzz-dev:amd64 (12.3.2-2) ...
+Setting up libxcb1-dev:amd64 (1.17.0-2ubuntu1) ...
+Setting up libglycin-2-dev:amd64 (2.1.5+ds-0ubuntu0.2) ...
+Setting up libsoup-3.0-0:amd64 (3.6.6-1ubuntu0.3) ...
+Setting up libx11-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Setting up libxfixes-dev:amd64 (1:6.0.0-2build2) ...
+Setting up libxcb-shm0-dev:amd64 (1.17.0-2ubuntu1) ...
+Setting up libxcb-render0-dev:amd64 (1.17.0-2ubuntu1) ...
+Setting up libxext-dev:amd64 (2:1.3.4-1build3) ...
+Setting up gir1.2-soup-3.0:amd64 (3.6.6-1ubuntu0.3) ...
+Setting up libglx-dev:amd64 (1.7.0-3) ...
+Setting up libxres-dev:amd64 (2:1.2.1-1build2) ...
+Setting up libxi-dev:amd64 (2:1.8.2-2ubuntu0.26.04.1) ...
+Setting up libxrender-dev:amd64 (1:0.9.12-1ubuntu0.26.04.1) ...
+Setting up libgl-dev:amd64 (1.7.0-3) ...
+Setting up libxft-dev:amd64 (2.3.6-1build2) ...
+Setting up libxtst-dev:amd64 (2:1.2.5-1ubuntu0.1) ...
+Setting up libxdamage-dev:amd64 (1:1.1.7-1) ...
+Setting up libgdk-pixbuf-2.0-dev:amd64 (2.44.5+dfsg-4ubuntu1) ...
+Setting up libatspi2.0-dev:amd64 (2.60.4-0ubuntu0.1) ...
+Setting up libegl-dev:amd64 (1.7.0-3) ...
+Setting up libxdo-dev (1:3.20160805.1-5.1build1) ...
+Setting up libxcomposite-dev:amd64 (1:0.4.6-1build1) ...
+Setting up libxcursor-dev:amd64 (1:1.2.3-1build1) ...
+Setting up gstreamer1.0-plugins-good:amd64 (1.28.2-2ubuntu0.6) ...
+Setting up libepoxy-dev:amd64 (1.5.10-2build1) ...
+Setting up libatk-bridge2.0-dev:amd64 (2.60.4-0ubuntu0.1) ...
+Setting up libxrandr-dev:amd64 (2:1.5.4-1build1) ...
+Setting up libsoup-3.0-dev:amd64 (3.6.6-1ubuntu0.3) ...
+Setting up libxinerama-dev:amd64 (2:1.1.4-3build2) ...
+Setting up libcairo2-dev:amd64 (1.18.4-3) ...
+Setting up libgles-dev:amd64 (1.7.0-3) ...
+Setting up libwebkit2gtk-4.1-0:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Setting up gir1.2-webkit2-4.1:amd64 (2.52.6-0ubuntu0.26.04.2) ...
+Setting up libglvnd-dev:amd64 (1.7.0-3) ...
+Setting up libpango1.0-dev:amd64 (1.57.0-1) ...
+Setting up librsvg2-dev:amd64 (2.61.3+dfsg-3ubuntu0.1) ...
+Setting up libegl1-mesa-dev:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+Setting up libgtk-3-dev:amd64 (3.24.52-0ubuntu1) ...
+Setting up libayatana-ido3-dev (0.10.4-1build1) ...
+Setting up libayatana-indicator3-dev (0.9.4-2) ...
+Setting up libwebkit2gtk-4.1-dev (2.52.6-0ubuntu0.26.04.2) ...
+Setting up libayatana-appindicator3-dev (0.5.94-1build1) ...
+Setting up win12-desktop-build-deps (0.3.4-1~ubuntu26.04.1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ /etc/needrestart/restart.d/systemd-manager
+ /etc/needrestart/restart.d/systemd-user
+ systemctl restart multipathd.service packagekit.service php8.5-fpm.service polkit.service rsyslog.service systemd-networkd.service systemd-udevd.service udisks2.service
+
+Service restarts being deferred:
+ systemctl restart ModemManager.service
+ systemctl restart getty@tty1.service
+ systemctl restart hosted-compute-agent.service
+ systemctl restart networkd-dispatcher.service
+ systemctl restart serial-getty@ttyS0.service
+ systemctl restart walinuxagent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Running dpkg-buildpackage for https://github.com/win12-online/win12-desktop
+dpkg-buildpackage: info: source package win12-desktop
+dpkg-buildpackage: info: source version 0.3.4-1~ubuntu26.04.1
+dpkg-buildpackage: info: source distribution resolute
+dpkg-buildpackage: info: source changed by Oliver Lin <oliver@liuxiaozhen.dev>
+ dpkg-source --before-build .
+dpkg-buildpackage: info: host architecture amd64
+dpkg-source: info: using options from /tmp/tmp.h2lkDMGjmw/source/debian/source/options: --extend-diff-ignore=(^|/)(\.flatpak-builder|\.flatpak-build|build-dir|node_modules|target|\.cargo-home|\.cargo)(/|$)|^tauri/(dist|src-tauri/gen)(/|$)|\.snap$
+ debian/rules clean
+dh clean
+   debian/rules override_dh_auto_clean
+make[1]: Entering directory '/tmp/tmp.h2lkDMGjmw/source'
+# No `|| true`: `cargo clean` does not resolve dependencies and never
+# needs the network, so a real failure must surface instead of being
+# hidden.
+cd tauri/src-tauri && cargo clean
+     Removed 0 files
+rm -f tauri/src-tauri/.cargo/config.toml
+rmdir tauri/src-tauri/.cargo 2>/dev/null || true
+make[1]: Leaving directory '/tmp/tmp.h2lkDMGjmw/source'
+   debian/rules override_dh_clean
+make[1]: Entering directory '/tmp/tmp.h2lkDMGjmw/source'
+dh_clean -XCargo.toml.orig
+make[1]: Leaving directory '/tmp/tmp.h2lkDMGjmw/source'
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   debian/rules override_dh_auto_build
+make[1]: Entering directory '/tmp/tmp.h2lkDMGjmw/source'
+submodules are incomplete: fetching them recursively (network required)
+Submodule 'tauri/src' (https://github.com/win12-online/win12.git) registered for path 'tauri/src'
+Cloning into '/tmp/tmp.h2lkDMGjmw/source/tauri/src'...
+Submodule path 'tauri/src': checked out '86858db73ac5e8073277fefdb3c6ad5b363225af'
+Submodule 'lang' (https://github.com/win12-online/win12-locales.git) registered for path 'tauri/src/lang'
+Cloning into '/tmp/tmp.h2lkDMGjmw/source/tauri/src/lang'...
+Submodule path 'tauri/src/lang': checked out 'd98113906715c2179e9f5307f849515612dbf57b'
+no vendor tree at tauri/src-tauri/vendor: building online from crates.io
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded alloc-no-stdlib v2.0.4
+  Downloaded adler2 v2.0.1
+  Downloaded alloc-stdlib v0.2.2
+  Downloaded foldhash v0.2.0
+  Downloaded fs_extra v1.3.0
+  Downloaded async-channel v2.5.0
+  Downloaded async-trait v0.1.89
+  Downloaded futures-channel v0.3.32
+  Downloaded form_urlencoded v1.2.2
+  Downloaded aho-corasick v1.1.4
+  Downloaded gdkx11-sys v0.18.2
+  Downloaded futures-executor v0.3.32
+  Downloaded futures-core v0.3.32
+  Downloaded event-listener-strategy v0.5.4
+  Downloaded block-buffer v0.10.4
+  Downloaded dpi v0.1.2
+  Downloaded gdk-pixbuf-sys v0.18.0
+  Downloaded cssparser-macros v0.6.1
+  Downloaded glob v0.3.3
+  Downloaded gobject-sys v0.18.0
+  Downloaded parking v2.2.1
+  Downloaded futures-io v0.3.32
+  Downloaded dunce v1.0.5
+  Downloaded libappindicator-sys v0.9.0
+  Downloaded javascriptcore-rs-sys v1.1.1
+  Downloaded percent-encoding v2.3.2
+  Downloaded pango-sys v0.18.0
+  Downloaded proc-macro-crate v1.3.1
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded proc-macro-error v1.0.4
+  Downloaded ref-cast-impl v1.0.25
+  Downloaded rustc_version v0.4.1
+  Downloaded sync_wrapper v1.0.2
+  Downloaded tokio-rustls v0.26.4
+  Downloaded subtle v2.6.1
+  Downloaded typeid v1.0.3
+  Downloaded try-lock v0.2.5
+  Downloaded tray-icon v0.23.1
+  Downloaded utf8_iter v1.0.4
+  Downloaded web_atoms v0.2.4
+  Downloaded zvariant_derive v5.12.0
+  Downloaded zvariant_utils v3.4.0
+  Downloaded utf-8 v0.7.6
+  Downloaded webkit2gtk v2.0.2
+  Downloaded zvariant v5.12.0
+  Downloaded zerotrie v0.2.4
+  Downloaded zerovec-derive v0.11.3
+  Downloaded zmij v1.0.21
+  Downloaded zerovec v0.11.6
+  Downloaded x11 v2.21.0
+  Downloaded webkit2gtk-sys v2.0.2
+  Downloaded time v0.3.47
+  Downloaded tauri v2.11.2
+  Downloaded winnow v0.5.40
+  Downloaded tao v0.35.3
+  Downloaded encoding_rs v0.8.35
+  Downloaded zbus v5.16.0
+  Downloaded zerocopy v0.8.48
+  Downloaded wry v0.55.1
+  Downloaded winnow v1.0.3
+  Downloaded winnow v0.7.15
+  Downloaded rustix v1.1.4
+  Downloaded zbus_names v4.3.2
+  Downloaded zbus_macros v5.16.0
+  Downloaded yoke v0.8.3
+  Downloaded zeroize v1.8.2
+  Downloaded x11-dl v2.21.0
+  Downloaded writeable v0.6.3
+  Downloaded rustls v0.23.40
+  Downloaded regex-automata v0.4.14
+  Downloaded zerofrom-derive v0.1.7
+  Downloaded zerofrom v0.1.8
+  Downloaded tokio-util v0.7.18
+  Downloaded tauri-utils v2.9.2
+  Downloaded linux-raw-sys v0.12.1
+  Downloaded yoke-derive v0.8.2
+  Downloaded uom v0.30.0
+  Downloaded unicode-segmentation v1.13.3
+  Downloaded typenum v1.20.1
+  Downloaded tower v0.5.3
+  Downloaded serde_with v3.21.0
+  Downloaded unicode-ident v1.0.24
+  Downloaded unic-ucd-version v0.9.0
+  Downloaded toml_edit v0.25.12+spec-1.1.0
+  Downloaded toml_edit v0.19.15
+  Downloaded tauri-runtime-wry v2.11.2
+  Downloaded uuid v1.23.3
+  Downloaded urlpattern v0.3.0
+  Downloaded url v2.5.8
+  Downloaded untrusted v0.9.0
+  Downloaded unic-ucd-ident v0.9.0
+  Downloaded toml v1.1.2+spec-1.1.0
+  Downloaded tracing v0.1.44
+  Downloaded toml_parser v1.1.2+spec-1.1.0
+  Downloaded toml_edit v0.20.2
+  Downloaded toml v0.9.12+spec-1.1.0
+  Downloaded toml v0.8.2
+  Downloaded tokio v1.52.3
+  Downloaded thiserror-impl v2.0.18
+  Downloaded tendril v0.5.0
+  Downloaded tauri-winres v0.3.6
+  Downloaded tauri-plugin-opener v2.5.4
+  Downloaded libdbus-sys v0.2.7
+  Downloaded want v0.3.1
+  Downloaded walkdir v2.5.0
+  Downloaded version_check v0.9.5
+  Downloaded version-compare v0.2.1
+  Downloaded toml_datetime v0.7.5+spec-1.1.0
+  Downloaded ring v0.17.14
+  Downloaded thiserror v2.0.18
+  Downloaded tauri-runtime v2.11.2
+  Downloaded tauri-plugin v2.6.2
+  Downloaded tauri-codegen v2.6.2
+  Downloaded tauri-build v2.6.2
+  Downloaded libc v0.2.186
+  Downloaded unic-common v0.9.0
+  Downloaded unic-char-range v0.9.0
+  Downloaded unic-char-property v0.9.0
+  Downloaded tower-http v0.6.11
+  Downloaded toml_writer v1.1.1+spec-1.1.0
+  Downloaded toml_datetime v1.1.1+spec-1.1.0
+  Downloaded tinyvec v1.11.0
+  Downloaded tinystr v0.8.3
+  Downloaded thiserror-impl v1.0.69
+  Downloaded thiserror v1.0.69
+  Downloaded target-lexicon v0.12.16
+  Downloaded system-deps v6.2.2
+  Downloaded tracing-attributes v0.1.31
+  Downloaded tower-layer v0.3.3
+  Downloaded tauri-macros v2.6.2
+  Downloaded soup3 v0.5.0
+  Downloaded tower-service v0.3.3
+  Downloaded toml_datetime v0.6.3
+  Downloaded tracing-core v0.1.36
+  Downloaded time-macros v0.2.27
+  Downloaded time-core v0.1.8
+  Downloaded syn v2.0.117
+  Downloaded syn v1.0.109
+  Downloaded stable_deref_trait v1.2.1
+  Downloaded serde_json v1.0.150
+  Downloaded gtk v0.18.2
+  Downloaded strsim v0.11.1
+  Downloaded siphasher v1.0.3
+  Downloaded quinn-proto v0.11.14
+  Downloaded glib v0.18.5
+  Downloaded tinyvec_macros v0.1.1
+  Downloaded synstructure v0.13.2
+  Downloaded string_cache_codegen v0.6.1
+  Downloaded string_cache v0.9.0
+  Downloaded soup3-sys v0.5.0
+  Downloaded socket2 v0.6.4
+  Downloaded smallvec v1.15.2
+  Downloaded slab v0.4.12
+  Downloaded simd-adler32 v0.3.9
+  Downloaded servo_arc v0.4.3
+  Downloaded serialize-to-javascript-impl v0.1.2
+  Downloaded serde_with_macros v3.21.0
+  Downloaded serde_core v1.0.228
+  Downloaded serde v1.0.228
+  Downloaded semver v1.0.28
+  Downloaded selectors v0.36.1
+  Downloaded schemars v1.2.1
+  Downloaded schemars v0.9.0
+  Downloaded rustls-webpki v0.103.13
+  Downloaded png v0.18.1
+  Downloaded idna v1.1.0
+  Downloaded icu_properties_data v2.2.0
+  Downloaded hyper v1.10.1
+  Downloaded http v1.4.2
+  Downloaded hashbrown v0.17.1
+  Downloaded h2 v0.4.14
+  Downloaded gtk-sys v0.18.2
+  Downloaded gio v0.18.4
+  Downloaded futures-util v0.3.32
+  Downloaded signal-hook-registry v1.4.8
+  Downloaded shlex v2.0.1
+  Downloaded sha2 v0.10.9
+  Downloaded serialize-to-javascript v0.1.2
+  Downloaded serde_spanned v1.1.1
+  Downloaded serde_spanned v0.6.9
+  Downloaded serde_repr v0.1.20
+  Downloaded serde_derive_internals v0.29.1
+  Downloaded serde_derive v1.0.228
+  Downloaded serde-untagged v0.1.9
+  Downloaded scopeguard v1.2.0
+  Downloaded schemars_derive v0.8.22
+  Downloaded schemars v0.8.22
+  Downloaded same-file v1.0.6
+  Downloaded rustls-platform-verifier v0.7.0
+  Downloaded rustls-pki-types v1.14.1
+  Downloaded rustls-native-certs v0.8.3
+  Downloaded reqwest v0.13.4
+  Downloaded regex-syntax v0.8.11
+  Downloaded quinn-udp v0.5.14
+  Downloaded quinn v0.11.9
+  Downloaded png v0.17.16
+  Downloaded muda v0.19.2
+  Downloaded mio v1.2.1
+  Downloaded memchr v2.8.2
+  Downloaded log v0.4.32
+  Downloaded indexmap v2.14.0
+  Downloaded icu_normalizer v2.2.0
+  Downloaded icu_locale_core v2.2.0
+  Downloaded icu_collections v2.2.0
+  Downloaded ico v0.5.0
+  Downloaded hyper-util v0.1.20
+  Downloaded html5ever v0.38.0
+  Downloaded hashbrown v0.12.3
+  Downloaded rustc-hash v2.1.2
+  Downloaded regex v1.12.4
+  Downloaded raw-window-handle v0.6.2
+  Downloaded rand_core v0.9.5
+  Downloaded rand_core v0.6.4
+  Downloaded rand_chacha v0.9.0
+  Downloaded rand v0.9.4
+  Downloaded quote v1.0.45
+  Downloaded polling v3.11.0
+  Downloaded plist v1.9.0
+  Downloaded parking_lot_core v0.9.12
+  Downloaded pango v0.18.3
+  Downloaded num-traits v0.2.19
+  Downloaded miniz_oxide v0.8.9
+  Downloaded libappindicator v0.9.0
+  Downloaded keyboard-types v0.7.0
+  Downloaded indexmap v1.9.3
+  Downloaded icu_provider v2.2.0
+  Downloaded icu_properties v2.2.0
+  Downloaded icu_normalizer_data v2.2.0
+  Downloaded iana-time-zone v0.1.65
+  Downloaded httparse v1.10.1
+  Downloaded gdk-sys v0.18.2
+  Downloaded gdk v0.18.2
+  Downloaded brotli v8.0.3
+  Downloaded ref-cast v1.0.25
+  Downloaded quick-xml v0.39.4
+  Downloaded proc-macro2 v1.0.106
+  Downloaded proc-macro-error-attr v1.0.4
+  Downloaded proc-macro-crate v3.5.0
+  Downloaded proc-macro-crate v2.0.2
+  Downloaded potential_utf v0.1.5
+  Downloaded phf_codegen v0.13.1
+  Downloaded password-hash v0.5.0
+  Downloaded open v5.3.5
+  Downloaded once_cell v1.21.4
+  Downloaded lock_api v0.4.14
+  Downloaded litemap v0.8.2
+  Downloaded libloading v0.7.4
+  Downloaded jsonptr v0.6.3
+  Downloaded json-patch v3.0.1
+  Downloaded jobserver v0.1.34
+  Downloaded http-body-util v0.1.3
+  Downloaded hex v0.4.3
+  Downloaded glib-sys v0.18.1
+  Downloaded glib-macros v0.18.5
+  Downloaded gio-sys v0.18.1
+  Downloaded getrandom v0.4.2
+  Downloaded derive_more-impl v2.1.1
+  Downloaded crossbeam-channel v0.5.15
+  Downloaded chrono v0.4.45
+  Downloaded brotli-decompressor v5.0.1
+  Downloaded aws-lc-rs v1.17.0
+  Downloaded phf_generator v0.13.1
+  Downloaded ordered-stream v0.2.0
+  Downloaded option-ext v0.2.0
+  Downloaded network-interface v2.0.5
+  Downloaded javascriptcore-rs v1.1.2
+  Downloaded is-docker v0.2.0
+  Downloaded ipnet v2.12.0
+  Downloaded infer v0.19.0
+  Downloaded hyper-rustls v0.27.9
+  Downloaded flate2 v1.1.9
+  Downloaded derive_more v2.1.1
+  Downloaded dbus v0.9.11
+  Downloaded cc v1.2.64
+  Downloaded pkg-config v0.3.33
+  Downloaded piper v0.2.5
+  Downloaded pin-project-lite v0.2.17
+  Downloaded phf_macros v0.13.1
+  Downloaded openssl-probe v0.2.1
+  Downloaded num-conv v0.2.2
+  Downloaded memoffset v0.9.1
+  Downloaded is-wsl v0.4.0
+  Downloaded idna_adapter v1.2.2
+  Downloaded heck v0.5.0
+  Downloaded heck v0.4.1
+  Downloaded futures-sink v0.3.32
+  Downloaded dom_query v0.27.0
+  Downloaded darling_core v0.23.0
+  Downloaded cssparser v0.36.0
+  Downloaded crossbeam-utils v0.8.21
+  Downloaded cfb v0.7.3
+  Downloaded bytes v1.11.1
+  Downloaded bitflags v2.13.0
+  Downloaded base64 v0.22.1
+  Downloaded precomputed-hash v0.1.1
+  Downloaded powerfmt v0.2.0
+  Downloaded phf_shared v0.13.1
+  Downloaded phf v0.13.1
+  Downloaded parking_lot v0.12.5
+  Downloaded lazycell v1.3.0
+  Downloaded getrandom v0.3.4
+  Downloaded gdk-pixbuf v0.18.5
+  Downloaded event-listener v5.4.1
+  Downloaded embed-resource v3.0.9
+  Downloaded displaydoc v0.2.6
+  Downloaded deranged v0.5.8
+  Downloaded darling v0.23.0
+  Downloaded cookie v0.18.1
+  Downloaded cfg-expr v0.15.8
+  Downloaded camino v1.2.2
+  Downloaded cairo-rs v0.18.5
+  Downloaded blake2 v0.10.6
+  Downloaded bit-vec v0.8.0
+  Downloaded atk v0.18.2
+  Downloaded async-task v4.7.1
+  Downloaded async-lock v3.4.2
+  Downloaded async-io v2.6.0
+  Downloaded async-broadcast v0.7.2
+  Downloaded anyhow v1.0.102
+  Downloaded new_debug_unreachable v1.0.6
+  Downloaded markup5ever v0.38.0
+  Downloaded lru-slab v0.1.2
+  Downloaded ident_case v1.0.1
+  Downloaded fnv v1.0.7
+  Downloaded find-msvc-tools v0.1.9
+  Downloaded fdeflate v0.3.7
+  Downloaded digest v0.10.7
+  Downloaded crc32fast v1.5.0
+  Downloaded cargo_toml v0.22.3
+  Downloaded cargo_metadata v0.19.2
+  Downloaded bitflags v1.3.2
+  Downloaded battery v0.7.8
+  Downloaded atk-sys v0.18.2
+  Downloaded async-signal v0.2.14
+  Downloaded pathdiff v0.2.3
+  Downloaded mime v0.3.17
+  Downloaded itoa v1.0.18
+  Downloaded http-body v1.0.1
+  Downloaded erased-serde v0.4.10
+  Downloaded enumflags2 v0.7.12
+  Downloaded dtoa v1.0.11
+  Downloaded concurrent-queue v2.5.0
+  Downloaded cmake v0.1.58
+  Downloaded autocfg v1.5.1
+  Downloaded async-process v2.5.0
+  Downloaded gtk3-macros v0.18.2
+  Downloaded getrandom v0.2.17
+  Downloaded fastrand v2.4.1
+  Downloaded dlopen2 v0.8.2
+  Downloaded cargo-platform v0.1.9
+  Downloaded byteorder v1.5.0
+  Downloaded bs58 v0.5.1
+  Downloaded blocking v1.6.2
+  Downloaded argon2 v0.5.3
+  Downloaded dtor-proc-macro v0.0.6
+  Downloaded dtor v0.3.0
+  Downloaded dlopen2_derive v0.4.3
+  Downloaded dirs-sys v0.5.0
+  Downloaded ctor v0.8.0
+  Downloaded crypto-common v0.1.7
+  Downloaded base64ct v1.8.3
+  Downloaded equivalent v1.0.2
+  Downloaded enumflags2_derive v0.7.12
+  Downloaded dirs v6.0.0
+  Downloaded cfg-if v1.0.4
+  Downloaded async-executor v1.14.0
+  Downloaded generic-array v0.14.7
+  Downloaded field-offset v0.3.6
+  Downloaded errno v0.3.14
+  Downloaded endi v1.1.1
+  Downloaded dtoa-short v0.3.5
+  Downloaded dirs v5.0.1
+  Downloaded ctor-proc-macro v0.0.7
+  Downloaded futures-task v0.3.32
+  Downloaded dirs-sys v0.4.1
+  Downloaded cpufeatures v0.2.17
+  Downloaded cfg_aliases v0.2.1
+  Downloaded cairo-sys-rs v0.18.2
+  Downloaded gdkx11 v0.18.2
+  Downloaded gdkwayland-sys v0.18.2
+  Downloaded futures-macro v0.3.32
+  Downloaded futures-lite v2.6.1
+  Downloaded dyn-clone v1.0.20
+  Downloaded darling_macro v0.23.0
+  Downloaded bit-set v0.8.0
+  Downloaded atomic-waker v1.1.2
+  Downloaded async-recursion v1.1.1
+  Downloaded aws-lc-sys v0.41.0
+   Compiling quote v1.0.45
+   Compiling proc-macro2 v1.0.106
+   Compiling unicode-ident v1.0.24
+   Compiling serde_core v1.0.228
+   Compiling libc v0.2.186
+   Compiling serde v1.0.228
+   Compiling hashbrown v0.17.1
+   Compiling equivalent v1.0.2
+   Compiling smallvec v1.15.2
+   Compiling syn v2.0.117
+   Compiling indexmap v2.14.0
+   Compiling pkg-config v0.3.33
+   Compiling heck v0.5.0
+   Compiling winnow v0.5.40
+   Compiling target-lexicon v0.12.16
+   Compiling version-compare v0.2.1
+   Compiling cfg-expr v0.15.8
+   Compiling pin-project-lite v0.2.17
+   Compiling version_check v0.9.5
+   Compiling futures-core v0.3.32
+   Compiling autocfg v1.5.1
+   Compiling thiserror v1.0.69
+   Compiling once_cell v1.21.4
+   Compiling icu_normalizer_data v2.2.0
+   Compiling synstructure v0.13.2
+   Compiling icu_properties_data v2.2.0
+   Compiling siphasher v1.0.3
+   Compiling phf_shared v0.13.1
+   Compiling slab v0.4.12
+   Compiling fastrand v2.4.1
+   Compiling memchr v2.8.2
+   Compiling phf_generator v0.13.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling zmij v1.0.21
+   Compiling cfg-if v1.0.4
+   Compiling winnow v1.0.3
+   Compiling bitflags v2.13.0
+   Compiling jobserver v0.1.34
+   Compiling serde_derive v1.0.228
+   Compiling zerofrom-derive v0.1.7
+   Compiling yoke-derive v0.8.2
+   Compiling zerovec-derive v0.11.3
+   Compiling displaydoc v0.2.6
+   Compiling thiserror-impl v1.0.69
+   Compiling zerofrom v0.1.8
+   Compiling yoke v0.8.3
+   Compiling toml_parser v1.1.2+spec-1.1.0
+   Compiling semver v1.0.28
+   Compiling find-msvc-tools v0.1.9
+   Compiling shlex v2.0.1
+   Compiling futures-macro v0.3.32
+   Compiling cc v1.2.64
+   Compiling dunce v1.0.5
+   Compiling parking_lot_core v0.9.12
+   Compiling futures-task v0.3.32
+   Compiling zerovec v0.11.6
+   Compiling futures-util v0.3.32
+   Compiling toml_datetime v0.6.3
+   Compiling serde_spanned v0.6.9
+   Compiling toml_edit v0.20.2
+   Compiling toml_datetime v1.1.1+spec-1.1.0
+   Compiling phf_macros v0.13.1
+   Compiling proc-macro-error-attr v1.0.4
+   Compiling typeid v1.0.3
+   Compiling itoa v1.0.18
+   Compiling thiserror v2.0.18
+   Compiling syn v1.0.109
+   Compiling futures-channel v0.3.32
+   Compiling proc-macro-error v1.0.4
+   Compiling toml v0.8.2
+   Compiling time-core v0.1.8
+   Compiling num-conv v0.2.2
+   Compiling futures-io v0.3.32
+   Compiling system-deps v6.2.2
+   Compiling tinystr v0.8.3
+   Compiling thiserror-impl v2.0.18
+   Compiling phf_codegen v0.13.1
+   Compiling strsim v0.11.1
+   Compiling erased-serde v0.4.10
+   Compiling glib-sys v0.18.1
+   Compiling gobject-sys v0.18.0
+   Compiling gio-sys v0.18.1
+   Compiling gdk-sys v0.18.2
+   Compiling ident_case v1.0.1
+   Compiling writeable v0.6.3
+   Compiling litemap v0.8.2
+   Compiling icu_locale_core v2.2.0
+   Compiling darling_core v0.23.0
+   Compiling potential_utf v0.1.5
+   Compiling zerotrie v0.2.4
+   Compiling utf8_iter v1.0.4
+   Compiling icu_collections v2.2.0
+   Compiling icu_provider v2.2.0
+   Compiling proc-macro-crate v2.0.2
+   Compiling rustc_version v0.4.1
+   Compiling anyhow v1.0.102
+   Compiling scopeguard v1.2.0
+   Compiling heck v0.4.1
+   Compiling new_debug_unreachable v1.0.6
+   Compiling crossbeam-utils v0.8.21
+   Compiling glib-macros v0.18.5
+   Compiling lock_api v0.4.14
+   Compiling darling_macro v0.23.0
+   Compiling pango-sys v0.18.0
+   Compiling darling v0.23.0
+   Compiling cairo-sys-rs v0.18.2
+   Compiling gdk-pixbuf-sys v0.18.0
+   Compiling futures-executor v0.3.32
+   Compiling phf v0.13.1
+   Compiling string_cache_codegen v0.6.1
+   Compiling serde_json v1.0.150
+   Compiling bytes v1.11.1
+   Compiling getrandom v0.4.2
+   Compiling precomputed-hash v0.1.1
+   Compiling web_atoms v0.2.4
+   Compiling serde_with_macros v3.21.0
+   Compiling parking_lot v0.12.5
+   Compiling icu_properties v2.2.0
+   Compiling icu_normalizer v2.2.0
+   Compiling glib v0.18.5
+   Compiling atk-sys v0.18.2
+   Compiling serde_spanned v1.1.1
+   Compiling toml_writer v1.1.1+spec-1.1.0
+   Compiling ctor-proc-macro v0.0.7
+   Compiling idna_adapter v1.2.2
+   Compiling string_cache v0.9.0
+   Compiling generic-array v0.14.7
+   Compiling log v0.4.32
+   Compiling percent-encoding v2.3.2
+   Compiling dtoa v1.0.11
+   Compiling utf-8 v0.7.6
+   Compiling form_urlencoded v1.2.2
+   Compiling tendril v0.5.0
+   Compiling dtoa-short v0.3.5
+   Compiling uuid v1.23.3
+   Compiling idna v1.1.0
+   Compiling selectors v0.36.1
+   Compiling aho-corasick v1.1.4
+   Compiling cssparser-macros v0.6.1
+   Compiling derive_more-impl v2.1.1
+   Compiling indexmap v1.9.3
+   Compiling gio v0.18.4
+   Compiling unic-char-range v0.9.0
+   Compiling unic-common v0.9.0
+   Compiling camino v1.2.2
+   Compiling powerfmt v0.2.0
+   Compiling byteorder v1.5.0
+   Compiling alloc-no-stdlib v2.0.4
+   Compiling regex-syntax v0.8.11
+   Compiling alloc-stdlib v0.2.2
+   Compiling deranged v0.5.8
+   Compiling derive_more v2.1.1
+   Compiling unic-ucd-version v0.9.0
+   Compiling unic-char-property v0.9.0
+   Compiling regex-automata v0.4.14
+   Compiling cssparser v0.36.0
+   Compiling markup5ever v0.38.0
+   Compiling url v2.5.8
+   Compiling toml v1.1.2+spec-1.1.0
+   Compiling gtk-sys v0.18.2
+   Compiling servo_arc v0.4.3
+   Compiling serde_derive_internals v0.29.1
+   Compiling rustc-hash v2.1.2
+   Compiling hashbrown v0.12.3
+   Compiling fnv v1.0.7
+   Compiling schemars v0.8.22
+   Compiling bit-vec v0.8.0
+   Compiling bit-set v0.8.0
+   Compiling schemars_derive v0.8.22
+   Compiling cfb v0.7.3
+   Compiling regex v1.12.4
+   Compiling html5ever v0.38.0
+   Compiling unic-ucd-ident v0.9.0
+   Compiling time v0.3.47
+   Compiling brotli-decompressor v5.0.1
+   Compiling jsonptr v0.6.3
+   Compiling http v1.4.2
+   Compiling cargo-platform v0.1.9
+   Compiling quick-xml v0.39.4
+   Compiling same-file v1.0.6
+   Compiling dyn-clone v1.0.20
+   Compiling base64 v0.22.1
+   Compiling foldhash v0.2.0
+   Compiling dom_query v0.27.0
+   Compiling plist v1.9.0
+   Compiling walkdir v2.5.0
+   Compiling cargo_metadata v0.19.2
+   Compiling json-patch v3.0.1
+   Compiling brotli v8.0.3
+   Compiling urlpattern v0.3.0
+   Compiling serde-untagged v0.1.9
+   Compiling infer v0.19.0
+   Compiling ctor v0.8.0
+   Compiling serde_with v3.21.0
+   Compiling parking v2.2.1
+   Compiling glob v0.3.3
+   Compiling tauri-utils v2.9.2
+   Compiling concurrent-queue v2.5.0
+   Compiling cmake v0.1.58
+   Compiling memoffset v0.9.1
+   Compiling mio v1.2.1
+   Compiling socket2 v0.6.4
+   Compiling fs_extra v1.3.0
+   Compiling aws-lc-sys v0.41.0
+   Compiling tokio v1.52.3
+   Compiling cairo-rs v0.18.5
+   Compiling pango v0.18.3
+   Compiling gdk-pixbuf v0.18.5
+   Compiling field-offset v0.3.6
+   Compiling toml_edit v0.19.15
+   Compiling proc-macro-crate v1.3.1
+   Compiling gdk v0.18.2
+   Compiling javascriptcore-rs-sys v1.1.1
+   Compiling soup3-sys v0.5.0
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling gtk v0.18.2
+   Compiling option-ext v0.2.0
+   Compiling winnow v0.7.15
+   Compiling toml v0.9.12+spec-1.1.0
+   Compiling dirs-sys v0.5.0
+   Compiling gtk3-macros v0.18.2
+   Compiling atk v0.18.2
+   Compiling embed-resource v3.0.9
+   Compiling webkit2gtk-sys v2.0.2
+   Compiling time-macros v0.2.27
+   Compiling toml_edit v0.25.12+spec-1.1.0
+   Compiling enumflags2_derive v0.7.12
+   Compiling x11 v2.21.0
+   Compiling zeroize v1.8.2
+   Compiling crc32fast v1.5.0
+   Compiling simd-adler32 v0.3.9
+   Compiling subtle v2.6.1
+   Compiling atomic-waker v1.1.2
+   Compiling typenum v1.20.1
+   Compiling aws-lc-rs v1.17.0
+   Compiling proc-macro-crate v3.5.0
+   Compiling tauri-winres v0.3.6
+   Compiling dirs v6.0.0
+   Compiling cargo_toml v0.22.3
+   Compiling event-listener v5.4.1
+   Compiling gdkx11-sys v0.18.2
+   Compiling zvariant_utils v3.4.0
+   Compiling tracing-attributes v0.1.31
+   Compiling tracing-core v0.1.36
+   Compiling adler2 v2.0.1
+   Compiling rustix v1.1.4
+   Compiling bitflags v1.3.2
+   Compiling miniz_oxide v0.8.9
+   Compiling tracing v0.1.44
+   Compiling zvariant_derive v5.12.0
+   Compiling event-listener-strategy v0.5.4
+   Compiling tauri-build v2.6.2
+   Compiling futures-lite v2.6.1
+   Compiling rustls-pki-types v1.14.1
+   Compiling dpi v0.1.2
+   Compiling cookie v0.18.1
+   Compiling libdbus-sys v0.2.7
+   Compiling x11-dl v2.21.0
+   Compiling linux-raw-sys v0.12.1
+   Compiling flate2 v1.1.9
+   Compiling javascriptcore-rs v1.1.2
+   Compiling soup3 v0.5.0
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling fdeflate v0.3.7
+   Compiling http-body v1.0.1
+   Compiling async-io v2.6.0
+   Compiling rustls v0.23.40
+   Compiling raw-window-handle v0.6.2
+   Compiling httparse v1.10.1
+   Compiling untrusted v0.9.0
+   Compiling futures-sink v0.3.32
+   Compiling png v0.17.16
+   Compiling tokio-util v0.7.18
+   Compiling webkit2gtk v2.0.2
+   Compiling digest v0.10.7
+   Compiling polling v3.11.0
+   Compiling tauri v2.11.2
+   Compiling enumflags2 v0.7.12
+   Compiling crossbeam-channel v0.5.15
+   Compiling dlopen2_derive v0.4.3
+   Compiling errno v0.3.14
+   Compiling tower-service v0.3.3
+   Compiling tauri-runtime v2.11.2
+   Compiling cpufeatures v0.2.17
+   Compiling wry v0.55.1
+   Compiling async-task v4.7.1
+   Compiling try-lock v0.2.5
+   Compiling endi v1.1.1
+   Compiling zvariant v5.12.0
+   Compiling want v0.3.1
+   Compiling sha2 v0.10.9
+   Compiling dlopen2 v0.8.2
+   Compiling signal-hook-registry v1.4.8
+   Compiling rustls-webpki v0.103.13
+   Compiling dbus v0.9.11
+   Compiling h2 v0.4.14
+   Compiling ico v0.5.0
+   Compiling gdkx11 v0.18.2
+   Compiling async-channel v2.5.0
+   Compiling tauri-plugin v2.6.2
+   Compiling gdkwayland-sys v0.18.2
+   Compiling num-traits v0.2.19
+   Compiling getrandom v0.3.4
+   Compiling tauri-runtime-wry v2.11.2
+   Compiling unicode-segmentation v1.13.3
+   Compiling keyboard-types v0.7.0
+   Compiling tao v0.35.3
+   Compiling tauri-plugin-opener v2.5.4
+   Compiling hyper v1.10.1
+   Compiling tauri-codegen v2.6.2
+   Compiling async-signal v0.2.14
+   Compiling zbus_names v4.3.2
+   Compiling async-lock v3.4.2
+   Compiling piper v0.2.5
+   Compiling getrandom v0.2.17
+   Compiling serde_repr v0.1.20
+   Compiling serialize-to-javascript-impl v0.1.2
+   Compiling is-docker v0.2.0
+   Compiling sync_wrapper v1.0.2
+   Compiling mime v0.3.17
+   Compiling ipnet v2.12.0
+   Compiling openssl-probe v0.2.1
+   Compiling tower-layer v0.3.3
+   Compiling tower v0.5.3
+   Compiling hyper-util v0.1.20
+   Compiling rustls-native-certs v0.8.3
+   Compiling serialize-to-javascript v0.1.2
+   Compiling is-wsl v0.4.0
+   Compiling rand_core v0.6.4
+   Compiling async-process v2.5.0
+   Compiling zbus_macros v5.16.0
+   Compiling blocking v1.6.2
+   Compiling tauri-macros v2.6.2
+   Compiling muda v0.19.2
+   Compiling tokio-rustls v0.26.4
+   Compiling async-executor v1.14.0
+   Compiling async-broadcast v0.7.2
+   Compiling network-interface v2.0.5
+   Compiling async-recursion v1.1.1
+   Compiling async-trait v0.1.89
+   Compiling ordered-stream v0.2.0
+   Compiling hex v0.4.3
+   Compiling battery v0.7.8
+   Compiling base64ct v1.8.3
+   Compiling pathdiff v0.2.3
+   Compiling zbus v5.16.0
+   Compiling open v5.3.5
+   Compiling password-hash v0.5.0
+   Compiling hyper-rustls v0.27.9
+   Compiling uom v0.30.0
+   Compiling blake2 v0.10.6
+   Compiling rustls-platform-verifier v0.7.0
+   Compiling tower-http v0.6.11
+   Compiling http-body-util v0.1.3
+   Compiling win12-desktop v0.3.4 (/tmp/tmp.h2lkDMGjmw/source/tauri/src-tauri)
+   Compiling dirs-sys v0.4.1
+   Compiling encoding_rs v0.8.35
+   Compiling lazycell v1.3.0
+   Compiling argon2 v0.5.3
+   Compiling reqwest v0.13.4
+   Compiling dirs v5.0.1
+    Finished `release` profile [optimized] target(s) in 5m 53s
+make[1]: Leaving directory '/tmp/tmp.h2lkDMGjmw/source'
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   debian/rules override_dh_auto_install
+make[1]: Entering directory '/tmp/tmp.h2lkDMGjmw/source'
+install -Dm755 tauri/src-tauri/target/release/win12-desktop \
+	debian/win12-desktop/usr/bin/win12-desktop
+install -Dm644 io.github.win12_online.win12_desktop.desktop \
+	debian/win12-desktop/usr/share/applications/io.github.win12_online.win12_desktop.desktop
+install -Dm644 io.github.win12_online.win12_desktop.metainfo.xml \
+	debian/win12-desktop/usr/share/metainfo/io.github.win12_online.win12_desktop.metainfo.xml
+install -Dm644 tauri/src-tauri/icons/128x128.png \
+	debian/win12-desktop/usr/share/icons/hicolor/128x128/apps/io.github.win12_online.win12_desktop.png
+install -Dm644 tauri/src-tauri/icons/128x128@2x.png \
+	debian/win12-desktop/usr/share/icons/hicolor/256x256/apps/io.github.win12_online.win12_desktop.png
+make[1]: Leaving directory '/tmp/tmp.h2lkDMGjmw/source'
+   dh_installdocs
+   dh_installchangelogs
+   dh_icons
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_dwz -a
+dwz: debian/win12-desktop/usr/bin/win12-desktop: .debug_info section not present
+   dh_strip -a
+67eb4a38476242f28e34f1fc84342e099387ef13
+   dh_makeshlibs -a
+   dh_shlibdeps -a
+dpkg-shlibdeps: warning: diversions involved - output may be incorrect
+ diversion by libc6 from: /lib64/ld-linux-x86-64.so.2
+dpkg-shlibdeps: warning: diversions involved - output may be incorrect
+ diversion by libc6 to: /lib64/ld-linux-x86-64.so.2.usr-is-merged
+dpkg-shlibdeps: warning: package could avoid a useless dependency if debian/win12-desktop/usr/bin/win12-desktop was not linked against libcairo-gobject.so.2 (it uses none of the library's symbols)
+dpkg-shlibdeps: warning: package could avoid a useless dependency if debian/win12-desktop/usr/bin/win12-desktop was not linked against libpango-1.0.so.0 (it uses none of the library's symbols)
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'win12-desktop' in '../win12-desktop_0.3.4-1~ubuntu26.04.1_amd64.deb'.
+dpkg-deb: building package 'win12-desktop-dbgsym' in 'debian/.debhelper/scratch-space/build-win12-desktop/win12-desktop-dbgsym_0.3.4-1~ubuntu26.04.1_amd64.deb'.
+	Renaming win12-desktop-dbgsym_0.3.4-1~ubuntu26.04.1_amd64.deb to win12-desktop-dbgsym_0.3.4-1~ubuntu26.04.1_amd64.ddeb
+ dpkg-genbuildinfo --build=binary -O../win12-desktop_0.3.4-1~ubuntu26.04.1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../win12-desktop_0.3.4-1~ubuntu26.04.1_amd64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-source: info: using options from /tmp/tmp.h2lkDMGjmw/source/debian/source/options: --extend-diff-ignore=(^|/)(\.flatpak-builder|\.flatpak-build|build-dir|node_modules|target|\.cargo-home|\.cargo)(/|$)|^tauri/(dist|src-tauri/gen)(/|$)|\.snap$
+dpkg-buildpackage: info: binary-only upload (no source included)
+Built win12-desktop_0.3.4-1~ubuntu26.04.1_amd64.deb
+--------------------------------------------------------------------------
+ref      : (default branch)
+source   : 2e018fd0a74a5f519e841c58481263d7467b674e
+finished : 2026-12-03 13:40:21 UTC
+exit     : 0

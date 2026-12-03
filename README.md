@@ -2,7 +2,7 @@
 
 Build logs of every publish run of [ZGS](https://github.com/zitzhen/ZGS),
 the ZIT General Software Source apt repository published at
-<https://apt-general.zitzhen.cn>.
+<https://apt.zitzhen.cn>.
 
 Each directory is one publish run, named `<date>-<run-id>` in UTC, and
 contains one `<owner>-<repo>.log` per package built in that run. Nothing
@@ -13,12 +13,13 @@ not committed here: the git history holds text only, and a package can
 still be downloaded from the release without cloning.
 
 The same logs are also served over HTTPS under the apt repository at
-<https://apt-general.zitzhen.cn/log/>.
+<https://apt.zitzhen.cn/log/>.
 
 ## Run index
 
 | Run | Date (UTC) | Packages | Release |
 | --- | --- | ---: | --- |
+| [`2026-12-03-47116750217/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-03-47116750217) | 2026-12-03 | 6 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-03-47116750217) |
 | [`2026-12-02-46893350958/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-02-46893350958) | 2026-12-02 | 6 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-02-46893350958) |
 | [`2026-12-02-46887027041/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-02-46887027041) | 2026-12-02 | 6 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-02-46887027041) |
 | [`2026-12-01-46718077515/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-01-46718077515) | 2026-12-01 | 1 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-01-46718077515) |
