@@ -1,8 +1,8 @@
-# ZGS build logs
+# zhento-Software-Source build logs
 
-Build logs of every publish run of [ZGS](https://github.com/zitzhen/ZGS),
-the ZIT General Software Source apt repository published at
-<https://apt.zitzhen.cn>.
+Build logs of every publish run of
+[zhento-Software-Source](https://github.com/zitzhen/ZGS), the apt repository
+published at <https://apt.zitzhen.cn>.
 
 Each directory is one publish run, named `<date>-<run-id>` in UTC, and
 contains one `<owner>-<repo>.log` per package built in that run. Nothing
@@ -19,6 +19,7 @@ The same logs are also served over HTTPS under the apt repository at
 
 | Run | Date (UTC) | Packages | Release |
 | --- | --- | ---: | --- |
+| [`2026-12-16-49810166394/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-16-49810166394) | 2026-12-16 | 1 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-16-49810166394) |
 | [`2026-12-10-48615154583/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-10-48615154583) | 2026-12-10 | 6 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-10-48615154583) |
 | [`2026-12-05-47470332267/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-05-47470332267) | 2026-12-05 | 6 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-05-47470332267) |
 | [`2026-12-03-47116750217/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-03-47116750217) | 2026-12-03 | 6 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-03-47116750217) |
