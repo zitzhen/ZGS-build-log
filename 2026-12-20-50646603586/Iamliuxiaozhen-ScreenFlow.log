@@ -1,0 +1,1286 @@
+ZGS build log
+upstream : https://github.com/Iamliuxiaozhen/ScreenFlow
+request  : (default branch)
+started  : 2026-12-20 15:54:02 UTC
+host     : Linux 7.0.0-1024-azure x86_64
+runner   : Linux/X64
+commit   : 044523023e371539328851df574cfea6f0853bb5
+run      : https://github.com/zitzhen/ZGS/actions/runs/50646603586
+--------------------------------------------------------------------------
+Cloning https://github.com/Iamliuxiaozhen/ScreenFlow
+Refreshing package indexes
+Installing build dependencies for https://github.com/Iamliuxiaozhen/ScreenFlow
+dpkg-buildpackage: info: source package screenflow-build-deps
+dpkg-buildpackage: info: source version 0.1.0
+dpkg-buildpackage: info: source distribution unstable
+dpkg-buildpackage: info: source changed by Equivs Dummy Package Generator <root@runnervmee2he.hzrxizq5i12uhflxg4yv4imkvg.xx.internal.cloudapp.net>
+ dpkg-source --before-build .
+dpkg-buildpackage: info: host architecture amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   dh_auto_install --destdir=debian/screenflow-build-deps/
+   dh_install
+   dh_installdocs
+   dh_installchangelogs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'screenflow-build-deps' in '../screenflow-build-deps_0.1.0_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../screenflow-build-deps_0.1.0_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../screenflow-build-deps_0.1.0_amd64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+
+The package has been created.
+Attention, the package has been created in the current directory,
+not in ".." as indicated by the message above!
+Selecting previously unselected package screenflow-build-deps.
+(Reading database ... 221655 files and directories currently installed.)
+Preparing to unpack screenflow-build-deps_0.1.0_all.deb ...
+Unpacking screenflow-build-deps (0.1.0) ...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Correcting dependencies... Done
+Solving dependencies...
+The following additional packages will be installed:
+  build-essential cargo cargo-1.93 libbrotli-dev libbz2-dev libfontconfig-dev
+  libfontconfig1-dev libfreetype-dev libgit2-1.9 libpng-dev libstd-rust-1.93
+  libstd-rust-1.93-dev libwayland-bin libwayland-dev libwayland-server0
+  libx11-dev libx11-xcb-dev libxau-dev libxcb1-dev libxdmcp-dev
+  libxkbcommon-dev rustc rustc-1.93 uuid-dev x11proto-dev xorg-sgml-doctools
+  xtrans-dev
+Suggested packages:
+  cargo-1.93-doc cargo-auditable freetype2-doc libwayland-doc libx11-doc
+  libxcb-doc
+Recommended packages:
+  bzip2-doc libpng-tools
+The following NEW packages will be installed:
+  build-essential cargo cargo-1.93 libbrotli-dev libbz2-dev libfontconfig-dev
+  libfontconfig1-dev libfreetype-dev libgit2-1.9 libpng-dev libstd-rust-1.93
+  libstd-rust-1.93-dev libwayland-bin libwayland-dev libwayland-server0
+  libx11-dev libx11-xcb-dev libxau-dev libxcb1-dev libxdmcp-dev
+  libxkbcommon-dev rustc rustc-1.93 uuid-dev x11proto-dev xorg-sgml-doctools
+  xtrans-dev
+0 upgraded, 27 newly installed, 0 to remove and 48 not upgraded.
+1 not fully installed or removed.
+Need to get 86.4 MB of archives.
+After this operation, 345 MB of additional disk space will be used.
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Get:2 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 build-essential amd64 12.12ubuntu2.26.04.2 [5172 B]
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libstd-rust-1.93 amd64 1.93.1+dfsg-0ubuntu6 [22.5 MB]
+Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libstd-rust-1.93-dev amd64 1.93.1+dfsg-0ubuntu6 [46.3 MB]
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 rustc-1.93 amd64 1.93.1+dfsg-0ubuntu6 [6103 kB]
+Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 rustc amd64 1.93.1ubuntu1 [3826 B]
+Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgit2-1.9 amd64 1.9.1+ds-1ubuntu1.3 [589 kB]
+Get:8 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 cargo-1.93 amd64 1.93.1+dfsg-0ubuntu6 [7689 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 cargo amd64 1.93.1ubuntu1 [2260 B]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libbrotli-dev amd64 1.2.0-3ubuntu0.1 [371 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libbz2-dev amd64 1.0.8-6ubuntu0.1 [37.2 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libpng-dev amd64 1.6.57-1ubuntu0.1 [276 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libfreetype-dev amd64 2.14.2+dfsg-1ubuntu0.2 [591 kB]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 uuid-dev amd64 2.41.3-3ubuntu2.4 [49.3 kB]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libfontconfig-dev amd64 2.17.1-3ubuntu1 [167 kB]
+Get:16 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libfontconfig1-dev amd64 2.17.1-3ubuntu1 [1844 B]
+Get:17 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-server0 amd64 1.24.0-2 [36.0 kB]
+Get:18 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-bin amd64 1.24.0-2 [22.0 kB]
+Get:19 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libwayland-dev amd64 1.24.0-2 [75.8 kB]
+Get:20 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xorg-sgml-doctools all 1:1.11-1.1build1 [10.3 kB]
+Get:21 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 x11proto-dev all 2025.1-1 [608 kB]
+Get:22 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxau-dev amd64 1:1.0.11-1build2 [9780 B]
+Get:23 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxdmcp-dev amd64 1:1.1.5-2 [25.7 kB]
+Get:24 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xtrans-dev all 1.6.0-1build1 [66.2 kB]
+Get:25 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxcb1-dev amd64 1.17.0-2ubuntu1 [86.4 kB]
+Get:26 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libx11-dev amd64 2:1.8.13-1ubuntu0.1 [743 kB]
+Get:27 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libx11-xcb-dev amd64 2:1.8.13-1ubuntu0.1 [9964 B]
+Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libxkbcommon-dev amd64 1.13.1-1 [63.9 kB]
+Fetched 86.4 MB in 1s (57.9 MB/s)
+Selecting previously unselected package build-essential.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 221659 files and directories currently installed.)
+Preparing to unpack .../00-build-essential_12.12ubuntu2.26.04.2_amd64v3.deb ...
+Unpacking build-essential (12.12ubuntu2.26.04.2) ...
+Selecting previously unselected package libstd-rust-1.93:amd64.
+Preparing to unpack .../01-libstd-rust-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking libstd-rust-1.93:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package libstd-rust-1.93-dev:amd64.
+Preparing to unpack .../02-libstd-rust-1.93-dev_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking libstd-rust-1.93-dev:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package rustc-1.93.
+Preparing to unpack .../03-rustc-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking rustc-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package rustc.
+Preparing to unpack .../04-rustc_1.93.1ubuntu1_amd64v3.deb ...
+Unpacking rustc (1.93.1ubuntu1) ...
+Selecting previously unselected package libgit2-1.9:amd64.
+Preparing to unpack .../05-libgit2-1.9_1.9.1+ds-1ubuntu1.3_amd64v3.deb ...
+Unpacking libgit2-1.9:amd64 (1.9.1+ds-1ubuntu1.3) ...
+Selecting previously unselected package cargo-1.93.
+Preparing to unpack .../06-cargo-1.93_1.93.1+dfsg-0ubuntu6_amd64v3.deb ...
+Unpacking cargo-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package cargo.
+Preparing to unpack .../07-cargo_1.93.1ubuntu1_amd64v3.deb ...
+Unpacking cargo (1.93.1ubuntu1) ...
+Selecting previously unselected package libbrotli-dev:amd64.
+Preparing to unpack .../08-libbrotli-dev_1.2.0-3ubuntu0.1_amd64v3.deb ...
+Unpacking libbrotli-dev:amd64 (1.2.0-3ubuntu0.1) ...
+Selecting previously unselected package libbz2-dev:amd64.
+Preparing to unpack .../09-libbz2-dev_1.0.8-6ubuntu0.1_amd64v3.deb ...
+Unpacking libbz2-dev:amd64 (1.0.8-6ubuntu0.1) ...
+Selecting previously unselected package libpng-dev:amd64.
+Preparing to unpack .../10-libpng-dev_1.6.57-1ubuntu0.1_amd64v3.deb ...
+Unpacking libpng-dev:amd64 (1.6.57-1ubuntu0.1) ...
+Selecting previously unselected package libfreetype-dev:amd64.
+Preparing to unpack .../11-libfreetype-dev_2.14.2+dfsg-1ubuntu0.2_amd64v3.deb ...
+Unpacking libfreetype-dev:amd64 (2.14.2+dfsg-1ubuntu0.2) ...
+Selecting previously unselected package uuid-dev:amd64.
+Preparing to unpack .../12-uuid-dev_2.41.3-3ubuntu2.4_amd64v3.deb ...
+Unpacking uuid-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Selecting previously unselected package libfontconfig-dev:amd64.
+Preparing to unpack .../13-libfontconfig-dev_2.17.1-3ubuntu1_amd64v3.deb ...
+Unpacking libfontconfig-dev:amd64 (2.17.1-3ubuntu1) ...
+Selecting previously unselected package libfontconfig1-dev:amd64.
+Preparing to unpack .../14-libfontconfig1-dev_2.17.1-3ubuntu1_amd64v3.deb ...
+Unpacking libfontconfig1-dev:amd64 (2.17.1-3ubuntu1) ...
+Selecting previously unselected package libwayland-server0:amd64.
+Preparing to unpack .../15-libwayland-server0_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-server0:amd64 (1.24.0-2) ...
+Selecting previously unselected package libwayland-bin.
+Preparing to unpack .../16-libwayland-bin_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-bin (1.24.0-2) ...
+Selecting previously unselected package libwayland-dev:amd64.
+Preparing to unpack .../17-libwayland-dev_1.24.0-2_amd64v3.deb ...
+Unpacking libwayland-dev:amd64 (1.24.0-2) ...
+Selecting previously unselected package xorg-sgml-doctools.
+Preparing to unpack .../18-xorg-sgml-doctools_1%3a1.11-1.1build1_all.deb ...
+Unpacking xorg-sgml-doctools (1:1.11-1.1build1) ...
+Selecting previously unselected package x11proto-dev.
+Preparing to unpack .../19-x11proto-dev_2025.1-1_all.deb ...
+Unpacking x11proto-dev (2025.1-1) ...
+Selecting previously unselected package libxau-dev:amd64.
+Preparing to unpack .../20-libxau-dev_1%3a1.0.11-1build2_amd64v3.deb ...
+Unpacking libxau-dev:amd64 (1:1.0.11-1build2) ...
+Selecting previously unselected package libxdmcp-dev:amd64.
+Preparing to unpack .../21-libxdmcp-dev_1%3a1.1.5-2_amd64v3.deb ...
+Unpacking libxdmcp-dev:amd64 (1:1.1.5-2) ...
+Selecting previously unselected package xtrans-dev.
+Preparing to unpack .../22-xtrans-dev_1.6.0-1build1_all.deb ...
+Unpacking xtrans-dev (1.6.0-1build1) ...
+Selecting previously unselected package libxcb1-dev:amd64.
+Preparing to unpack .../23-libxcb1-dev_1.17.0-2ubuntu1_amd64v3.deb ...
+Unpacking libxcb1-dev:amd64 (1.17.0-2ubuntu1) ...
+Selecting previously unselected package libx11-dev:amd64.
+Preparing to unpack .../24-libx11-dev_2%3a1.8.13-1ubuntu0.1_amd64v3.deb ...
+Unpacking libx11-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Selecting previously unselected package libx11-xcb-dev:amd64.
+Preparing to unpack .../25-libx11-xcb-dev_2%3a1.8.13-1ubuntu0.1_amd64v3.deb ...
+Unpacking libx11-xcb-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Selecting previously unselected package libxkbcommon-dev:amd64.
+Preparing to unpack .../26-libxkbcommon-dev_1.13.1-1_amd64v3.deb ...
+Unpacking libxkbcommon-dev:amd64 (1.13.1-1) ...
+Setting up libwayland-server0:amd64 (1.24.0-2) ...
+Setting up libxkbcommon-dev:amd64 (1.13.1-1) ...
+Setting up libpng-dev:amd64 (1.6.57-1ubuntu0.1) ...
+Setting up xtrans-dev (1.6.0-1build1) ...
+Setting up libwayland-bin (1.24.0-2) ...
+Setting up uuid-dev:amd64 (2.41.3-3ubuntu2.4) ...
+Setting up libgit2-1.9:amd64 (1.9.1+ds-1ubuntu1.3) ...
+Setting up build-essential (12.12ubuntu2.26.04.2) ...
+Setting up xorg-sgml-doctools (1:1.11-1.1build1) ...
+Setting up libstd-rust-1.93:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libstd-rust-1.93-dev:amd64 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libbrotli-dev:amd64 (1.2.0-3ubuntu0.1) ...
+Setting up libbz2-dev:amd64 (1.0.8-6ubuntu0.1) ...
+Setting up libwayland-dev:amd64 (1.24.0-2) ...
+Setting up libfreetype-dev:amd64 (2.14.2+dfsg-1ubuntu0.2) ...
+Setting up rustc-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libfontconfig-dev:amd64 (2.17.1-3ubuntu1) ...
+Setting up cargo-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Setting up rustc (1.93.1ubuntu1) ...
+Setting up libfontconfig1-dev:amd64 (2.17.1-3ubuntu1) ...
+Setting up cargo (1.93.1ubuntu1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.8) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Not building database; man-db/auto-update is not 'true'.
+Processing triggers for sgml-base (1.31+nmu1build1) ...
+Setting up x11proto-dev (2025.1-1) ...
+Setting up libxau-dev:amd64 (1:1.0.11-1build2) ...
+Setting up libxdmcp-dev:amd64 (1:1.1.5-2) ...
+Setting up libxcb1-dev:amd64 (1.17.0-2ubuntu1) ...
+Setting up libx11-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Setting up libx11-xcb-dev:amd64 (2:1.8.13-1ubuntu0.1) ...
+Setting up screenflow-build-deps (0.1.0) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Running dpkg-buildpackage for https://github.com/Iamliuxiaozhen/ScreenFlow
+dpkg-buildpackage: info: source package screenflow
+dpkg-buildpackage: info: source version 0.1.0
+dpkg-buildpackage: info: source distribution resolute
+dpkg-buildpackage: info: source changed by Oliver Lin <oliver@liuxiaozhen.dev>
+ dpkg-source --before-build .
+dpkg-buildpackage: info: host architecture amd64
+ debian/rules clean
+dh clean
+   debian/rules override_dh_auto_clean
+make[1]: Entering directory '/tmp/tmp.5qV96kg2Su/source'
+rm -rf /tmp/screenflow-deb-target
+make[1]: Leaving directory '/tmp/tmp.5qV96kg2Su/source'
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   debian/rules override_dh_auto_build
+make[1]: Entering directory '/tmp/tmp.5qV96kg2Su/source'
+cargo build --release --locked --workspace
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded ab_glyph_rasterizer v0.1.10
+  Downloaded as-raw-xcb-connection v1.0.1
+  Downloaded accesskit_atspi_common v0.19.1
+  Downloaded accesskit v0.24.1
+  Downloaded endi v1.1.1
+  Downloaded cexpr v0.6.0
+  Downloaded critical-section v1.2.0
+  Downloaded fastrand v2.5.0
+  Downloaded equivalent v1.0.3
+  Downloaded accesskit_unix v0.22.1
+  Downloaded data-url v0.3.2
+  Downloaded atspi v0.29.0
+  Downloaded countme v3.0.1
+  Downloaded fixedbitset v0.5.9
+  Downloaded libseat v0.2.4
+  Downloaded imagesize v0.15.0
+  Downloaded itertools v0.13.0
+  Downloaded futures-sink v0.3.34
+  Downloaded futures-macro v0.3.34
+  Downloaded downcast-rs v1.2.1
+  Downloaded lyon_extra v1.1.0
+  Downloaded i-slint-backend-linuxkms v1.18.1
+  Downloaded naga-types v30.0.2
+  Downloaded natord v1.0.9
+  Downloaded percent-encoding v2.3.2
+  Downloaded lock_api v0.4.14
+  Downloaded num_enum_derive v0.7.6
+  Downloaded phf_shared v0.13.1
+  Downloaded potential_utf v0.1.6
+  Downloaded pin-weak v1.1.0
+  Downloaded quick-error v2.0.1
+  Downloaded proc-macro-crate v3.5.0
+  Downloaded piper v0.2.5
+  Downloaded miniz_oxide v0.8.9
+  Downloaded serde_repr v0.1.21
+  Downloaded smol_str v0.2.2
+  Downloaded strum v0.28.0
+  Downloaded sys-locale v0.3.2
+  Downloaded tree_magic_mini v3.2.2
+  Downloaded unicode-linebreak v0.1.5
+  Downloaded windows-numerics v0.3.1
+  Downloaded windows-future v0.3.2
+  Downloaded yoke-derive v0.8.4
+  Downloaded zbus_xml v5.2.1
+  Downloaded writeable v0.6.4
+  Downloaded zerofrom-derive v0.1.8
+  Downloaded zeno v0.3.3
+  Downloaded wl-clipboard-rs v0.9.5
+  Downloaded zbus-lockstep v0.5.2
+  Downloaded zerotrie v0.2.5
+  Downloaded zvariant_utils v4.2.0
+  Downloaded zbus_names v4.3.5
+  Downloaded wayland-protocols v0.32.13
+  Downloaded zerocopy-derive v0.8.66
+  Downloaded zvariant v5.15.1
+  Downloaded x11rb v0.13.2
+  Downloaded wgpu v30.0.2
+  Downloaded zerovec v0.11.9
+  Downloaded i-slint-common v1.18.1
+  Downloaded zbus v5.19.0
+  Downloaded skia-safe v0.153.3
+  Downloaded zune-jpeg v0.5.17
+  Downloaded zlib-rs v0.6.10
+  Downloaded zerocopy v0.8.66
+  Downloaded wgpu-core v30.0.2
+  Downloaded rustix v1.1.6
+  Downloaded regex-automata v0.4.19
+  Downloaded rustix v0.38.44
+  Downloaded harfrust v0.12.0
+  Downloaded wgpu-hal v30.0.2
+  Downloaded image v0.25.10
+  Downloaded khronos_api v3.1.0
+  Downloaded read-fonts v0.41.0
+  Downloaded icu_normalizer v2.4.0
+  Downloaded xkeysym v0.2.1
+  Downloaded winnow v1.0.5
+  Downloaded x11rb-protocol v0.13.2
+  Downloaded winnow v0.7.15
+  Downloaded naga v30.0.2
+  Downloaded kurbo v0.13.2
+  Downloaded winit v0.30.13
+  Downloaded ash v0.38.0+1.3.281
+  Downloaded input-sys v1.19.0
+  Downloaded petgraph v0.8.3
+  Downloaded pxfm v0.2.2
+  Downloaded unicode-width v0.2.3
+  Downloaded ttf-parser v0.25.1
+  Downloaded syn v2.0.119
+  Downloaded libc v0.2.192
+  Downloaded i-slint-compiler v1.18.1
+  Downloaded tokio v1.54.2
+  Downloaded zbus_macros v5.19.0
+  Downloaded read-fonts v0.47.0
+  Downloaded yoke v0.8.4
+  Downloaded yazi v0.2.2
+  Downloaded xml-rs v0.8.29
+  Downloaded xkbcommon v0.9.0
+  Downloaded xattr v1.7.0
+  Downloaded wgpu-types v30.0.2
+  Downloaded unicode-segmentation v1.14.0
+  Downloaded tiny-skia v0.12.0
+  Downloaded syn v3.0.10
+  Downloaded skrifa v0.50.0
+  Downloaded skrifa v0.44.0
+  Downloaded portable-atomic v1.15.0
+  Downloaded icu_properties_data v2.4.0
+  Downloaded zvariant_derive v5.15.1
+  Downloaded zune-core v0.5.5
+  Downloaded zmij v1.0.23
+  Downloaded zerovec-derive v0.11.7
+  Downloaded windows-core v0.62.2
+  Downloaded regex-syntax v0.8.12
+  Downloaded zbus-lockstep-macros v0.5.2
+  Downloaded usvg v0.48.1
+  Downloaded swash v0.2.11
+  Downloaded nix v0.31.4
+  Downloaded xcursor v0.3.12
+  Downloaded x11-dl v2.21.0
+  Downloaded wayland-scanner v0.31.11
+  Downloaded tiny-skia v0.11.4
+  Downloaded femtovg v0.27.0
+  Downloaded weezl v0.1.12
+  Downloaded wayland-protocols-plasma v0.3.12
+  Downloaded skia-bindings v0.153.3
+  Downloaded zcheapstr v1.4.0
+  Downloaded wayland-backend v0.3.17
+  Downloaded url v2.5.9
+  Downloaded zerofrom v0.1.8
+  Downloaded wayland-sys v0.31.11
+  Downloaded wayland-protocols-wlr v0.3.12
+  Downloaded vtable v0.5.0
+  Downloaded utf_types v1.0.0
+  Downloaded taffy v0.10.1
+  Downloaded unicode-ident v1.0.27
+  Downloaded quick-xml v0.41.0
+  Downloaded windows-result v0.4.1
+  Downloaded wgpu-core-deps-windows-linux-android v30.0.2
+  Downloaded version_check v0.9.5
+  Downloaded uuid v1.29.3
+  Downloaded utf8_iter v1.1.0
+  Downloaded unty v0.0.4
+  Downloaded unicode-xid v0.2.6
+  Downloaded unicode-vo v0.1.0
+  Downloaded unicode-bidi v0.3.18
+  Downloaded typed-index-collections v3.5.0
+  Downloaded tracing v0.1.45
+  Downloaded smithay-client-toolkit v0.19.2
+  Downloaded slint v1.18.1
+  Downloaded serde_json v1.0.157
+  Downloaded i-slint-backend-winit v1.18.1
+  Downloaded hashbrown v0.17.2
+  Downloaded chrono v0.4.46
+  Downloaded yeslogic-fontconfig-sys v6.0.2
+  Downloaded xmlwriter v0.1.0
+  Downloaded xkbcommon-dl v0.4.2
+  Downloaded windows-threading v0.2.1
+  Downloaded windows-strings v0.5.1
+  Downloaded linux-raw-sys v0.4.15
+  Downloaded windows-link v0.2.1
+  Downloaded windows-interface v0.59.3
+  Downloaded windows-implement v0.60.2
+  Downloaded windows-collections v0.3.2
+  Downloaded linux-raw-sys v0.9.4
+  Downloaded webbrowser v1.2.8
+  Downloaded wayland-client v0.31.15
+  Downloaded unicase v2.10.0
+  Downloaded udev v0.9.3
+  Downloaded tracing-core v0.1.37
+  Downloaded toml_writer v1.2.0+spec-1.1.0
+  Downloaded toml_edit v0.25.22+spec-1.1.0
+  Downloaded toml_edit v0.22.27
+  Downloaded toml v1.2.3+spec-1.1.0
+  Downloaded tinyvec v1.13.3
+  Downloaded tiny-skia-path v0.12.0
+  Downloaded tar v0.4.47
+  Downloaded snafu v0.8.9
+  Downloaded regex v1.13.2
+  Downloaded rayon v1.12.0
+  Downloaded pulldown-cmark v0.13.6
+  Downloaded png v0.18.1
+  Downloaded moxcms v0.8.2
+  Downloaded ksni v0.3.9
+  Downloaded idna v1.1.0
+  Downloaded icu_properties v2.4.0
+  Downloaded hashbrown v0.16.1
+  Downloaded hashbrown v0.15.5
+  Downloaded hashbrown v0.14.5
+  Downloaded glow v0.18.0
+  Downloaded unicode-script v0.5.9
+  Downloaded tracing-attributes v0.1.32
+  Downloaded toml_parser v1.1.7+spec-1.1.0
+  Downloaded toml v0.8.23
+  Downloaded tiny-skia-path v0.11.4
+  Downloaded thiserror v2.0.21
+  Downloaded svgtypes v0.16.2
+  Downloaded spirv v0.4.0+sdk-1.4.341.0
+  Downloaded softbuffer v0.4.8
+  Downloaded parley v0.11.1
+  Downloaded libm v0.2.16
+  Downloaded itertools v0.15.0
+  Downloaded i-slint-renderer-software v1.18.1
+  Downloaded i-slint-core v1.18.1
+  Downloaded i-slint-backend-testing v1.18.1
+  Downloaded linux-raw-sys v0.12.1
+  Downloaded futures-util v0.3.34
+  Downloaded aho-corasick v1.1.5
+  Downloaded wgpu-naga-bridge v30.0.2
+  Downloaded icu_segmenter_data v2.4.0
+  Downloaded wayland-cursor v0.31.14
+  Downloaded wayland-csd-frame v0.3.0
+  Downloaded vtable-macro v0.5.0
+  Downloaded toml_write v0.1.2
+  Downloaded toml_datetime v0.6.11
+  Downloaded tokio-macros v2.7.2
+  Downloaded tiny-xlib v0.2.5
+  Downloaded thiserror-impl v2.0.21
+  Downloaded socket2 v0.6.7
+  Downloaded slint-macros v1.18.1
+  Downloaded serde v1.0.230
+  Downloaded rayon-core v1.13.0
+  Downloaded polling v3.12.0
+  Downloaded nom v8.0.0
+  Downloaded image-webp v0.2.5
+  Downloaded icu_locale_core v2.4.0
+  Downloaded icu_collections v2.4.0
+  Downloaded i-slint-renderer-skia v1.18.1
+  Downloaded gpu-allocator v0.28.0
+  Downloaded getrandom v0.4.4
+  Downloaded futures-channel v0.3.34
+  Downloaded tinystr v0.8.5
+  Downloaded thiserror-impl v1.0.69
+  Downloaded thiserror v1.0.69
+  Downloaded synstructure v0.14.0
+  Downloaded strum_macros v0.28.0
+  Downloaded static_assertions v1.1.0
+  Downloaded smol_str v0.3.7
+  Downloaded smallvec v1.16.7
+  Downloaded slint-build v1.18.1
+  Downloaded shlex v1.3.0
+  Downloaded rowan v0.17.0
+  Downloaded parlance v0.1.0
+  Downloaded parking_lot_core v0.9.12
+  Downloaded io-lifetimes v1.0.11
+  Downloaded input v0.10.0
+  Downloaded indexmap v2.15.0
+  Downloaded icu_provider v2.4.0
+  Downloaded icu_plurals v2.4.0
+  Downloaded iana-time-zone v0.1.65
+  Downloaded i-slint-core-macros v1.18.1
+  Downloaded half v2.7.1
+  Downloaded grid v1.0.1
+  Downloaded gif v0.14.2
+  Downloaded futures-lite v2.7.0
+  Downloaded font-types v0.12.7
+  Downloaded toml_datetime v1.1.3+spec-1.1.0
+  Downloaded text-size v1.1.1
+  Downloaded strict-num v0.1.1
+  Downloaded spin_on v0.1.1
+  Downloaded slotmap v1.1.1
+  Downloaded serde_spanned v1.1.3
+  Downloaded serde_core v1.0.230
+  Downloaded rustversion v1.0.23
+  Downloaded rgb v0.8.53
+  Downloaded presser v0.3.1
+  Downloaded polycool v0.4.0
+  Downloaded phf v0.13.1
+  Downloaded parley_data v0.11.1
+  Downloaded parking_lot v0.12.5
+  Downloaded jobserver v0.1.36
+  Downloaded icu_normalizer_data v2.4.0
+  Downloaded icu_locale_fallback v2.4.0
+  Downloaded htmlparser v0.2.1
+  Downloaded glob v0.3.4
+  Downloaded gbm v0.18.0
+  Downloaded futures-executor v0.3.34
+  Downloaded foldhash v0.1.5
+  Downloaded stable_deref_trait v1.2.1
+  Downloaded snafu-derive v0.8.9
+  Downloaded serde_spanned v0.6.9
+  Downloaded sctk-adwaita v0.10.1
+  Downloaded scopeguard v1.2.0
+  Downloaded icu_segmenter v2.4.0
+  Downloaded scoped-tls-hkt v0.1.5
+  Downloaded scoped-tls v1.0.1
+  Downloaded rustc_version v0.4.1
+  Downloaded rustc-hash v2.1.5
+  Downloaded rustc-hash v1.1.0
+  Downloaded rspolib v0.1.2
+  Downloaded roxmltree v0.21.3
+  Downloaded resvg v0.48.1
+  Downloaded proc-macro2 v1.0.107
+  Downloaded phf_generator v0.13.1
+  Downloaded owned_ttf_parser v0.25.3
+  Downloaded nom v7.1.3
+  Downloaded futures-core v0.3.34
+  Downloaded form_urlencoded v1.2.3
+  Downloaded fontdb v0.24.0
+  Downloaded cc v1.15.0
+  Downloaded borsh v1.9.0
+  Downloaded atspi-common v0.13.0
+  Downloaded simplecss v0.2.2
+  Downloaded signal-hook-registry v1.4.9
+  Downloaded shlex v2.0.1
+  Downloaded serde_derive v1.0.230
+  Downloaded semver v1.0.28
+  Downloaded prettyplease v0.2.37
+  Downloaded mio v1.2.6
+  Downloaded miniz_oxide v0.9.1
+  Downloaded minimal-lexical v0.2.1
+  Downloaded memchr v2.8.4
+  Downloaded linebender_resource_handle v0.1.1
+  Downloaded idna_adapter v1.2.2
+  Downloaded icu_plurals_data v2.4.0
+  Downloaded glutin_egl_sys v0.7.1
+  Downloaded derive_more-impl v2.1.1
+  Downloaded derive_more v2.1.1
+  Downloaded slab v0.4.12
+  Downloaded siphasher v1.0.5
+  Downloaded simd-adler32 v0.3.10
+  Downloaded pin-project-lite v0.2.19
+  Downloaded pin-project v1.2.0
+  Downloaded parking v2.2.1
+  Downloaded libudev-sys v0.1.4
+  Downloaded lazy_static v1.5.1
+  Downloaded renderdoc-sys v1.1.0
+  Downloaded raw-window-handle v0.6.2
+  Downloaded quote v1.0.47
+  Downloaded pkg-config v0.3.34
+  Downloaded hex v0.4.3
+  Downloaded arc-swap v1.9.5
+  Downloaded once_cell v1.21.4
+  Downloaded num-traits v0.2.19
+  Downloaded calloop v0.14.5
+  Downloaded bytes v1.12.2
+  Downloaded bincode v2.0.1
+  Downloaded allocator-api2 v0.2.22
+  Downloaded ahash v0.8.17
+  Downloaded pin-project-internal v1.2.0
+  Downloaded phf_macros v0.13.1
+  Downloaded ordered-float v5.5.1
+  Downloaded litrs v1.1.0
+  Downloaded glutin-winit v0.5.0
+  Downloaded drm v0.14.1
+  Downloaded profiling v1.0.18
+  Downloaded lyon_geom v1.0.20
+  Downloaded euclid v0.22.14
+  Downloaded arboard v3.7.0
+  Downloaded pin-utils v0.1.1
+  Downloaded pico-args v0.5.0
+  Downloaded crossbeam-utils v0.8.23
+  Downloaded crossbeam-epoch v0.9.21
+  Downloaded codespan-reporting v0.13.1
+  Downloaded async-io v2.7.0
+  Downloaded anyhow v1.0.105
+  Downloaded annotate-snippets v0.12.18
+  Downloaded pastey v0.2.3
+  Downloaded memmap2 v0.9.12
+  Downloaded lyon_path v1.0.19
+  Downloaded crc32fast v1.5.6
+  Downloaded async-executor v1.14.1
+  Downloaded os_pipe v1.2.4
+  Downloaded ordered-stream v0.2.0
+  Downloaded lyon_algorithms v1.0.22
+  Downloaded log v0.4.35
+  Downloaded litemap v0.8.3
+  Downloaded icu_decimal v2.4.0
+  Downloaded event-listener v5.4.2
+  Downloaded async-lock v3.5.0
+  Downloaded num_enum v0.7.6
+  Downloaded accesskit_winit v0.33.2
+  Downloaded filetime v0.2.30
+  Downloaded displaydoc v0.2.7
+  Downloaded crossbeam-queue v0.3.14
+  Downloaded const-field-offset v0.2.1
+  Downloaded clru v0.6.3
+  Downloaded bitflags v2.13.2
+  Downloaded arrayvec v0.7.9
+  Downloaded libloading v0.8.9
+  Downloaded glutin_glx_sys v0.6.1
+  Downloaded futures-task v0.3.34
+  Downloaded enumflags2 v0.7.12
+  Downloaded either v1.19.0
+  Downloaded convert_case v0.10.0
+  Downloaded const-field-offset-macro v0.2.1
+  Downloaded bytemuck_derive v1.12.1
+  Downloaded async-signal v0.2.15
+  Downloaded memoffset v0.9.1
+  Downloaded libseat-sys v0.2.0
+  Downloaded imgref v1.12.3
+  Downloaded icu_locale_fallback_data v2.4.0
+  Downloaded icu_decimal_data v2.4.0
+  Downloaded heck v0.5.0
+  Downloaded glutin v0.32.3
+  Downloaded gethostname v1.1.0
+  Downloaded gbm-sys v0.4.0
+  Downloaded futures v0.3.34
+  Downloaded gl_generator v0.14.0
+  Downloaded fdeflate v0.3.7
+  Downloaded ctor v0.10.1
+  Downloaded crossbeam-deque v0.8.8
+  Downloaded bit-vec v0.9.1
+  Downloaded async-recursion v1.2.0
+  Downloaded itoa v1.0.19
+  Downloaded i-slint-renderer-femtovg v1.18.1
+  Downloaded fontique v0.11.1
+  Downloaded dtor v0.8.1
+  Downloaded color_quant v1.1.0
+  Downloaded cfg-if v1.0.5
+  Downloaded calloop v0.13.0
+  Downloaded blocking v1.7.0
+  Downloaded async-process v2.6.0
+  Downloaded async-broadcast v0.7.2
+  Downloaded document-features v0.2.12
+  Downloaded async-trait v0.1.92
+  Downloaded dlib v0.5.3
+  Downloaded foldhash v0.2.0
+  Downloaded float-cmp v0.9.0
+  Downloaded field-offset v0.3.7
+  Downloaded event-listener-strategy v0.5.4
+  Downloaded drm-sys v0.8.1
+  Downloaded drm-fourcc v2.2.0
+  Downloaded drm-ffi v0.9.1
+  Downloaded dpi v0.1.2
+  Downloaded cfg_aliases v0.2.2
+  Downloaded calloop-wayland-source v0.3.0
+  Downloaded by_address v1.2.1
+  Downloaded arrayref v0.3.9
+  Downloaded accesskit_consumer v0.38.0
+  Downloaded i-slint-backend-selector v1.18.1
+  Downloaded flate2 v1.1.11
+  Downloaded enumflags2_derive v0.7.12
+  Downloaded async-task v4.8.0
+  Downloaded futures-io v0.3.34
+  Downloaded fnv v1.0.7
+  Downloaded fixed_decimal v0.7.3
+  Downloaded find-msvc-tools v0.1.18
+  Downloaded clang-sys v1.9.1
+  Downloaded concurrent-queue v2.5.0
+  Downloaded bindgen v0.72.1
+  Downloaded autocfg v1.5.2
+  Downloaded atspi-proxies v0.13.0
+  Downloaded adler2 v2.0.1
+  Downloaded errno v0.3.15
+  Downloaded cursor-icon v1.2.0
+  Downloaded byteorder-lite v0.1.0
+  Downloaded async-channel v2.5.0
+  Downloaded bit-set v0.10.0
+  Downloaded base64 v0.23.1
+  Downloaded atomic-waker v1.1.2
+  Downloaded bytemuck v1.25.2
+  Downloaded anstyle v1.0.15
+  Downloaded ab_glyph v0.2.33
+  Downloaded windows v0.62.2
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling cfg-if v1.0.5
+   Compiling libc v0.2.192
+   Compiling autocfg v1.5.2
+   Compiling bitflags v2.13.2
+   Compiling serde_core v1.0.230
+   Compiling pkg-config v0.3.34
+   Compiling portable-atomic v1.15.0
+   Compiling critical-section v1.2.0
+   Compiling smallvec v1.16.7
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling once_cell v1.21.4
+   Compiling foldhash v0.2.0
+   Compiling serde v1.0.230
+   Compiling hashbrown v0.17.2
+   Compiling rustix v1.1.6
+   Compiling linux-raw-sys v0.12.1
+   Compiling memchr v2.8.4
+   Compiling log v0.4.35
+   Compiling winnow v1.0.5
+   Compiling synstructure v0.14.0
+   Compiling version_check v0.9.5
+   Compiling pin-project-lite v0.2.19
+   Compiling equivalent v1.0.3
+   Compiling indexmap v2.15.0
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling bytemuck_derive v1.12.1
+   Compiling displaydoc v0.2.7
+   Compiling zerovec-derive v0.11.7
+   Compiling serde_derive v1.0.230
+   Compiling toml_parser v1.1.7+spec-1.1.0
+   Compiling toml_writer v1.2.0+spec-1.1.0
+   Compiling toml_datetime v1.1.3+spec-1.1.0
+   Compiling toml_edit v0.25.22+spec-1.1.0
+   Compiling libloading v0.8.9
+   Compiling proc-macro-crate v3.5.0
+   Compiling libm v0.2.16
+   Compiling crc32fast v1.5.6
+   Compiling stable_deref_trait v1.2.1
+   Compiling bytemuck v1.25.2
+   Compiling zerofrom v0.1.8
+   Compiling yoke v0.8.4
+   Compiling dlib v0.5.3
+   Compiling num-traits v0.2.19
+   Compiling slab v0.4.12
+   Compiling futures-core v0.3.34
+   Compiling icu_properties_data v2.4.0
+   Compiling enumflags2_derive v0.7.12
+   Compiling icu_locale_fallback_data v2.4.0
+   Compiling icu_normalizer_data v2.4.0
+   Compiling zvariant_utils v4.2.0
+   Compiling parking v2.2.1
+   Compiling zerovec v0.11.9
+   Compiling futures-io v0.3.34
+   Compiling arrayvec v0.7.9
+   Compiling writeable v0.6.4
+   Compiling zvariant_derive v5.15.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling polling v3.12.0
+   Compiling wayland-sys v0.31.11
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.18
+   Compiling cc v1.15.0
+   Compiling fastrand v2.5.0
+   Compiling siphasher v1.0.5
+   Compiling icu_decimal_data v2.4.0
+   Compiling tinystr v0.8.5
+   Compiling thiserror-impl v2.0.21
+   Compiling litemap v0.8.3
+   Compiling icu_locale_core v2.4.0
+   Compiling wayland-backend v0.3.17
+   Compiling concurrent-queue v2.5.0
+   Compiling potential_utf v0.1.6
+   Compiling font-types v0.12.7
+   Compiling event-listener v5.4.2
+   Compiling enumflags2 v0.7.12
+   Compiling zcheapstr v1.4.0
+   Compiling zerotrie v0.2.5
+   Compiling uuid v1.29.3
+   Compiling memoffset v0.9.1
+   Compiling scoped-tls v1.0.1
+   Compiling simd-adler32 v0.3.10
+   Compiling pulldown-cmark v0.13.6
+   Compiling endi v1.1.1
+   Compiling unicode-segmentation v1.14.0
+   Compiling downcast-rs v1.2.1
+   Compiling convert_case v0.10.0
+   Compiling zvariant v5.15.1
+   Compiling icu_provider v2.4.0
+   Compiling event-listener-strategy v0.5.4
+   Compiling futures-lite v2.7.0
+   Compiling tracing-attributes v0.1.32
+   Compiling quick-xml v0.41.0
+   Compiling adler2 v2.0.1
+   Compiling unicode-xid v0.2.6
+   Compiling float-cmp v0.9.0
+   Compiling wayland-client v0.31.15
+   Compiling tracing-core v0.1.37
+   Compiling strict-num v0.1.1
+   Compiling derive_more-impl v2.1.1
+   Compiling tracing v0.1.45
+   Compiling wayland-scanner v0.31.11
+   Compiling zbus_names v4.3.5
+   Compiling errno v0.3.15
+   Compiling async-io v2.7.0
+   Compiling utf_types v1.0.0
+   Compiling heck v0.5.0
+   Compiling cfg_aliases v0.2.2
+   Compiling arrayref v0.3.9
+   Compiling utf8_iter v1.1.0
+   Compiling signal-hook-registry v1.4.9
+   Compiling miniz_oxide v0.9.1
+   Compiling async-task v4.8.0
+   Compiling zmij v1.0.23
+   Compiling flate2 v1.1.11
+   Compiling icu_collections v2.4.0
+   Compiling async-channel v2.5.0
+   Compiling read-fonts v0.41.0
+   Compiling slotmap v1.1.1
+   Compiling memmap2 v0.9.12
+   Compiling atomic-waker v1.1.2
+   Compiling piper v0.2.5
+   Compiling async-signal v0.2.15
+   Compiling miniz_oxide v0.8.9
+   Compiling async-lock v3.5.0
+   Compiling polycool v0.4.0
+   Compiling fdeflate v0.3.7
+   Compiling tokio-macros v2.7.2
+   Compiling socket2 v0.6.7
+   Compiling mio v1.2.6
+   Compiling bytes v1.12.2
+   Compiling serde_json v1.0.157
+   Compiling khronos_api v3.1.0
+   Compiling thiserror v2.0.21
+   Compiling tiny-skia-path v0.12.0
+   Compiling tokio v1.54.2
+   Compiling png v0.18.1
+   Compiling async-process v2.6.0
+   Compiling kurbo v0.13.2
+   Compiling blocking v1.7.0
+   Compiling async-executor v1.14.1
+   Compiling strum_macros v0.28.0
+   Compiling zbus_macros v5.19.0
+   Compiling async-broadcast v0.7.2
+   Compiling ordered-stream v0.2.0
+   Compiling serde_repr v0.1.21
+   Compiling async-recursion v1.2.0
+   Compiling async-trait v0.1.92
+   Compiling yeslogic-fontconfig-sys v6.0.2
+   Compiling zune-core v0.5.5
+   Compiling byteorder-lite v0.1.0
+   Compiling tinyvec v1.13.3
+   Compiling hex v0.4.3
+   Compiling zbus v5.19.0
+   Compiling fontdb v0.24.0
+   Compiling zune-jpeg v0.5.17
+   Compiling svgtypes v0.16.2
+   Compiling icu_properties v2.4.0
+   Compiling skrifa v0.44.0
+   Compiling harfrust v0.12.0
+   Compiling wayland-protocols v0.32.13
+   Compiling simplecss v0.2.2
+   Compiling roxmltree v0.21.3
+   Compiling color_quant v1.1.0
+   Compiling quick-error v2.0.1
+   Compiling pico-args v0.5.0
+   Compiling unicode-script v0.5.9
+   Compiling base64 v0.23.1
+   Compiling data-url v0.3.2
+   Compiling allocator-api2 v0.2.22
+   Compiling rustix v0.38.44
+   Compiling xml-rs v0.8.29
+   Compiling thiserror v1.0.69
+   Compiling xmlwriter v0.1.0
+   Compiling imagesize v0.15.0
+   Compiling weezl v0.1.12
+   Compiling unicode-vo v0.1.0
+   Compiling rustversion v1.0.23
+   Compiling unicode-bidi v0.3.18
+   Compiling usvg v0.48.1
+   Compiling gif v0.14.2
+   Compiling gl_generator v0.14.0
+   Compiling hashbrown v0.16.1
+   Compiling image-webp v0.2.5
+   Compiling icu_normalizer v2.4.0
+   Compiling icu_locale_fallback v2.4.0
+   Compiling tiny-skia v0.12.0
+   Compiling zbus_xml v5.2.1
+   Compiling accesskit v0.24.1
+   Compiling fixed_decimal v0.7.3
+   Compiling rgb v0.8.53
+   Compiling thiserror-impl v1.0.69
+   Compiling linebender_resource_handle v0.1.1
+   Compiling linux-raw-sys v0.4.15
+   Compiling parlance v0.1.0
+   Compiling unicase v2.10.0
+   Compiling crossbeam-epoch v0.9.21
+   Compiling futures-sink v0.3.34
+   Compiling futures-channel v0.3.34
+   Compiling fontique v0.11.1
+   Compiling resvg v0.48.1
+   Compiling icu_decimal v2.4.0
+   Compiling zbus-lockstep v0.5.2
+   Compiling wayland-protocols-wlr v0.3.12
+   Compiling euclid v0.22.14
+   Compiling derive_more v2.1.1
+   Compiling futures-macro v0.3.34
+   Compiling x11-dl v2.21.0
+   Compiling crossbeam-deque v0.8.8
+   Compiling icu_segmenter_data v2.4.0
+   Compiling futures-task v0.3.34
+   Compiling as-raw-xcb-connection v1.0.1
+   Compiling htmlparser v0.2.1
+   Compiling percent-encoding v2.3.2
+   Compiling i-slint-common v1.18.1
+   Compiling futures-util v0.3.34
+   Compiling lyon_geom v1.0.20
+   Compiling calloop v0.13.0
+   Compiling zbus-lockstep-macros v0.5.2
+   Compiling read-fonts v0.47.0
+   Compiling phf_shared v0.13.1
+   Compiling gethostname v1.1.0
+   Compiling x11rb-protocol v0.13.2
+   Compiling static_assertions v1.1.0
+   Compiling cursor-icon v1.2.0
+   Compiling zerocopy v0.8.66
+   Compiling xkeysym v0.2.1
+   Compiling xcursor v0.3.12
+   Compiling rayon-core v1.13.0
+   Compiling scopeguard v1.2.0
+   Compiling getrandom v0.4.4
+   Compiling smithay-client-toolkit v0.19.2
+   Compiling ttf-parser v0.25.1
+   Compiling x11rb v0.13.2
+   Compiling skrifa v0.50.0
+   Compiling owned_ttf_parser v0.25.3
+   Compiling wayland-cursor v0.31.14
+   Compiling phf_generator v0.13.1
+   Compiling wayland-csd-frame v0.3.0
+   Compiling atspi-common v0.13.0
+   Compiling idna_adapter v1.2.2
+   Compiling calloop-wayland-source v0.3.0
+   Compiling lyon_path v1.0.19
+   Compiling field-offset v0.3.7
+   Compiling tiny-skia-path v0.11.4
+   Compiling snafu-derive v0.8.9
+   Compiling const-field-offset-macro v0.2.1
+   Compiling ahash v0.8.17
+   Compiling zeno v0.3.3
+   Compiling raw-window-handle v0.6.2
+   Compiling ab_glyph_rasterizer v0.1.10
+   Compiling either v1.19.0
+   Compiling itoa v1.0.19
+   Compiling yazi v0.2.2
+   Compiling foldhash v0.1.5
+   Compiling rspolib v0.1.2
+   Compiling pxfm v0.2.2
+   Compiling unicode-width v0.2.3
+   Compiling moxcms v0.8.2
+   Compiling swash v0.2.11
+   Compiling hashbrown v0.15.5
+   Compiling ab_glyph v0.2.33
+   Compiling form_urlencoded v1.2.3
+   Compiling const-field-offset v0.2.1
+   Compiling snafu v0.8.9
+   Compiling tiny-skia v0.11.4
+   Compiling icu_segmenter v2.4.0
+   Compiling idna v1.1.0
+   Compiling phf_macros v0.13.1
+   Compiling glutin_egl_sys v0.7.1
+   Compiling glutin_glx_sys v0.6.1
+   Compiling parley_data v0.11.1
+   Compiling winit v0.30.13
+   Compiling num_enum_derive v0.7.6
+   Compiling pin-project-internal v1.2.0
+   Compiling vtable-macro v0.5.0
+   Compiling lazy_static v1.5.1
+   Compiling text-size v1.1.1
+   Compiling hashbrown v0.14.5
+   Compiling parking_lot_core v0.9.12
+   Compiling anstyle v1.0.15
+   Compiling rustc-hash v1.1.0
+   Compiling iana-time-zone v0.1.65
+   Compiling unicode-linebreak v0.1.5
+   Compiling fixedbitset v0.5.9
+   Compiling i-slint-compiler v1.18.1
+   Compiling natord v1.0.9
+   Compiling countme v3.0.1
+   Compiling rowan v0.17.0
+   Compiling petgraph v0.8.3
+   Compiling chrono v0.4.46
+   Compiling annotate-snippets v0.12.18
+   Compiling vtable v0.5.0
+   Compiling pin-project v1.2.0
+   Compiling num_enum v0.7.6
+   Compiling phf v0.13.1
+   Compiling parley v0.11.1
+   Compiling sctk-adwaita v0.10.1
+   Compiling lyon_extra v1.1.0
+   Compiling url v2.5.9
+   Compiling rayon v1.12.0
+   Compiling i-slint-core-macros v1.18.1
+   Compiling image v0.25.10
+   Compiling itertools v0.15.0
+   Compiling atspi-proxies v0.13.0
+   Compiling lyon_algorithms v1.0.22
+   Compiling xkbcommon-dl v0.4.2
+   Compiling accesskit_consumer v0.38.0
+   Compiling clru v0.6.3
+   Compiling wayland-protocols-plasma v0.3.12
+   Compiling taffy v0.10.1
+   Compiling strum v0.28.0
+   Compiling glutin v0.32.3
+   Compiling nom v8.0.0
+   Compiling tiny-xlib v0.2.5
+   Compiling pin-utils v0.1.1
+   Compiling smol_str v0.3.7
+   Compiling smol_str v0.2.2
+   Compiling typed-index-collections v3.5.0
+   Compiling by_address v1.2.1
+   Compiling dpi v0.1.2
+   Compiling sys-locale v0.3.2
+   Compiling pin-weak v1.1.0
+   Compiling i-slint-core v1.18.1
+   Compiling tree_magic_mini v3.2.2
+   Compiling spin_on v0.1.1
+   Compiling accesskit_atspi_common v0.19.1
+   Compiling atspi v0.29.0
+   Compiling lock_api v0.4.14
+   Compiling glutin-winit v0.5.0
+   Compiling serde_spanned v0.6.9
+   Compiling toml_datetime v0.6.11
+   Compiling os_pipe v1.2.4
+   Compiling ctor v0.10.1
+   Compiling imgref v1.12.3
+   Compiling winnow v0.7.15
+   Compiling toml_write v0.1.2
+   Compiling fnv v1.0.7
+   Compiling glow v0.18.0
+   Compiling femtovg v0.27.0
+   Compiling toml_edit v0.22.27
+   Compiling wl-clipboard-rs v0.9.5
+   Compiling parking_lot v0.12.5
+   Compiling accesskit_unix v0.22.1
+   Compiling futures-executor v0.3.34
+   Compiling i-slint-backend-winit v1.18.1
+   Compiling anyhow v1.0.105
+   Compiling futures v0.3.34
+   Compiling arboard v3.7.0
+   Compiling webbrowser v1.2.8
+   Compiling accesskit_winit v0.33.2
+   Compiling softbuffer v0.4.8
+   Compiling toml v0.8.23
+   Compiling i-slint-renderer-femtovg v1.18.1
+   Compiling i-slint-renderer-software v1.18.1
+   Compiling i-slint-backend-selector v1.18.1
+   Compiling scoped-tls-hkt v0.1.5
+   Compiling screenflow-core v0.1.0 (/tmp/tmp.5qV96kg2Su/source/crates/screenflow-core)
+   Compiling slint-build v1.18.1
+   Compiling screenflow-ui v0.1.0 (/tmp/tmp.5qV96kg2Su/source/crates/screenflow-ui)
+   Compiling slint-macros v1.18.1
+   Compiling arc-swap v1.9.5
+   Compiling crossbeam-queue v0.3.14
+   Compiling pastey v0.2.3
+   Compiling ksni v0.3.9
+   Compiling slint v1.18.1
+   Compiling screenflow-cli v0.1.0 (/tmp/tmp.5qV96kg2Su/source/crates/screenflow-cli)
+   Compiling screenflow-daemon v0.1.0 (/tmp/tmp.5qV96kg2Su/source/crates/screenflow-daemon)
+    Finished `release` profile [optimized] target(s) in 10m 14s
+make[1]: Leaving directory '/tmp/tmp.5qV96kg2Su/source'
+   debian/rules override_dh_auto_test
+make[1]: Entering directory '/tmp/tmp.5qV96kg2Su/source'
+cargo test --release --locked -p screenflow-core -p screenflow-daemon -p screenflow-cli
+   Compiling syn v3.0.10
+   Compiling hashbrown v0.17.2
+   Compiling syn v2.0.119
+   Compiling indexmap v2.15.0
+   Compiling toml_edit v0.25.22+spec-1.1.0
+   Compiling memchr v2.8.4
+   Compiling enumflags2_derive v0.7.12
+   Compiling proc-macro-crate v3.5.0
+   Compiling rustix v1.1.6
+   Compiling serde_json v1.0.157
+   Compiling fastrand v2.5.0
+   Compiling linux-raw-sys v0.12.1
+   Compiling futures-lite v2.7.0
+   Compiling slab v0.4.12
+   Compiling serde_derive v1.0.230
+   Compiling thiserror-impl v2.0.21
+   Compiling tokio-macros v2.7.2
+   Compiling tracing-attributes v0.1.32
+   Compiling thiserror v2.0.21
+   Compiling tokio v1.54.2
+   Compiling tracing v0.1.45
+   Compiling async-recursion v1.2.0
+   Compiling serde v1.0.230
+   Compiling serde_repr v0.1.21
+   Compiling zvariant_utils v4.2.0
+   Compiling serde_spanned v0.6.9
+   Compiling toml_datetime v0.6.11
+   Compiling zcheapstr v1.4.0
+   Compiling enumflags2 v0.7.12
+   Compiling toml_edit v0.22.27
+   Compiling zvariant_derive v5.15.1
+   Compiling zvariant v5.15.1
+   Compiling zbus_names v4.3.5
+   Compiling toml v0.8.23
+   Compiling zbus_macros v5.19.0
+   Compiling async-trait v0.1.92
+   Compiling screenflow-core v0.1.0 (/tmp/tmp.5qV96kg2Su/source/crates/screenflow-core)
+   Compiling futures-macro v0.3.34
+   Compiling futures-util v0.3.34
+   Compiling zbus v5.19.0
+   Compiling ksni v0.3.9
+   Compiling screenflow-cli v0.1.0 (/tmp/tmp.5qV96kg2Su/source/crates/screenflow-cli)
+   Compiling screenflow-daemon v0.1.0 (/tmp/tmp.5qV96kg2Su/source/crates/screenflow-daemon)
+    Finished `release` profile [optimized] target(s) in 1m 21s
+     Running unittests src/main.rs (/tmp/screenflow-deb-target/release/deps/screenflow-a4e36eefb04b0bd4)
+
+running 2 tests
+test tests::cli_argument_parsing ... ok
+test tests::renders_status_and_discovery_cleanly ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/tmp/screenflow-deb-target/release/deps/screenflow_core-298d880f40971592)
+
+running 52 tests
+test arbiter::tests::deterministic_when_never_focused ... ok
+test arbiter::tests::focus_picks_most_recent ... ok
+test arbiter::tests::hold_adopts_first_candidate_immediately ... ok
+test arbiter::tests::hold_delays_switch_until_stable ... ok
+test arbiter::tests::hold_flapping_resets_the_timer ... ok
+test arbiter::tests::minimized_windows_are_ignored_unless_all_are ... ok
+test arbiter::tests::hold_switches_immediately_when_held_display_is_gone ... ok
+test arbiter::tests::hold_zero_delay_and_no_candidate ... ok
+test arbiter::tests::priority_falls_back_to_focus_without_candidates ... ok
+test arbiter::tests::priority_highest_wins_then_recency ... ok
+test arbiter::tests::priority_ignores_focus_when_device_display_present ... ok
+test config::tests::app_match_rules ... ok
+test config::tests::empty_file_is_valid_default ... ok
+test config::tests::parses_sample ... ok
+test config::tests::rejects_bad_input ... ok
+test config::tests::roundtrip ... ok
+test config::tests::unknown_display_is_keep ... ok
+test discover::tests::discovery_matches_three_monitor_rig ... ok
+test engine::tests::chrome_child_process_stream_follows_window_pid ... ok
+test discover::tests::doctor_pinpoints_wrong_card_profile ... ok
+test engine::tests::app_rule_can_disable_override_and_pin ... ok
+test engine::tests::config_reload_reroutes ... ok
+test engine::tests::focus_flapping_does_not_move_audio ... ok
+test engine::tests::dragging_back_returns_to_default_sink ... ok
+test engine::tests::failed_move_is_retried_and_not_taken_for_manual ... ok
+test engine::tests::missing_sink_is_reported_and_picked_up_later ... ok
+test engine::tests::focus_strategy_follows_focus_with_hysteresis ... ok
+test engine::tests::keep_display_leaves_stream_alone ... ok
+test engine::tests::manual_move_is_respected_for_the_grace_period ... ok
+test engine::tests::pause_disables_routing ... ok
+test engine::tests::moves_of_one_stream_are_rate_limited ... ok
+test engine::tests::new_stream_is_routed_immediately ... ok
+test engine::tests::our_own_move_in_flight_is_not_mistaken_for_manual ... ok
+test engine::tests::per_app_strategy_overrides_global ... ok
+test engine::tests::stream_without_window_is_ignored ... ok
+test engine::tests::priority_strategy_keeps_audio_on_capture_regardless_of_focus ... ok
+test engine::tests::restore_on_exit_moves_managed_streams_to_default ... ok
+test engine::tests::unconfigured_display_is_keep ... ok
+test matcher::tests::ambiguous_name_is_not_guessed ... ok
+test engine::tests::vanished_streams_are_forgotten ... ok
+test engine::tests::window_on_capture_display_moves_stream_to_hdmi ... ok
+test engine::tests::windows_without_pid_are_dropped ... ok
+test matcher::tests::ignores_windows_without_pid ... ok
+test matcher::tests::chrome_audio_service_child ... ok
+test matcher::tests::direct_pid ... ok
+test matcher::tests::grandchild_and_depth_limit ... ok
+test sinks::tests::by_product_name_case_insensitive ... ok
+test matcher::tests::name_fallback_when_pid_is_unusable ... ok
+test matcher::tests::unrelated_pid_without_name_hit ... ok
+test sinks::tests::by_nick_when_port_has_no_product ... ok
+test sinks::tests::by_sink_name_and_missing ... ok
+test sinks::tests::disappears_with_the_profile ... ok
+
+test result: ok. 52 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/tmp/screenflow-deb-target/release/deps/screenflowd-af299d03e7ac68fd)
+
+running 14 tests
+test kwin::tests::display_without_serial_uses_connector ... ok
+test kwin::tests::rejects_garbage ... ok
+test kwin::tests::resync_filters_and_maps ... ok
+test kwin::tests::window_event ... ok
+test kwin::tests::ineligible_window_becomes_removal ... ok
+test ipc::tests::atomic_config_write_creates_dirs_and_replaces_file ... ok
+test pactl::tests::empty_and_broken_input ... ok
+test pactl::tests::relevant_events ... ok
+test pactl::tests::missing_pid_is_none ... ok
+test pactl::tests::parses_real_pactl_output ... ok
+test proc::tests::parses_plain_and_tricky_names ... ok
+test tray::tests::menu_escapes_underscores_and_builds_fallback_icon ... ok
+test proc::tests::reads_own_parent ... ok
+test pactl::tests::stream_on_unknown_sink_is_skipped ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests screenflow_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+make[1]: Leaving directory '/tmp/tmp.5qV96kg2Su/source'
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   debian/rules override_dh_auto_install
+make[1]: Entering directory '/tmp/tmp.5qV96kg2Su/source'
+install -Dm0755 /tmp/screenflow-deb-target/release/screenflowd debian/screenflow/usr/bin/screenflowd
+install -Dm0755 /tmp/screenflow-deb-target/release/screenflow debian/screenflow/usr/bin/screenflow
+install -Dm0644 kwin-script/screenflow/metadata.json debian/screenflow/usr/share/kwin/scripts/screenflow/metadata.json
+install -Dm0644 kwin-script/screenflow/contents/code/main.js debian/screenflow/usr/share/kwin/scripts/screenflow/contents/code/main.js
+install -Dm0644 data/screenflow.service debian/screenflow/usr/lib/systemd/user/screenflow.service
+install -Dm0755 /tmp/screenflow-deb-target/release/screenflow-ui debian/screenflow-ui/usr/bin/screenflow-ui
+install -Dm0644 data/screenflow-ui.desktop debian/screenflow-ui/usr/share/applications/screenflow-ui.desktop
+install -Dm0644 data/screenflow.svg debian/screenflow-ui/usr/share/icons/hicolor/scalable/apps/screenflow.svg
+make[1]: Leaving directory '/tmp/tmp.5qV96kg2Su/source'
+   dh_installdocs
+   dh_installchangelogs
+   dh_installexamples
+   dh_installman
+   dh_installsystemduser
+   dh_icons
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   debian/rules override_dh_strip
+make[1]: Entering directory '/tmp/tmp.5qV96kg2Su/source'
+dh_strip --no-automatic-dbgsym
+make[1]: Leaving directory '/tmp/tmp.5qV96kg2Su/source'
+   dh_makeshlibs -a
+   dh_shlibdeps -a
+dpkg-shlibdeps: warning: diversions involved - output may be incorrect
+ diversion by libc6 from: /lib64/ld-linux-x86-64.so.2
+dpkg-shlibdeps: warning: diversions involved - output may be incorrect
+ diversion by libc6 to: /lib64/ld-linux-x86-64.so.2.usr-is-merged
+dpkg-shlibdeps: warning: diversions involved - output may be incorrect
+ diversion by libc6 from: /lib64/ld-linux-x86-64.so.2
+dpkg-shlibdeps: warning: diversions involved - output may be incorrect
+ diversion by libc6 to: /lib64/ld-linux-x86-64.so.2.usr-is-merged
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'screenflow' in '../screenflow_0.1.0_amd64.deb'.
+dpkg-deb: building package 'screenflow-ui' in '../screenflow-ui_0.1.0_amd64.deb'.
+ dpkg-genbuildinfo --build=binary -O../screenflow_0.1.0_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../screenflow_0.1.0_amd64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+Built screenflow-ui_0.1.0_amd64.deb
+Built screenflow_0.1.0_amd64.deb
+--------------------------------------------------------------------------
+ref      : (default branch)
+source   : 49c975cc378e1ab6abfcdb89b22f5a6459c5101e
+finished : 2026-12-20 16:06:39 UTC
+exit     : 0
