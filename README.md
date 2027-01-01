@@ -19,6 +19,7 @@ The same logs are also served over HTTPS under the apt repository at
 
 | Run | Date (UTC) | Packages | Release |
 | --- | --- | ---: | --- |
+| [`2027-01-01-53098193098/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2027-01-01-53098193098) | 2027-01-01 | 2 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2027-01-01-53098193098) |
 | [`2026-12-31-53019387829/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-31-53019387829) | 2026-12-31 | 2 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-31-53019387829) |
 | [`2026-12-31-52976155057/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-31-52976155057) | 2026-12-31 | 2 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-31-52976155057) |
 | [`2026-12-30-52800090246/`](https://github.com/zitzhen/ZGS-build-log/tree/main/2026-12-30-52800090246) | 2026-12-30 | 2 | [release](https://github.com/zitzhen/ZGS-build-log/releases/tag/2026-12-30-52800090246) |
